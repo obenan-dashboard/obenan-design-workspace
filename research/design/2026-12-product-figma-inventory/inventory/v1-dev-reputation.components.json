@@ -1,0 +1,6604 @@
+[
+  {
+    "name": "icons/icons",
+    "ownerId": "161:11711",
+    "key": "768c08a6585ab1bef64473bbd9f551b862e9ddae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 11,
+        "placed": 11
+      },
+      "My account + subscription": {
+        "all": 364,
+        "placed": 261
+      },
+      "Settings - Primary and Company admin": {
+        "all": 3066,
+        "placed": 1406
+      },
+      "Home page (AKA Insights)": {
+        "all": 49,
+        "placed": 36
+      },
+      "Discoverability": {
+        "all": 634,
+        "placed": 393
+      },
+      "Reputation overview": {
+        "all": 170,
+        "placed": 100
+      },
+      "Emotion AI": {
+        "all": 1030,
+        "placed": 87
+      },
+      "Reputation - Tasks": {
+        "all": 1315,
+        "placed": 327
+      },
+      "Reports": {
+        "all": 828,
+        "placed": 246
+      },
+      "PDF Reports": {
+        "all": 782,
+        "placed": 486
+      },
+      "Reputation - Campaigns": {
+        "all": 1666,
+        "placed": 994
+      },
+      "Reviews": {
+        "all": 3247,
+        "placed": 1752
+      },
+      "Posts": {
+        "all": 1225,
+        "placed": 677
+      },
+      "Google stats": {
+        "all": 344,
+        "placed": 282
+      },
+      "Q&A": {
+        "all": 470,
+        "placed": 190
+      },
+      "Extras": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 15207,
+    "totalPlaced": 7254
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "161:15064",
+    "key": "252a0d9d67bbc7f37c15dc9dafe32dc9c633897e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 24,
+        "placed": 24
+      },
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 4
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Discoverability": {
+        "all": 195,
+        "placed": 15
+      },
+      "Reputation overview": {
+        "all": 110,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 35,
+        "placed": 15
+      },
+      "Reputation - Tasks": {
+        "all": 2780,
+        "placed": 65
+      },
+      "Reports": {
+        "all": 590,
+        "placed": 150
+      },
+      "PDF Reports": {
+        "all": 140,
+        "placed": 140
+      },
+      "Reviews": {
+        "all": 3505,
+        "placed": 1600
+      },
+      "Posts": {
+        "all": 1,
+        "placed": 1
+      },
+      "Q&A": {
+        "all": 690,
+        "placed": 45
+      }
+    },
+    "totalAll": 8076,
+    "totalPlaced": 2061
+  },
+  {
+    "name": "field_description",
+    "ownerId": "161:15124",
+    "key": "7454c35fe976cec2fbacc7c75c5365e9d82204c7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 133,
+        "placed": 133
+      },
+      "Settings - Primary and Company admin": {
+        "all": 268,
+        "placed": 268
+      },
+      "Home page (AKA Insights)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Emotion AI": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reputation - Tasks": {
+        "all": 94,
+        "placed": 94
+      },
+      "Reports": {
+        "all": 26,
+        "placed": 26
+      },
+      "Reputation - Campaigns": {
+        "all": 32,
+        "placed": 32
+      },
+      "Reviews": {
+        "all": 253,
+        "placed": 253
+      },
+      "Posts": {
+        "all": 300,
+        "placed": 300
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 8
+      },
+      "Q&A": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 1132,
+    "totalPlaced": 1132
+  },
+  {
+    "name": "tag_big",
+    "ownerId": "161:18312",
+    "key": "0511496c7278d01a6ed0f206a1cde424424ff374",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 9,
+        "placed": 9
+      },
+      "Settings - Primary and Company admin": {
+        "all": 141,
+        "placed": 141
+      },
+      "Discoverability": {
+        "all": 43,
+        "placed": 43
+      },
+      "Emotion AI": {
+        "all": 79,
+        "placed": 51
+      },
+      "Reputation - Tasks": {
+        "all": 145,
+        "placed": 145
+      },
+      "Reports": {
+        "all": 61,
+        "placed": 61
+      },
+      "Reputation - Campaigns": {
+        "all": 141,
+        "placed": 141
+      },
+      "Reviews": {
+        "all": 284,
+        "placed": 284
+      },
+      "Posts": {
+        "all": 72,
+        "placed": 72
+      },
+      "Google stats": {
+        "all": 54,
+        "placed": 54
+      },
+      "Q&A": {
+        "all": 40,
+        "placed": 40
+      }
+    },
+    "totalAll": 1069,
+    "totalPlaced": 1041
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "13224:102454",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 4,
+        "placed": 4
+      },
+      "Settings - Primary and Company admin": {
+        "all": 970,
+        "placed": 658
+      },
+      "Discoverability": {
+        "all": 24,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 249,
+        "placed": 193
+      }
+    },
+    "totalAll": 1247,
+    "totalPlaced": 855
+  },
+  {
+    "name": "checkbox",
+    "ownerId": "11307:52721",
+    "key": "c91fab9c6ee248bbb81f928d879ab5f38084faac",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 33,
+        "placed": 15
+      },
+      "Settings - Primary and Company admin": {
+        "all": 1239,
+        "placed": 461
+      },
+      "Home page (AKA Insights)": {
+        "all": 43,
+        "placed": 10
+      },
+      "Emotion AI": {
+        "all": 148,
+        "placed": 6
+      },
+      "Reputation - Tasks": {
+        "all": 1011,
+        "placed": 5
+      },
+      "Reports": {
+        "all": 234,
+        "placed": 32
+      },
+      "Reputation - Campaigns": {
+        "all": 400,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 771,
+        "placed": 4
+      },
+      "Posts": {
+        "all": 307,
+        "placed": 91
+      },
+      "Google stats": {
+        "all": 161,
+        "placed": 70
+      },
+      "Q&A": {
+        "all": 192,
+        "placed": 0
+      }
+    },
+    "totalAll": 4539,
+    "totalPlaced": 694
+  },
+  {
+    "name": "logo_small",
+    "ownerId": "161:11919",
+    "key": "67d2a57d56144e6692732f396e8fab8f13ebf8f1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 5,
+        "placed": 5
+      },
+      "My account + subscription": {
+        "all": 26,
+        "placed": 26
+      },
+      "Settings - Primary and Company admin": {
+        "all": 83,
+        "placed": 83
+      },
+      "Home page (AKA Insights)": {
+        "all": 8,
+        "placed": 8
+      },
+      "Discoverability": {
+        "all": 205,
+        "placed": 205
+      },
+      "Reputation overview": {
+        "all": 20,
+        "placed": 18
+      },
+      "Emotion AI": {
+        "all": 11,
+        "placed": 8
+      },
+      "Reputation - Tasks": {
+        "all": 40,
+        "placed": 29
+      },
+      "Reports": {
+        "all": 35,
+        "placed": 5
+      },
+      "PDF Reports": {
+        "all": 16,
+        "placed": 16
+      },
+      "Reputation - Campaigns": {
+        "all": 54,
+        "placed": 54
+      },
+      "Reviews": {
+        "all": 98,
+        "placed": 47
+      },
+      "Posts": {
+        "all": 33,
+        "placed": 24
+      },
+      "Google stats": {
+        "all": 67,
+        "placed": 67
+      },
+      "Q&A": {
+        "all": 31,
+        "placed": 25
+      },
+      "Extras": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 734,
+    "totalPlaced": 622
+  },
+  {
+    "name": "tags/role",
+    "ownerId": "161:27119",
+    "key": "51a3d56c9630f81df82f61ac86aff49e0e8ae3a5",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 546,
+        "placed": 546
+      }
+    },
+    "totalAll": 546,
+    "totalPlaced": 546
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "13210:97058",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 50,
+        "placed": 26
+      },
+      "My account + subscription": {
+        "all": 22,
+        "placed": 4
+      },
+      "Settings - Primary and Company admin": {
+        "all": 593,
+        "placed": 215
+      },
+      "Home page (AKA Insights)": {
+        "all": 57,
+        "placed": 2
+      },
+      "Discoverability": {
+        "all": 23,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 16,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 45,
+        "placed": 5
+      },
+      "Reputation - Tasks": {
+        "all": 201,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 144,
+        "placed": 20
+      },
+      "PDF Reports": {
+        "all": 48,
+        "placed": 48
+      },
+      "Reputation - Campaigns": {
+        "all": 216,
+        "placed": 41
+      },
+      "Reviews": {
+        "all": 495,
+        "placed": 48
+      },
+      "Posts": {
+        "all": 65,
+        "placed": 42
+      },
+      "Google stats": {
+        "all": 76,
+        "placed": 70
+      },
+      "Q&A": {
+        "all": 111,
+        "placed": 0
+      }
+    },
+    "totalAll": 2162,
+    "totalPlaced": 521
+  },
+  {
+    "name": "Filter List/sub-selection",
+    "ownerId": "13211:798",
+    "key": "c30b242cc5bba22724c237f9a8db23c651ab8164",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 5,
+        "placed": 5
+      },
+      "Settings - Primary and Company admin": {
+        "all": 229,
+        "placed": 228
+      },
+      "Emotion AI": {
+        "all": 21,
+        "placed": 20
+      },
+      "Reputation - Tasks": {
+        "all": 19,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 17,
+        "placed": 15
+      },
+      "Reputation - Campaigns": {
+        "all": 72,
+        "placed": 64
+      },
+      "Reviews": {
+        "all": 140,
+        "placed": 134
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 21,
+        "placed": 20
+      },
+      "Q&A": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 558,
+    "totalPlaced": 512
+  },
+  {
+    "name": ".row",
+    "ownerId": "11926:115531",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 502,
+        "placed": 502
+      }
+    },
+    "totalAll": 502,
+    "totalPlaced": 502
+  },
+  {
+    "name": "elements/dropdown-1line",
+    "ownerId": "161:11836",
+    "key": "cd73a0a15110c89dee0b3ad5ab810e5e5fec9b29",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 20,
+        "placed": 20
+      },
+      "Home page (AKA Insights)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Discoverability": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reputation overview": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reports": {
+        "all": 224,
+        "placed": 224
+      },
+      "Reputation - Campaigns": {
+        "all": 160,
+        "placed": 160
+      },
+      "Reviews": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 427,
+    "totalPlaced": 427
+  },
+  {
+    "name": ".row",
+    "ownerId": "11307:52729",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reputation - Tasks": {
+        "all": 381,
+        "placed": 381
+      },
+      "Reviews": {
+        "all": 2,
+        "placed": 2
+      },
+      "Google stats": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 396,
+    "totalPlaced": 396
+  },
+  {
+    "name": "Filter List/nested-selection",
+    "ownerId": "13211:807",
+    "key": "90f3a3700f6df898974463d07d984e2a2dd5899e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      },
+      "Settings - Primary and Company admin": {
+        "all": 67,
+        "placed": 67
+      },
+      "Emotion AI": {
+        "all": 17,
+        "placed": 16
+      },
+      "Reputation - Tasks": {
+        "all": 19,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 19,
+        "placed": 17
+      },
+      "Reputation - Campaigns": {
+        "all": 95,
+        "placed": 79
+      },
+      "Reviews": {
+        "all": 170,
+        "placed": 169
+      },
+      "Google stats": {
+        "all": 9,
+        "placed": 8
+      },
+      "Q&A": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 415,
+    "totalPlaced": 375
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "11921:54948",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 30,
+        "placed": 30
+      },
+      "Reviews": {
+        "all": 637,
+        "placed": 280
+      }
+    },
+    "totalAll": 667,
+    "totalPlaced": 310
+  },
+  {
+    "name": "Filter-header",
+    "ownerId": "13224:102326",
+    "key": "54017aeeb1389a95b6b9784925898dcf5eff3d35",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 2
+      },
+      "Settings - Primary and Company admin": {
+        "all": 60,
+        "placed": 57
+      },
+      "Emotion AI": {
+        "all": 10,
+        "placed": 8
+      },
+      "Reputation - Tasks": {
+        "all": 90,
+        "placed": 64
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 4
+      },
+      "Reputation - Campaigns": {
+        "all": 28,
+        "placed": 16
+      },
+      "Reviews": {
+        "all": 91,
+        "placed": 84
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 10,
+        "placed": 8
+      },
+      "Q&A": {
+        "all": 44,
+        "placed": 44
+      }
+    },
+    "totalAll": 352,
+    "totalPlaced": 287
+  },
+  {
+    "name": "btn",
+    "ownerId": "14011:149066",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 108,
+        "placed": 108
+      },
+      "Settings - Primary and Company admin": {
+        "all": 26,
+        "placed": 26
+      },
+      "Home page (AKA Insights)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Discoverability": {
+        "all": 10,
+        "placed": 10
+      },
+      "Reputation overview": {
+        "all": 4,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 10,
+        "placed": 6
+      },
+      "Reputation - Tasks": {
+        "all": 48,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 51,
+        "placed": 51
+      },
+      "Posts": {
+        "all": 53,
+        "placed": 53
+      },
+      "Google stats": {
+        "all": 7,
+        "placed": 7
+      },
+      "Q&A": {
+        "all": 20,
+        "placed": 0
+      }
+    },
+    "totalAll": 343,
+    "totalPlaced": 267
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "13224:102619",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      },
+      "Settings - Primary and Company admin": {
+        "all": 22,
+        "placed": 22
+      },
+      "Reports": {
+        "all": 192,
+        "placed": 192
+      }
+    },
+    "totalAll": 217,
+    "totalPlaced": 217
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "161:11882",
+    "key": "402acbf2ffab6d195ed6385dd6ab259401aae1be",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reputation overview": {
+        "all": 12,
+        "placed": 12
+      },
+      "Emotion AI": {
+        "all": 21,
+        "placed": 3
+      },
+      "Reputation - Tasks": {
+        "all": 12,
+        "placed": 12
+      },
+      "PDF Reports": {
+        "all": 68,
+        "placed": 60
+      },
+      "Reviews": {
+        "all": 90,
+        "placed": 90
+      },
+      "Q&A": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 225,
+    "totalPlaced": 199
+  },
+  {
+    "name": "checkbox_item",
+    "ownerId": "13211:778",
+    "key": "598c0fe4e43f11cc06e34d7bcea1f26977ed39ea",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 7,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 162,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 59,
+        "placed": 4
+      },
+      "Reputation - Tasks": {
+        "all": 228,
+        "placed": 50
+      },
+      "Reports": {
+        "all": 61,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 298,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 602,
+        "placed": 85
+      },
+      "Posts": {
+        "all": 48,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 36,
+        "placed": 4
+      },
+      "Q&A": {
+        "all": 150,
+        "placed": 52
+      }
+    },
+    "totalAll": 1651,
+    "totalPlaced": 196
+  },
+  {
+    "name": "Cursors / Figma",
+    "ownerId": "1:2324",
+    "key": "eec608d5f61299efcac722e8babe62d56089d8e6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 17,
+        "placed": 17
+      },
+      "My account + subscription": {
+        "all": 11,
+        "placed": 11
+      },
+      "Settings - Primary and Company admin": {
+        "all": 54,
+        "placed": 54
+      },
+      "Home page (AKA Insights)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Discoverability": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 6,
+        "placed": 6
+      },
+      "Reports": {
+        "all": 21,
+        "placed": 21
+      },
+      "Reputation - Campaigns": {
+        "all": 17,
+        "placed": 17
+      },
+      "Reviews": {
+        "all": 30,
+        "placed": 30
+      },
+      "Posts": {
+        "all": 17,
+        "placed": 17
+      },
+      "Google stats": {
+        "all": 5,
+        "placed": 5
+      },
+      "Q&A": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 185,
+    "totalPlaced": 185
+  },
+  {
+    "name": "icon",
+    "ownerId": "13211:892",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 2
+      },
+      "Home page (AKA Insights)": {
+        "all": 106,
+        "placed": 106
+      },
+      "Discoverability": {
+        "all": 40,
+        "placed": 40
+      },
+      "Reputation overview": {
+        "all": 28,
+        "placed": 24
+      },
+      "Emotion AI": {
+        "all": 6,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 48,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 13,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 4,
+        "placed": 4
+      },
+      "Q&A": {
+        "all": 20,
+        "placed": 0
+      }
+    },
+    "totalAll": 267,
+    "totalPlaced": 176
+  },
+  {
+    "name": ".rowmobile",
+    "ownerId": "20602:27012",
+    "key": "758b09c642c4b34cdc6aa81be8fd5e1072796644",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 6,
+        "placed": 6
+      },
+      "Reputation - Tasks": {
+        "all": 168,
+        "placed": 168
+      }
+    },
+    "totalAll": 174,
+    "totalPlaced": 174
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "20602:20159",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 3,
+        "placed": 3
+      },
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 50,
+        "placed": 50
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Emotion AI": {
+        "all": 5,
+        "placed": 5
+      },
+      "Reputation - Tasks": {
+        "all": 29,
+        "placed": 29
+      },
+      "Reports": {
+        "all": 35,
+        "placed": 35
+      },
+      "Reviews": {
+        "all": 37,
+        "placed": 37
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 170,
+    "totalPlaced": 170
+  },
+  {
+    "name": ".row",
+    "ownerId": "13520:198210",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 164,
+        "placed": 164
+      }
+    },
+    "totalAll": 164,
+    "totalPlaced": 164
+  },
+  {
+    "name": "tags/color",
+    "ownerId": "161:11857",
+    "key": "565960f232fb252d8b6fcddc67c8f395315d5ee9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 3,
+        "placed": 3
+      },
+      "Discoverability": {
+        "all": 24,
+        "placed": 24
+      },
+      "Reputation overview": {
+        "all": 15,
+        "placed": 5
+      },
+      "Emotion AI": {
+        "all": 80,
+        "placed": 15
+      },
+      "PDF Reports": {
+        "all": 76,
+        "placed": 45
+      },
+      "Google stats": {
+        "all": 70,
+        "placed": 70
+      }
+    },
+    "totalAll": 268,
+    "totalPlaced": 162
+  },
+  {
+    "name": ".row/Location Row",
+    "ownerId": "12745:154193",
+    "key": "4aeb2c09aab7cbcd143d85d97ce3b6d234ae8e5e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 52,
+        "placed": 52
+      },
+      "Emotion AI": {
+        "all": 26,
+        "placed": 26
+      },
+      "Reputation - Tasks": {
+        "all": 26,
+        "placed": 26
+      },
+      "Reviews": {
+        "all": 26,
+        "placed": 26
+      },
+      "Google stats": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 156,
+    "totalPlaced": 156
+  },
+  {
+    "name": "locationsettings.row",
+    "ownerId": "14291:34266",
+    "key": "7f6f1188effc159e0560604f55bba173ff388120",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 156,
+        "placed": 156
+      }
+    },
+    "totalAll": 156,
+    "totalPlaced": 156
+  },
+  {
+    "name": "fields/field-icon",
+    "ownerId": "13224:102800",
+    "key": "0ee777cdb8541f173593bd191c60fb1c7aa20c98",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 61,
+        "placed": 61
+      },
+      "Settings - Primary and Company admin": {
+        "all": 86,
+        "placed": 86
+      },
+      "Home page (AKA Insights)": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 150,
+    "totalPlaced": 150
+  },
+  {
+    "name": "elements/paginator-numberic",
+    "ownerId": "20336:22616",
+    "key": "411bd018c53debb11b6286bca035be5b8157e079",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 46,
+        "placed": 46
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reputation overview": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reputation - Tasks": {
+        "all": 13,
+        "placed": 13
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reputation - Campaigns": {
+        "all": 21,
+        "placed": 21
+      },
+      "Reviews": {
+        "all": 33,
+        "placed": 33
+      },
+      "Posts": {
+        "all": 7,
+        "placed": 7
+      },
+      "Google stats": {
+        "all": 5,
+        "placed": 5
+      },
+      "Q&A": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 143,
+    "totalPlaced": 143
+  },
+  {
+    "name": "userroles.row",
+    "ownerId": "13486:42014",
+    "key": "cfa8476812fa94be54baba095323c65866e69d07",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 140,
+        "placed": 140
+      }
+    },
+    "totalAll": 140,
+    "totalPlaced": 140
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "20336:22311",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 1,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 87,
+        "placed": 37
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 10,
+        "placed": 5
+      },
+      "Reputation - Tasks": {
+        "all": 35,
+        "placed": 17
+      },
+      "Reports": {
+        "all": 43,
+        "placed": 8
+      },
+      "Reputation - Campaigns": {
+        "all": 73,
+        "placed": 20
+      },
+      "Reviews": {
+        "all": 70,
+        "placed": 33
+      },
+      "Posts": {
+        "all": 33,
+        "placed": 7
+      },
+      "Google stats": {
+        "all": 13,
+        "placed": 5
+      },
+      "Q&A": {
+        "all": 10,
+        "placed": 5
+      },
+      "Extras": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 379,
+    "totalPlaced": 137
+  },
+  {
+    "name": "Tasks header",
+    "ownerId": "20336:22452",
+    "key": "204f7d3d05f3cd0ff2341b8824fbb9afaef509f7",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 47,
+        "placed": 47
+      },
+      "Reputation overview": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reputation - Tasks": {
+        "all": 13,
+        "placed": 13
+      },
+      "Reputation - Campaigns": {
+        "all": 23,
+        "placed": 23
+      },
+      "Reviews": {
+        "all": 35,
+        "placed": 35
+      },
+      "Posts": {
+        "all": 7,
+        "placed": 7
+      },
+      "Google stats": {
+        "all": 2,
+        "placed": 2
+      },
+      "Q&A": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 136,
+    "totalPlaced": 136
+  },
+  {
+    "name": ".row",
+    "ownerId": "13224:103006",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 42,
+        "placed": 42
+      },
+      "Home page (AKA Insights)": {
+        "all": 33,
+        "placed": 33
+      },
+      "Discoverability": {
+        "all": 30,
+        "placed": 30
+      },
+      "Emotion AI": {
+        "all": 28,
+        "placed": 28
+      }
+    },
+    "totalAll": 133,
+    "totalPlaced": 133
+  },
+  {
+    "name": "input-wrapper",
+    "ownerId": "13224:102331",
+    "key": "97511ab46e12fd30e8371fa7eda05265d5b2d324",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 60,
+        "placed": 57
+      },
+      "Emotion AI": {
+        "all": 6,
+        "placed": 4
+      },
+      "Reputation - Tasks": {
+        "all": 24,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 4
+      },
+      "Reputation - Campaigns": {
+        "all": 26,
+        "placed": 16
+      },
+      "Reviews": {
+        "all": 41,
+        "placed": 34
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 6,
+        "placed": 4
+      },
+      "Q&A": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 187,
+    "totalPlaced": 126
+  },
+  {
+    "name": ".row",
+    "ownerId": "20698:7183",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 115,
+        "placed": 115
+      }
+    },
+    "totalAll": 115,
+    "totalPlaced": 115
+  },
+  {
+    "name": ".row/Campaign_row",
+    "ownerId": "12493:142246",
+    "key": "98c3a55da47f13d15f40ce7446507af387b25a88",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 99,
+        "placed": 99
+      }
+    },
+    "totalAll": 99,
+    "totalPlaced": 99
+  },
+  {
+    "name": "userroles.row",
+    "ownerId": "13224:102491",
+    "key": "cfa8476812fa94be54baba095323c65866e69d07",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 97,
+        "placed": 97
+      }
+    },
+    "totalAll": 97,
+    "totalPlaced": 97
+  },
+  {
+    "name": ".row (posts)",
+    "ownerId": "14296:6938",
+    "key": "e3c25bf65d4a1ffc8805d84344d1527f988fa8fd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Posts": {
+        "all": 96,
+        "placed": 96
+      }
+    },
+    "totalAll": 96,
+    "totalPlaced": 96
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "13224:102648",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 21,
+        "placed": 21
+      },
+      "Settings - Primary and Company admin": {
+        "all": 38,
+        "placed": 38
+      },
+      "Home page (AKA Insights)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reports": {
+        "all": 28,
+        "placed": 28
+      },
+      "Reputation - Campaigns": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 96,
+    "totalPlaced": 96
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "20658:23661",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 53,
+        "placed": 53
+      },
+      "Posts": {
+        "all": 26,
+        "placed": 26
+      },
+      "Q&A": {
+        "all": 11,
+        "placed": 11
+      },
+      "Extras": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 91,
+    "totalPlaced": 91
+  },
+  {
+    "name": ".row",
+    "ownerId": "18849:42275",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 90,
+        "placed": 90
+      }
+    },
+    "totalAll": 90,
+    "totalPlaced": 90
+  },
+  {
+    "name": "roles.row",
+    "ownerId": "13224:102596",
+    "key": "adc8f667e020375649f7abcbdcba076def1ef964",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 90,
+        "placed": 90
+      }
+    },
+    "totalAll": 90,
+    "totalPlaced": 90
+  },
+  {
+    "name": "controls/checkbox",
+    "ownerId": "12493:142560",
+    "key": "56f5a096d123026d07c3d2cc7bee8f612361776e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 10,
+        "placed": 10
+      },
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 6,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 66,
+        "placed": 66
+      },
+      "Reputation - Campaigns": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 91,
+    "totalPlaced": 85
+  },
+  {
+    "name": "filter_checkbox",
+    "ownerId": "161:27102",
+    "key": "bbf6636919efc9148a5ab0875caff81ea7051054",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reviews": {
+        "all": 5,
+        "placed": 5
+      },
+      "Posts": {
+        "all": 66,
+        "placed": 66
+      }
+    },
+    "totalAll": 83,
+    "totalPlaced": 83
+  },
+  {
+    "name": "Discoverability",
+    "ownerId": "13366:106422",
+    "key": "cd6a50cdad62dde20c79ac01057a3d4ab9fa1086",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 30,
+        "placed": 30
+      },
+      "Reviews": {
+        "all": 51,
+        "placed": 51
+      }
+    },
+    "totalAll": 81,
+    "totalPlaced": 81
+  },
+  {
+    "name": ".row/Campaign_row",
+    "ownerId": "13226:35306",
+    "key": "98c3a55da47f13d15f40ce7446507af387b25a88",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 24,
+        "placed": 24
+      },
+      "Reputation - Campaigns": {
+        "all": 56,
+        "placed": 56
+      }
+    },
+    "totalAll": 80,
+    "totalPlaced": 80
+  },
+  {
+    "name": "buttons/menu",
+    "ownerId": "161:11818",
+    "key": "b1e6aec4fa3826f543e03b5b9981eec3f9125439",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 23,
+        "placed": 23
+      },
+      "Home page (AKA Insights)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Discoverability": {
+        "all": 16,
+        "placed": 16
+      },
+      "Reputation overview": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reputation - Tasks": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reviews": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 80,
+    "totalPlaced": 80
+  },
+  {
+    "name": "Toast",
+    "ownerId": "13224:102739",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 4,
+        "placed": 4
+      },
+      "My account + subscription": {
+        "all": 21,
+        "placed": 21
+      },
+      "Settings - Primary and Company admin": {
+        "all": 16,
+        "placed": 16
+      },
+      "Home page (AKA Insights)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reports": {
+        "all": 32,
+        "placed": 25
+      },
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 1
+      },
+      "Posts": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 77,
+    "totalPlaced": 70
+  },
+  {
+    "name": "Filter Panel",
+    "ownerId": "13224:103152",
+    "key": "1706f2fd7e61384e939972b56f8be96ae5bc57ae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 3,
+        "placed": 3
+      },
+      "Emotion AI": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reputation - Tasks": {
+        "all": 26,
+        "placed": 26
+      },
+      "Reports": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reputation - Campaigns": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reviews": {
+        "all": 7,
+        "placed": 7
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 8
+      },
+      "Google stats": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 65,
+    "totalPlaced": 65
+  },
+  {
+    "name": "input_field",
+    "ownerId": "18699:19905",
+    "key": "d43d69f5e218cafe766bec2bbc5aa90df9cb355c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 59,
+        "placed": 59
+      }
+    },
+    "totalAll": 59,
+    "totalPlaced": 59
+  },
+  {
+    "name": "Reviews header",
+    "ownerId": "11926:115672",
+    "key": "630620b4224f7f103c139d674b5d804b4d93acfb",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 21,
+        "placed": 21
+      },
+      "Reputation overview": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reports": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 31,
+        "placed": 28
+      }
+    },
+    "totalAll": 60,
+    "totalPlaced": 56
+  },
+  {
+    "name": "Toast",
+    "ownerId": "11307:53085",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 6,
+        "placed": 6
+      },
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      },
+      "Settings - Primary and Company admin": {
+        "all": 16,
+        "placed": 16
+      },
+      "Emotion AI": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reputation - Tasks": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reviews": {
+        "all": 25,
+        "placed": 25
+      }
+    },
+    "totalAll": 56,
+    "totalPlaced": 56
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "10020:4094",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 50,
+        "placed": 50
+      },
+      "Authentication": {
+        "all": 6,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 7,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 41,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 7,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 13,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 522,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 52,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 70,
+        "placed": 5
+      },
+      "Google stats": {
+        "all": 18,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 14,
+        "placed": 0
+      }
+    },
+    "totalAll": 804,
+    "totalPlaced": 55
+  },
+  {
+    "name": ".row (q&a)",
+    "ownerId": "13211:876",
+    "key": "86f6cdc47b64a1697edba421b236975b7287b76d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 52,
+        "placed": 52
+      }
+    },
+    "totalAll": 52,
+    "totalPlaced": 52
+  },
+  {
+    "name": ".rowmobile",
+    "ownerId": "21940:7189",
+    "key": "71b2443a4face2f8370a3ab72c59fbd28f112403",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 52,
+        "placed": 52
+      }
+    },
+    "totalAll": 52,
+    "totalPlaced": 52
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "12493:142526",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 52,
+        "placed": 52
+      }
+    },
+    "totalAll": 52,
+    "totalPlaced": 52
+  },
+  {
+    "name": "buttons/text-56",
+    "ownerId": "11307:53065",
+    "key": "14344126bd5ab225f63015566cd6a02d81be8f02",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 5,
+        "placed": 5
+      },
+      "Home page (AKA Insights)": {
+        "all": 3,
+        "placed": 3
+      },
+      "Emotion AI": {
+        "all": 16,
+        "placed": 16
+      },
+      "Reputation - Tasks": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reviews": {
+        "all": 4,
+        "placed": 4
+      },
+      "Google stats": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 49,
+    "totalPlaced": 49
+  },
+  {
+    "name": ".row",
+    "ownerId": "19080:22879",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 48,
+        "placed": 48
+      }
+    },
+    "totalAll": 48,
+    "totalPlaced": 48
+  },
+  {
+    "name": "controls/checkbox",
+    "ownerId": "161:27106",
+    "key": "be3141eddc00f5075a1a2d659665afdea0565b5f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 12,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 5,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 112,
+        "placed": 46
+      }
+    },
+    "totalAll": 129,
+    "totalPlaced": 46
+  },
+  {
+    "name": ".row",
+    "ownerId": "11921:55006",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 9,
+        "placed": 9
+      },
+      "Emotion AI": {
+        "all": 9,
+        "placed": 9
+      },
+      "Reviews": {
+        "all": 18,
+        "placed": 18
+      },
+      "Google stats": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 45,
+    "totalPlaced": 45
+  },
+  {
+    "name": "templates row",
+    "ownerId": "12493:158976",
+    "key": "90e382b9d4d689623f6881de8d594a78dcf0ce92",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 45,
+        "placed": 45
+      }
+    },
+    "totalAll": 45,
+    "totalPlaced": 45
+  },
+  {
+    "name": "Action Row",
+    "ownerId": "14537:3352",
+    "key": "aa6925a4fca0c6efe3ec90c668b1a86d86b6bff7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 24,
+        "placed": 24
+      },
+      "PDF Reports": {
+        "all": 20,
+        "placed": 20
+      }
+    },
+    "totalAll": 44,
+    "totalPlaced": 44
+  },
+  {
+    "name": "Component 1",
+    "ownerId": "10020:4219",
+    "key": "11a0b0ccf25938a1f30efa2826de2b017f36b148",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      },
+      "Settings - Primary and Company admin": {
+        "all": 21,
+        "placed": 21
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reviews": {
+        "all": 17,
+        "placed": 17
+      }
+    },
+    "totalAll": 44,
+    "totalPlaced": 44
+  },
+  {
+    "name": "elements/stars",
+    "ownerId": "12493:142495",
+    "key": "4153377e8be60b38515682d806efc83e5d7fb52c",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 44,
+        "placed": 44
+      }
+    },
+    "totalAll": 44,
+    "totalPlaced": 44
+  },
+  {
+    "name": "Impression Row",
+    "ownerId": "14537:3343",
+    "key": "ff69fdaefd8080fb18f82b6fb5c219f78ebfc6be",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 18,
+        "placed": 18
+      },
+      "PDF Reports": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 42,
+    "totalPlaced": 42
+  },
+  {
+    "name": "tag_grey_small",
+    "ownerId": "161:18330",
+    "key": "a11eff634559f6b3d8fcb7110bbafde95fa779d8",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 24,
+        "placed": 24
+      },
+      "Reviews": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 42,
+    "totalPlaced": 42
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "13831:84595",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 10,
+        "placed": 10
+      },
+      "Authentication": {
+        "all": 30,
+        "placed": 30
+      }
+    },
+    "totalAll": 40,
+    "totalPlaced": 40
+  },
+  {
+    "name": "Auto reply rules, reviews",
+    "ownerId": "13366:118577",
+    "key": "c7b49418464f0f6310f92ef583a3db789728d9ae",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 9,
+        "placed": 9
+      },
+      "Reports": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reviews": {
+        "all": 27,
+        "placed": 27
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 39
+  },
+  {
+    "name": ".Tab",
+    "ownerId": "10020:5290",
+    "key": "944c9b3ade746a0e2398868ecd7bccf0e196eef3",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "The Tab component is a segment within the SegmentedControl. Each Tab represents a distinct section or category that the ",
+    "pages": {
+      "My account + subscription": {
+        "all": 4,
+        "placed": 4
+      },
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 2
+      },
+      "Emotion AI": {
+        "all": 36,
+        "placed": 4
+      },
+      "Reputation - Tasks": {
+        "all": 20,
+        "placed": 12
+      },
+      "Reports": {
+        "all": 16,
+        "placed": 8
+      },
+      "Reviews": {
+        "all": 12,
+        "placed": 4
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 4
+      }
+    },
+    "totalAll": 100,
+    "totalPlaced": 38
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "12493:142209",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reputation - Campaigns": {
+        "all": 121,
+        "placed": 22
+      }
+    },
+    "totalAll": 133,
+    "totalPlaced": 34
+  },
+  {
+    "name": ".row",
+    "ownerId": "12976:111947",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 4
+      },
+      "Emotion AI": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reputation - Tasks": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reviews": {
+        "all": 8,
+        "placed": 8
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 32,
+    "totalPlaced": 32
+  },
+  {
+    "name": "Locations header",
+    "ownerId": "12606:34343",
+    "key": "de716ee73ae15541cc4c9f79434ce7b46e54c20b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 4
+      },
+      "Home page (AKA Insights)": {
+        "all": 3,
+        "placed": 3
+      },
+      "Emotion AI": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reputation - Tasks": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 8
+      },
+      "Reviews": {
+        "all": 2,
+        "placed": 2
+      },
+      "Google stats": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 31,
+    "totalPlaced": 31
+  },
+  {
+    "name": "buttons/text-56-circle",
+    "ownerId": "11926:115819",
+    "key": "969e72bab07a0faca4f7c5d73217703f1200f409",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reviews": {
+        "all": 18,
+        "placed": 18
+      },
+      "Google stats": {
+        "all": 4,
+        "placed": 4
+      },
+      "Q&A": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 29,
+    "totalPlaced": 29
+  },
+  {
+    "name": "Location Setting header",
+    "ownerId": "13224:102613",
+    "key": "b4d1d523161a0978203f134b338d577841f8dcd1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 28,
+        "placed": 28
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "Tasks header/Campaigns table header",
+    "ownerId": "12493:142151",
+    "key": "740eb3c0bd293e354735f8f7733f15c5d75b92cc",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reputation - Campaigns": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "controls/radio_box",
+    "ownerId": "14479:59405",
+    "key": "543db9bef49c99b8fb19da8c7f34a4391e172311",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 28,
+        "placed": 28
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "logo",
+    "ownerId": "20458:49444",
+    "key": "7484a3e16197b06bffc50931884b7234b87b9ff6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 10,
+        "placed": 0
+      },
+      "Authentication": {
+        "all": 52,
+        "placed": 26
+      },
+      "My account + subscription": {
+        "all": 5,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 51,
+        "placed": 1
+      },
+      "Home page (AKA Insights)": {
+        "all": 3,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 1,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 5,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 18,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 35,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 53,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 38,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 26,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 5,
+        "placed": 0
+      },
+      "Extras": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 312,
+    "totalPlaced": 27
+  },
+  {
+    "name": "User header",
+    "ownerId": "13888:153897",
+    "key": "915872c844c043d77f2bb71db4677b80646d5c10",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 26
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "21546:13645",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 25,
+        "placed": 25
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 25
+  },
+  {
+    "name": "Reviews table header",
+    "ownerId": "11926:115687",
+    "key": "133371a44ab03ef94a0b62b6cf74d69ba94a61aa",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reports": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reviews": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 24
+  },
+  {
+    "name": "input_field",
+    "ownerId": "13831:84730",
+    "key": "e4a32cdeffec724d6bd832846e73aa06739e8968",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 23,
+        "placed": 23
+      }
+    },
+    "totalAll": 23,
+    "totalPlaced": 23
+  },
+  {
+    "name": ".row",
+    "ownerId": "21936:15822",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 6,
+        "placed": 6
+      },
+      "Reputation overview": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 22,
+    "totalPlaced": 22
+  },
+  {
+    "name": "Tasks header",
+    "ownerId": "12606:34405",
+    "key": "204f7d3d05f3cd0ff2341b8824fbb9afaef509f7",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reputation - Tasks": {
+        "all": 10,
+        "placed": 10
+      },
+      "Reports": {
+        "all": 3,
+        "placed": 3
+      },
+      "Reviews": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 22,
+    "totalPlaced": 22
+  },
+  {
+    "name": "elements/stars",
+    "ownerId": "12493:142387",
+    "key": "4153377e8be60b38515682d806efc83e5d7fb52c",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 35,
+        "placed": 20
+      }
+    },
+    "totalAll": 35,
+    "totalPlaced": 20
+  },
+  {
+    "name": ".row",
+    "ownerId": "12745:154054",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 20,
+        "placed": 20
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 20
+  },
+  {
+    "name": ".row mobile",
+    "ownerId": "20602:20379",
+    "key": "3cd0d5d510a7874f20be9f04a81112ca3786aee5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 20,
+        "placed": 20
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 20
+  },
+  {
+    "name": "User/roles Header Row",
+    "ownerId": "13486:41761",
+    "key": "c5aff119ce843bbd94b216bb75fcba3c192958d2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 20,
+        "placed": 20
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 20
+  },
+  {
+    "name": "G-301",
+    "ownerId": "21936:32173",
+    "key": "9d089fc61aea7b47ab8fefb113403fd3a71aa7d6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Home page (AKA Insights)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Reputation overview": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 18,
+    "totalPlaced": 18
+  },
+  {
+    "name": "Products.row",
+    "ownerId": "13342:23413",
+    "key": "c53d657b28941b5954ef753c5cb2d9ff517f189a",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 18,
+    "totalPlaced": 18
+  },
+  {
+    "name": "Rating Variance",
+    "ownerId": "14537:1889",
+    "key": "410bc8a57bec77fa8ad05c03d0cdb932d7201ac6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 12,
+        "placed": 12
+      },
+      "PDF Reports": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 18,
+    "totalPlaced": 18
+  },
+  {
+    "name": "Frame 2117129780",
+    "ownerId": "21940:11308",
+    "key": "c5724d87e1565bb22300c403ecc733e9ce119dc5",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 17,
+        "placed": 17
+      }
+    },
+    "totalAll": 17,
+    "totalPlaced": 17
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "10020:5338",
+    "key": "7329ecb36d89f9f67af83f0531cba8d6679bc53e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 20,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 324,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 27,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 320,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 92,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 296,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 551,
+        "placed": 16
+      },
+      "Posts": {
+        "all": 126,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 23,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 122,
+        "placed": 0
+      }
+    },
+    "totalAll": 1903,
+    "totalPlaced": 16
+  },
+  {
+    "name": "Campaigns header",
+    "ownerId": "12493:142136",
+    "key": "a39df658fc13c7a2e4bdc045b96c90851ac1262c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "Component 1",
+    "ownerId": "13211:1195",
+    "key": "11a0b0ccf25938a1f30efa2826de2b017f36b148",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Posts": {
+        "all": 11,
+        "placed": 11
+      },
+      "Q&A": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "buttons/icon-36",
+    "ownerId": "21963:2777",
+    "key": "19fa0c982a73b8d60b61edbc3d4d1e7c8e7b9e38",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 10,
+        "placed": 10
+      },
+      "Reputation overview": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "x-close",
+    "ownerId": "20602:20336",
+    "key": "447fac0cf5d3b53cb66887e75d2ea17b222dadfd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "icon",
+    "ownerId": "18248:52955",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 28,
+        "placed": 9
+      },
+      "Google stats": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 34,
+    "totalPlaced": 15
+  },
+  {
+    "name": "Cursors / Figma",
+    "ownerId": "10196:61608",
+    "key": "eec608d5f61299efcac722e8babe62d56089d8e6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 15,
+        "placed": 15
+      }
+    },
+    "totalAll": 15,
+    "totalPlaced": 15
+  },
+  {
+    "name": "Private Reviews row",
+    "ownerId": "12493:142418",
+    "key": "a66e8e764bde5081dec595a7d6b0ec3cc21c5e39",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 15,
+        "placed": 15
+      }
+    },
+    "totalAll": 15,
+    "totalPlaced": 15
+  },
+  {
+    "name": "User/roles Header Row",
+    "ownerId": "13224:102412",
+    "key": "c5aff119ce843bbd94b216bb75fcba3c192958d2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 15,
+        "placed": 15
+      }
+    },
+    "totalAll": 15,
+    "totalPlaced": 15
+  },
+  {
+    "name": ".row",
+    "ownerId": "14479:59416",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": ".row",
+    "ownerId": "20698:7656",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": "Tooltip",
+    "ownerId": "11926:115804",
+    "key": "a9286398fcb6745bb4ab98dfebb1f63048f69c13",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      },
+      "Discoverability": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reports": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reviews": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": "work_hours",
+    "ownerId": "161:18348",
+    "key": "74e166a01b5f45bf79f0950ddccb12561d0efd34",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "20602:19904",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 12,
+        "placed": 12
+      },
+      "Reviews": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": "Location selection",
+    "ownerId": "20602:20341",
+    "key": "0adb630f114f8eb1b0865a5bbf1d7a462a82d9bc",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 1
+      },
+      "Emotion AI": {
+        "all": 2,
+        "placed": 2
+      },
+      "Reputation - Tasks": {
+        "all": 4,
+        "placed": 4
+      },
+      "Reviews": {
+        "all": 4,
+        "placed": 4
+      },
+      "Google stats": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": "Tasks columns mobile",
+    "ownerId": "20602:26969",
+    "key": "b6b8345817854665c429c089fe1966b627e728de",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reputation - Tasks": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": "graph/table selector",
+    "ownerId": "14537:1887",
+    "key": "27ef7f56f950315f073d745e5c5d0bbff4d22bb1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 13,
+        "placed": 13
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": "radio_btn",
+    "ownerId": "11307:53146",
+    "key": "f86a6c815f4fa8b4c46cb9e799a51b65dd3b3e67",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 12,
+        "placed": 12
+      },
+      "Emotion AI": {
+        "all": 20,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 4,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 11,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 53,
+    "totalPlaced": 12
+  },
+  {
+    "name": "Location Settings Header Row",
+    "ownerId": "13342:25114",
+    "key": "c848d4e63b993a3e281bddc62cf6929efbaa83ea",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "btn",
+    "ownerId": "20616:82730",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "Channel performance statistics",
+    "ownerId": "14537:2417",
+    "key": "98084ce82cab687e28b8427107fca4f1216f20d8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 7,
+        "placed": 7
+      },
+      "PDF Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "Rating distribution over time",
+    "ownerId": "14537:2497",
+    "key": "d5e98b69e508aa8dc6bed32f574f347f274a5c83",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 2,
+        "placed": 2
+      },
+      "Emotion AI": {
+        "all": 7,
+        "placed": 7
+      },
+      "PDF Reports": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "Reviews Rating Breakdown",
+    "ownerId": "14537:2825",
+    "key": "d9febbe12cdc68bf86a55a1ffd13fd6c71bf63fc",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 7,
+        "placed": 7
+      },
+      "PDF Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "Tasks columns",
+    "ownerId": "11307:52977",
+    "key": "1622a16923f0ad2e9a2ed3444cee7f755fb2dbb1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "button",
+    "ownerId": "13831:84744",
+    "key": "37a39604d4d664fda156a8d56d3fce8dd3c59222",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "Checkbox/Variant2",
+    "ownerId": "11307:53049",
+    "key": "ac6b2725aafeaa522be0d9b9cbd6ee8138eb15d9",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "Groups header",
+    "ownerId": "13520:198197",
+    "key": "5e3e2709af25392e20f42fbcbe4ddf3440ecd91d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "Reviews Rating Breakdown",
+    "ownerId": "14537:2960",
+    "key": "863501cec764d7794b9595364c30c74780cf584b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 7,
+        "placed": 7
+      },
+      "PDF Reports": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "20616:82891",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": ".row (invoices)",
+    "ownerId": "13723:59781",
+    "key": "c8865f89acd664198624020cf63fc991855c2d19",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "Discoverability",
+    "ownerId": "14011:149381",
+    "key": "d86ad432d74eddcc92d36b941db313044146fec8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Posts": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "Graph",
+    "ownerId": "14740:82760",
+    "key": "c65092415dc32d5471d000798dfc2b89745c1cfc",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 8,
+        "placed": 8
+      },
+      "PDF Reports": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "Keywords performance cloud",
+    "ownerId": "14537:2213",
+    "key": "5e9fffdf574e8b69e38974796bda78f1a4ae8f47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 2,
+        "placed": 2
+      },
+      "Emotion AI": {
+        "all": 5,
+        "placed": 5
+      },
+      "PDF Reports": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "Roles header",
+    "ownerId": "13224:102551",
+    "key": "d85538bee42242659e0aa7fe59a3818d5df0da68",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "icon",
+    "ownerId": "10109:37746",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 6,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 7,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 32,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 3,
+        "placed": 2
+      },
+      "Discoverability": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 7,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 4,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 504,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 52,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 51,
+        "placed": 6
+      },
+      "Q&A": {
+        "all": 14,
+        "placed": 0
+      }
+    },
+    "totalAll": 682,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Auto task table header",
+    "ownerId": "11926:115865",
+    "key": "4441bf43ceaf6f07250b23dd43ab74643b6d2aa0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reviews": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Keywords performance cloud",
+    "ownerId": "14537:3095",
+    "key": "ef64922a5d8c7ef429ec321051bf1431453356f0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 4,
+        "placed": 4
+      },
+      "PDF Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Posts",
+    "ownerId": "14011:149270",
+    "key": "6c4d8558f6f15996305a364486e338940eeb84f9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Posts": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Posts table header",
+    "ownerId": "14293:7787",
+    "key": "58f37aff54b460e95609c1bc4c9529af5b0d4be0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Posts": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "elements/dropdown-1line",
+    "ownerId": "13224:102834",
+    "key": "ac9daf8f06c5556572e5871ed8082acc7b87daef",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "only top reviews",
+    "ownerId": "14479:59403",
+    "key": "a6bd7ac2ad2ee4271a60e4d966d22ec07442bc54",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "roles Header Row",
+    "ownerId": "13224:102560",
+    "key": "d52d01c1fbee62ed1723c4670595fb33da284c8b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "x-close",
+    "ownerId": "20698:7336",
+    "key": "447fac0cf5d3b53cb66887e75d2ea17b222dadfd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "G-264",
+    "ownerId": "17865:61444",
+    "key": "4f1ffba15bc68dda218c87eb2c1d935b275c380d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Home page (AKA Insights)": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Home Indicator",
+    "ownerId": "20336:22306",
+    "key": "10669dfa479d4c80aa447a725586553553607f16",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Home Indicator",
+    "ownerId": "20602:20421",
+    "key": "10669dfa479d4c80aa447a725586553553607f16",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Products.row",
+    "ownerId": "13224:102542",
+    "key": "4861562d5fff63c3a1d1a796c2dfe8bde85e7167",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Small-components/Buttons/Primary/Large",
+    "ownerId": "20336:22289",
+    "key": "7e8f4f2982ee5936e875e86c1ccdefb0b249e5d2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Small-components/Buttons/Primary/Large",
+    "ownerId": "20602:20410",
+    "key": "7e8f4f2982ee5936e875e86c1ccdefb0b249e5d2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "back",
+    "ownerId": "20336:22293",
+    "key": "7028513d234a3d179e0bd9124c13127d33c28fe0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "back",
+    "ownerId": "20602:20414",
+    "key": "7028513d234a3d179e0bd9124c13127d33c28fe0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "10020:4224",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "x-close",
+    "ownerId": "20336:22298",
+    "key": "447fac0cf5d3b53cb66887e75d2ea17b222dadfd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "checkbox_item_list",
+    "ownerId": "13224:102348",
+    "key": "6ec2de611d50aaf3cab4316b5ef3757f65bb87c2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 3,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 6,
+        "placed": 4
+      },
+      "Reputation - Tasks": {
+        "all": 23,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 4,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 10,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 7,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 3,
+        "placed": 1
+      }
+    },
+    "totalAll": 65,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Q&A table header",
+    "ownerId": "13211:842",
+    "key": "eea53fcde6253bb5d34928c08b450bf687d41751",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Questions and Answer header",
+    "ownerId": "13211:831",
+    "key": "d844af99108faa0c42c19ffc4acf596ed372ada1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Tooltip",
+    "ownerId": "13522:202665",
+    "key": "a9286398fcb6745bb4ab98dfebb1f63048f69c13",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reputation - Campaigns": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "elements/stars",
+    "ownerId": "20336:22219",
+    "key": "4153377e8be60b38515682d806efc83e5d7fb52c",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "22463:38939",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Location selection",
+    "ownerId": "21940:7139",
+    "key": "0adb630f114f8eb1b0865a5bbf1d7a462a82d9bc",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Products Header Row",
+    "ownerId": "13224:102517",
+    "key": "821d4638993758fd9e65562484a95886adb79b18",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Tasks columns mobile",
+    "ownerId": "21940:7146",
+    "key": "8cd55d4cd63320720e8245a4cf70f37959d01a1d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Templates",
+    "ownerId": "13366:118828",
+    "key": "e72068c9918d45ad82f52edd998d941e32db30b9",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Templates header",
+    "ownerId": "12493:142270",
+    "key": "e86beda666ab4d0959600ac3656a04d0d9d7f740",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reviews": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Toggle",
+    "ownerId": "10020:3883",
+    "key": "58eef9277de5f9bd165190e29222c9e772311b2d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "A control used to switch between two states: on or off.\n\n\nCODE STATUS\n------------\nLUA\n🟢 Foundation v1.0",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 1
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "locationsettings.row",
+    "ownerId": "21940:10321",
+    "key": "6759f1f83d5145d4de6ce12de7e2d7cca9b95062",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reports": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "tags/editlocation",
+    "ownerId": "14537:3361",
+    "key": "10522c492f144384b8e8b6e2017e2b0d20a22395",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "21936:15694",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      },
+      "Home page (AKA Insights)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Discoverability": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reputation overview": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "18248:52814",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Navigation": {
+        "all": 31,
+        "placed": 3
+      },
+      "Google stats": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 37,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Reputation",
+    "ownerId": "22098:57388",
+    "key": "207ca8d95a2ffa90da8241f879577d8aa5128c5e",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Review Sources",
+    "ownerId": "13366:118785",
+    "key": "259de4c925bab1a1162110cc5a3645a63595dc3f",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Toast",
+    "ownerId": "12579:87187",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 1
+      },
+      "Reviews": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "22463:40123",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "reviews template table header",
+    "ownerId": "12493:158951",
+    "key": "6cfef70bd0cedde75adafb727f0d18c8ca608495",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "tag_suggestion",
+    "ownerId": "161:18321",
+    "key": "666dff0f932fe04aaa6a20de9f50d29e146327f9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "StateLayer",
+    "ownerId": "10020:4318",
+    "key": "0df9ef817038a811ffeb21d91d058af411031924",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "StateLayer is a component that provides universal interactivity and related UI effects for other components.",
+    "pages": {
+      "My account + subscription": {
+        "all": 22,
+        "placed": 2
+      },
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 36,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 20,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 16,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 12,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 118,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "22504:40626",
+    "key": "d5e7e37b580f051e7e5a8ed7468607043879917a",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Pagination Mobile",
+    "ownerId": "20602:20394",
+    "key": "5a3bd495d8a68bf96227d499b563e93f7799e43d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Reputation",
+    "ownerId": "14485:55767",
+    "key": "621787ef368d02fc8148ee52894e7dacfadbec10",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Tasks table header",
+    "ownerId": "19080:23059",
+    "key": "7d8971e048942555f71406d38a50c5355632f458",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Toast",
+    "ownerId": "14086:90052",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Ubereats",
+    "ownerId": "21342:67254",
+    "key": "6bb30890b282adda22bea0b1faf64b0781f7130c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "roles Header Row",
+    "ownerId": "13342:31084",
+    "key": "d52d01c1fbee62ed1723c4670595fb33da284c8b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "tag_big",
+    "ownerId": "14537:3440",
+    "key": "ec3706a7bb264247bdc47f58dda73ac53bf9901a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "tag_grey_small_suggestion",
+    "ownerId": "161:18339",
+    "key": "19f2e9aaace8521fc87e7897c958a72462112c04",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "22473:41934",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "btn",
+    "ownerId": "10109:37753",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 6,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 496,
+        "placed": 1
+      },
+      "Reports": {
+        "all": 52,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 14,
+        "placed": 0
+      }
+    },
+    "totalAll": 568,
+    "totalPlaced": 1
+  },
+  {
+    "name": "SegmentedControl",
+    "ownerId": "14537:1865",
+    "key": "38e473b5c9d7d933dd152f383f9c8d5403e23ec6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Allows a user to switch between different options or views.\n\n\nCODE STATUS\n------------\nLUA\n🟢 UIBLOX\n🔺 Foundation",
+    "pages": {
+      "Emotion AI": {
+        "all": 14,
+        "placed": 1
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "22504:40429",
+    "key": "42a2a9cb964da23ee8c6750cc755c3b6fc13b78e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 1
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 1
+  },
+  {
+    "name": "icon",
+    "ownerId": "21342:143938",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 3,
+        "placed": 1
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Auto task table header mobile",
+    "ownerId": "20602:20348",
+    "key": "e23d8200032316ec8e79868ab2f1858cd4a9e21d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "20698:7529",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "22504:40623",
+    "key": "d5e7e37b580f051e7e5a8ed7468607043879917a",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Frame 2117130602",
+    "ownerId": "22504:40254",
+    "key": "f3b80b72a5deb0e568cc5ef70f92c7569d6229c6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Home Indicator",
+    "ownerId": "20698:7820",
+    "key": "10669dfa479d4c80aa447a725586553553607f16",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Invoices",
+    "ownerId": "13723:59740",
+    "key": "6bfa89170985459bd115720b318a24a054294090",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Invoices table header",
+    "ownerId": "13723:59751",
+    "key": "8f01cdfd12e5ae5dd5a08627037ee13f42f89803",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Location Settings Header Row",
+    "ownerId": "13224:102682",
+    "key": "c848d4e63b993a3e281bddc62cf6929efbaa83ea",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Pagination Mobile",
+    "ownerId": "20698:7793",
+    "key": "5a3bd495d8a68bf96227d499b563e93f7799e43d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Payment Options Wrapper",
+    "ownerId": "22463:40058",
+    "key": "73e25b90c0424c9c8937f2e5cfa4c918b0061d6c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Private Review table header",
+    "ownerId": "12493:142272",
+    "key": "31be0f0ec451cbb7d61ab1a68b8e6e12ccb08e6d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Reviews Modal",
+    "ownerId": "14537:3371",
+    "key": "9d960ec6590f9cded3b8e2d0168e750c46ad942b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Reviews and Average Ratings Graph",
+    "ownerId": "14537:1659",
+    "key": "c9c18de65ad24e56c9070b3e419688496df1f5e8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "SMB plans",
+    "ownerId": "22504:40082",
+    "key": "5e9c8fc64074df1198745b842d337e1c5afbeb52",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Small-components/Buttons/Primary/Large",
+    "ownerId": "20698:7809",
+    "key": "7e8f4f2982ee5936e875e86c1ccdefb0b249e5d2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Tasks columns",
+    "ownerId": "20698:7616",
+    "key": "1622a16923f0ad2e9a2ed3444cee7f755fb2dbb1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Tasks table header",
+    "ownerId": "14485:55689",
+    "key": "7d8971e048942555f71406d38a50c5355632f458",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation overview": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "back",
+    "ownerId": "20698:7813",
+    "key": "7028513d234a3d179e0bd9124c13127d33c28fe0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Q&A": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "btn",
+    "ownerId": "21342:143945",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "check-circle",
+    "ownerId": "161:18310",
+    "key": "977651896fee83d7e4c49883c24d54c656a609c7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "22463:40157",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "fields/field-icon",
+    "ownerId": "22463:40186",
+    "key": "0ee777cdb8541f173593bd191c60fb1c7aa20c98",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "21342:144106",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "22504:40629",
+    "key": "7c905282e1d62a5938bd4337b9e6cdd4c0e47481",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "13224:102185",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 8,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 51,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 202,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 29,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 29,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 200,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 184,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 103,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 92,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 50,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 13,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 50,
+        "placed": 0
+      }
+    },
+    "totalAll": 1011,
+    "totalPlaced": 0
+  },
+  {
+    "name": "checkbox_item",
+    "ownerId": "13224:102337",
+    "key": "598c0fe4e43f11cc06e34d7bcea1f26977ed39ea",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 6,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 18,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 24,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 129,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 24,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 54,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 42,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 48,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 15,
+        "placed": 0
+      }
+    },
+    "totalAll": 360,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "20336:22475",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 25,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 92,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 4,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 2,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 6,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 25,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 16,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 42,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 66,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 14,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 10,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 310,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "12493:142435",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 220,
+        "placed": 0
+      }
+    },
+    "totalAll": 220,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/platforms",
+    "ownerId": "12296:127424",
+    "key": "24387dd4e6ab275e78b24a03eb432de1357a5b2b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Discoverability": {
+        "all": 36,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 12,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 36,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 24,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 95,
+        "placed": 0
+      }
+    },
+    "totalAll": 203,
+    "totalPlaced": 0
+  },
+  {
+    "name": "checkbox_item_list",
+    "ownerId": "13211:789",
+    "key": "6ec2de611d50aaf3cab4316b5ef3757f65bb87c2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 27,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 5,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 18,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 8,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 40,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 73,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 8,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 5,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 14,
+        "placed": 0
+      }
+    },
+    "totalAll": 199,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Filter List/sub-selection",
+    "ownerId": "13224:102357",
+    "key": "c30b242cc5bba22724c237f9a8db23c651ab8164",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 4,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 11,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 7,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 68,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 14,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 26,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 22,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 24,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 7,
+        "placed": 0
+      }
+    },
+    "totalAll": 183,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "12493:142327",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 175,
+        "placed": 0
+      }
+    },
+    "totalAll": 175,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Filter List/nested-selection",
+    "ownerId": "13224:102366",
+    "key": "90f3a3700f6df898974463d07d984e2a2dd5899e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Reputation - Tasks": {
+        "all": 91,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 44,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 13,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 164,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "20602:19991",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 1,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 50,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 5,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 18,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 35,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 37,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 157,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "13224:102535",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 8,
+        "placed": 0
+      },
+      "My account + subscription": {
+        "all": 42,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 30,
+        "placed": 0
+      },
+      "Home page (AKA Insights)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 64,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 1,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 151,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "13831:84514",
+    "key": "f5d651cca2fc6824ac67df2f1674c09b5a2b596e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 150,
+        "placed": 0
+      }
+    },
+    "totalAll": 150,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Nav Btn",
+    "ownerId": "13831:84520",
+    "key": "0a478f99ee3d6c2e8f31995de353c2be71855252",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 150,
+        "placed": 0
+      }
+    },
+    "totalAll": 150,
+    "totalPlaced": 0
+  },
+  {
+    "name": "SelectionCursor",
+    "ownerId": "10020:4278",
+    "key": "b8c014049a6692cab775d6ca5ffb58372b1237ab",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "A mechanism for reusing cursor objects for gamepad support.",
+    "pages": {
+      "My account + subscription": {
+        "all": 22,
+        "placed": 0
+      },
+      "Settings - Primary and Company admin": {
+        "all": 4,
+        "placed": 0
+      },
+      "Emotion AI": {
+        "all": 36,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 20,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 16,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 12,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 118,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "20658:23493",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 53,
+        "placed": 0
+      },
+      "Posts": {
+        "all": 26,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 5,
+        "placed": 0
+      },
+      "Extras": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 85,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Close Tab Btn",
+    "ownerId": "13831:84455",
+    "key": "4a11376891769574218e2eeb7bbee398681fbece",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 60,
+        "placed": 0
+      }
+    },
+    "totalAll": 60,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favicon",
+    "ownerId": "13831:84450",
+    "key": "37993611a63b37a3338eac0aa89f6ba37986dea5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 60,
+        "placed": 0
+      }
+    },
+    "totalAll": 60,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Tab",
+    "ownerId": "13831:84468",
+    "key": "39539e33570ecc415a7fa3cb5dda906e0cb605fb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 60,
+        "placed": 0
+      }
+    },
+    "totalAll": 60,
+    "totalPlaced": 0
+  },
+  {
+    "name": "favicon1",
+    "ownerId": "13831:84444",
+    "key": "77787afe88b6414936e74ae4d1bd799c24856729",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 60,
+        "placed": 0
+      }
+    },
+    "totalAll": 60,
+    "totalPlaced": 0
+  },
+  {
+    "name": "check-box-round-24px 1",
+    "ownerId": "22468:39415",
+    "key": "9f5d086d8919b7d88b19e5e7aed9b78965227bd8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 48,
+        "placed": 0
+      }
+    },
+    "totalAll": 48,
+    "totalPlaced": 0
+  },
+  {
+    "name": "input-wrapper",
+    "ownerId": "13211:772",
+    "key": "97511ab46e12fd30e8371fa7eda05265d5b2d324",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Emotion AI": {
+        "all": 5,
+        "placed": 0
+      },
+      "Reputation - Tasks": {
+        "all": 11,
+        "placed": 0
+      },
+      "Reports": {
+        "all": 2,
+        "placed": 0
+      },
+      "Reputation - Campaigns": {
+        "all": 10,
+        "placed": 0
+      },
+      "Reviews": {
+        "all": 9,
+        "placed": 0
+      },
+      "Google stats": {
+        "all": 1,
+        "placed": 0
+      },
+      "Q&A": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 40,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Divider",
+    "ownerId": "13831:84593",
+    "key": "37d5e08b20648954774a1d30770d802a958ee9ad",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favorite Btn",
+    "ownerId": "13831:84565",
+    "key": "6165dda306b95168a2ff2193b8d1aa0ca82bcb5a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mac Controls",
+    "ownerId": "13831:84432",
+    "key": "305b08e1e726e1dc886dc495ab5aca84ce852752",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "New Tab Btn",
+    "ownerId": "13831:84491",
+    "key": "2310c6dbb55df49c852ae3e5b130794e1719e388",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search Tabs Btn",
+    "ownerId": "13831:84421",
+    "key": "c1be55d8e184f8cfe247187389e6a69e6c3c4be0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar",
+    "ownerId": "13831:84575",
+    "key": "dd2816a9c9032add7dfaf1c84823885feb83e550",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar Btn",
+    "ownerId": "13831:84535",
+    "key": "8e2ed4c2766274fe58d0ca3df4a79f3a3de2c22b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Authentication": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/color",
+    "ownerId": "20336:22159",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reputation - Campaigns": {
+        "all": 25,
+        "placed": 0
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "21963:2636",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 5,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 10,
+        "placed": 0
+      },
+      "Reputation overview": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 21,
+    "totalPlaced": 0
+  },
+  {
+    "name": "btn",
+    "ownerId": "22468:39246",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 9,
+        "placed": 0
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 0
+  },
+  {
+    "name": "SegmentedControl",
+    "ownerId": "22504:40073",
+    "key": "11dfdfabd9c3471318c0d3682ac58e7e923b3c8b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Replace the subcomponent to change state. Be sure to hide the Divider if it is tangent to the Selector.",
+    "pages": {
+      "My account + subscription": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Nav Btn",
+    "ownerId": "22463:38910",
+    "key": "0a478f99ee3d6c2e8f31995de353c2be71855252",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 5,
+        "placed": 0
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Configuration",
+    "ownerId": "10020:3814",
+    "key": "8baf4522bfbd005a4d121c26b4ff589e1b1295cb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "DefaultCursor",
+    "ownerId": "10020:3776",
+    "key": "0778a00eb1bde31b3e11338a9f31c1088a65a9b5",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Interactable",
+    "ownerId": "10020:3821",
+    "key": "88fe0b3e0437b204ac1cf66c2e8c869451fc1e87",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Knob",
+    "ownerId": "10020:3837",
+    "key": "d268b94a191b5ed796e19dd1012a3a0384dad554",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Knob is a subcomponent used for Toggles, Sliders, and Radar.",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "StateLayerMode/Default",
+    "ownerId": "10020:3803",
+    "key": "84852071aad45453f7f2bf0df721d1612312fb1e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Settings - Primary and Company admin": {
+        "all": 1,
+        "placed": 0
+      },
+      "Discoverability": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "payment_option",
+    "ownerId": "22463:40010",
+    "key": "64fcf15e4aa6ac472db365ccef722d930f1bece1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "22463:40015",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "21342:143797",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Reviews": {
+        "all": 3,
+        "placed": 0
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Close Tab Btn",
+    "ownerId": "22463:38845",
+    "key": "4a11376891769574218e2eeb7bbee398681fbece",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favicon",
+    "ownerId": "22463:38840",
+    "key": "37993611a63b37a3338eac0aa89f6ba37986dea5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Tab",
+    "ownerId": "22463:38858",
+    "key": "39539e33570ecc415a7fa3cb5dda906e0cb605fb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "favicon1",
+    "ownerId": "22463:38834",
+    "key": "77787afe88b6414936e74ae4d1bd799c24856729",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "22468:39239",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Account",
+    "ownerId": "22463:38929",
+    "key": "4360ec5da45b32120bf386fdd0ffaa4fce412442",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "22463:38904",
+    "key": "f5d651cca2fc6824ac67df2f1674c09b5a2b596e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Divider",
+    "ownerId": "22463:38937",
+    "key": "37d5e08b20648954774a1d30770d802a958ee9ad",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favorite Btn",
+    "ownerId": "22463:38777",
+    "key": "6165dda306b95168a2ff2193b8d1aa0ca82bcb5a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Forward",
+    "ownerId": "22463:38919",
+    "key": "da0aead8dbc726a83a6f196240d27806b96d53a7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "22504:40526",
+    "key": "42a2a9cb964da23ee8c6750cc755c3b6fc13b78e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mac Controls",
+    "ownerId": "22463:38822",
+    "key": "305b08e1e726e1dc886dc495ab5aca84ce852752",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "New Tab Btn",
+    "ownerId": "22463:38881",
+    "key": "2310c6dbb55df49c852ae3e5b130794e1719e388",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Reload",
+    "ownerId": "22463:38923",
+    "key": "4c287958169a6b3de12ebfdfbc7679f808a8be47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search Tabs Btn",
+    "ownerId": "22463:38811",
+    "key": "c1be55d8e184f8cfe247187389e6a69e6c3c4be0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar",
+    "ownerId": "22463:38787",
+    "key": "dd2816a9c9032add7dfaf1c84823885feb83e550",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar Btn",
+    "ownerId": "22463:38746",
+    "key": "8e2ed4c2766274fe58d0ca3df4a79f3a3de2c22b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Settings",
+    "ownerId": "22463:38931",
+    "key": "261df4a5d7d79995770a20a3b08a79ea94293820",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/color",
+    "ownerId": "22463:40063",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "My account + subscription": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  }
+]

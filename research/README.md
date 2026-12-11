@@ -72,6 +72,26 @@ verified.
 | Quick-start logo SVGs | `../reference/brand-assets/quick-start/logos/` | `legacy-logo-dark.svg`, `legacy-logo-light.svg`, `legacy-wave-mark.svg`; bytes identical to `origin/main` `obenan-logo-{dark,light}.svg` | 2026-08-16 copy | Reuse-only identity asset | Authority for new surfaces unresolved (DR-D01); usage of the spectrum unresolved (DR-D07) | current asset, authority unresolved | DR-D01, DR-D07; identity router row |
 | Workspace provenance files | [../SOURCE_PROVENANCE.md](../SOURCE_PROVENANCE.md), [../VERIFICATION.md](../VERIFICATION.md), [../DECISIONS_LOG.md](../DECISIONS_LOG.md), [../MANIFEST.sha256](../MANIFEST.sha256), [../FILE_INDEX.tsv](../FILE_INDEX.tsv) | Where the starter files came from, how they were verified, and which decisions are already recorded | 2026-08-16 | Integrity checks; decision history | Cover the starter package, not the August research | current | Lock manifest |
 
+## Family D: product Figma inventory (December 2026)
+
+Run: `design/2026-12-product-figma-inventory/`. Executor: one Claude Code
+session and one subagent; read-only in Figma through the connector and in the
+founder's signed-in dashboard session. Run state `OBSERVED_EVIDENCE /
+NOT_DESIGN_APPROVAL`: everything here is what the files and the live dashboard
+showed on 2026-12-11. Nothing in it is a token, a component contract or a
+design decision; Figma flow files rank 7 in the source precedence of
+`TOKEN_COMPONENT_CONTRACT_v1.md`, so a value found only here is a candidate.
+
+| Title | Path | Research question | Source scope | Cutoff | Intended uses | Limitations | Status | Informs |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Run README | [design/2026-12-product-figma-inventory/README.md](design/2026-12-product-figma-inventory/README.md) | What the six product Figma files contain and how this run read them | Run metadata: file keys, method, read limits | 2026-12-11 | Orientation; freshness and provenance | Not a finding by itself | evidence (run record) | Freshness register; LIBRARY_MAP |
+| Figma sources | [design/2026-12-product-figma-inventory/FIGMA_SOURCES.md](design/2026-12-product-figma-inventory/FIGMA_SOURCES.md) | Which files, pages and developer-ready pages are in scope | Six product Figma files: pages, node IDs, green markers, subscribed team libraries | 2026-12-11 | Choosing the file and page to open for a surface | Library-to-file mapping not verified; out-of-scope files not read | evidence | Per-file inventories; TASK_ROUTER FIGINV |
+| Per-file inventories | [design/2026-12-product-figma-inventory/inventory/](design/2026-12-product-figma-inventory/inventory/) | Which frames, library components and styles each file uses, page by page | Frames per page, library components with instance counts, styles; Markdown plus JSON | 2026-12-11 | Finding an existing component and where it is used before adding one | Counts cover the pages read on 2026-12-11; values are observed, not approved | evidence | Component inventory; observed tokens |
+| Screens | [design/2026-12-product-figma-inventory/screens/](design/2026-12-product-figma-inventory/screens/) | What the developer-ready frames look like | PNG captures, long edge 1440 px | 2026-12-11 | Visual reference beside an inventory row | Captures, not specs; no interaction states | evidence | Live comparison; design reviews |
+| Component inventory | [design/2026-12-product-figma-inventory/COMPONENT_INVENTORY.md](design/2026-12-product-figma-inventory/COMPONENT_INVENTORY.md) | Which components exist and which overlap or duplicate | Library components across the read files, grouped by name and key | 2026-12-11 | Reuse check before a new component; deduplication proposals | Roles are proposals; Common UI mapping `PARTIAL` | evidence | TCC section 5; DR-D12 |
+| Observed tokens | [design/2026-12-product-figma-inventory/OBSERVED_TOKENS.md](design/2026-12-product-figma-inventory/OBSERVED_TOKENS.md) | Which paint, text and variable values the files define or use unbound | Paint styles, text styles, variables, unbound colours and fonts in the read files | 2026-12-11 | Candidates for DR-D05, DR-D06, DR-D08 | Candidates only, per TCC section 1 | evidence | DR-D05, DR-D06, DR-D08; TCC section 3 |
+| Live comparison | [design/2026-12-product-figma-inventory/LIVE_COMPARISON.md](design/2026-12-product-figma-inventory/LIVE_COMPARISON.md) | Where the live dashboard differs from the Figma files | Section landing pages at agent.obenan.ai, one account group, read-only | 2026-12-11 | Drift evidence for the token decisions | Landing pages only; no drawers, modals, mobile or dark mode | evidence | DR-D05, DR-D06, DR-D08; DRIFT register |
+
 ## Declared gaps and material not yet audited
 
 - The FULL Gleb archive (382 files, release asset) remains a separate
@@ -85,6 +105,12 @@ verified.
   `12150:41709` and four frames), Brand `H3KZZ7qkFhFQLcCxBGtw1j` (cover
   `39:29`); pages beyond the covers were not enumerable through the
   connector.
+- Product Figma files: the six files in
+  `design/2026-12-product-figma-inventory/FIGMA_SOURCES.md` were enumerated
+  page by page on 2026-12-11, which covers the Brand pages beyond its cover.
+  `OkXCFToKDIyje58fjdIoXt`, the Design Kit `8QpdzNKUeLPAhBzcUkzeuV` and
+  Website Dec 2025 were out of scope and were not read page by page; the
+  mapping from subscribed team libraries to files is not verified.
 - whole-brain repository: inspected read-only at HEAD `4c895a0ff` and
   `origin/main` `916701da3` / `1e5f93241`; not bundled; deployment and live
   state not verified.

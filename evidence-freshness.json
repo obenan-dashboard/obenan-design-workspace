@@ -23,6 +23,72 @@
       "observedThrough": "2026-08-19",
       "sourceRevision": "whole-brain HEAD 4c895a0ff; origin/main 1e5f93241",
       "reverifyAfter": "2026-11-17"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/README.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma files ExtibQ2Swr89k1Wh13gKM7, uhgpvEa6S1GHJDVdZLIPC5, H3KZZ7qkFhFQLcCxBGtw1j, 377qtnKhMwwDn41NxGz8mA, zXNtlYotBEYKpqCJG1isn1, 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/FIGMA_SOURCES.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma files ExtibQ2Swr89k1Wh13gKM7, uhgpvEa6S1GHJDVdZLIPC5, H3KZZ7qkFhFQLcCxBGtw1j, 377qtnKhMwwDn41NxGz8mA, zXNtlYotBEYKpqCJG1isn1, 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/COMPONENT_INVENTORY.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma files ExtibQ2Swr89k1Wh13gKM7, uhgpvEa6S1GHJDVdZLIPC5, H3KZZ7qkFhFQLcCxBGtw1j, 377qtnKhMwwDn41NxGz8mA, zXNtlYotBEYKpqCJG1isn1, 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/OBSERVED_TOKENS.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma files ExtibQ2Swr89k1Wh13gKM7, uhgpvEa6S1GHJDVdZLIPC5, H3KZZ7qkFhFQLcCxBGtw1j, 377qtnKhMwwDn41NxGz8mA, zXNtlYotBEYKpqCJG1isn1, 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/LIVE_COMPARISON.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Production dashboard landing views as rendered on 2026-12-11; Figma file ExtibQ2Swr89k1Wh13gKM7 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/v1-dev-reputation.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file ExtibQ2Swr89k1Wh13gKM7 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/v1-dev-indexability.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file uhgpvEa6S1GHJDVdZLIPC5 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/brand.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file H3KZZ7qkFhFQLcCxBGtw1j as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/emails.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file 377qtnKhMwwDn41NxGz8mA as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/onboarding-dec-2025.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file zXNtlYotBEYKpqCJG1isn1 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "research/design/2026-12-product-figma-inventory/inventory/starter-user-flow.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
     }
   ]
 }

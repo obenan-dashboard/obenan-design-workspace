@@ -1,0 +1,2484 @@
+[
+  {
+    "name": "icons/icons",
+    "ownerId": "1:2483",
+    "key": "768c08a6585ab1bef64473bbd9f551b862e9ddae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2383,
+        "placed": 1313
+      }
+    },
+    "totalAll": 2383,
+    "totalPlaced": 1313
+  },
+  {
+    "name": "icon",
+    "ownerId": "1:2789",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 646,
+        "placed": 616
+      }
+    },
+    "totalAll": 646,
+    "totalPlaced": 616
+  },
+  {
+    "name": "logo_small",
+    "ownerId": "1:2599",
+    "key": "67d2a57d56144e6692732f396e8fab8f13ebf8f1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 276,
+        "placed": 265
+      }
+    },
+    "totalAll": 276,
+    "totalPlaced": 265
+  },
+  {
+    "name": "tag_big",
+    "ownerId": "8:3002",
+    "key": "0511496c7278d01a6ed0f206a1cde424424ff374",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 194,
+        "placed": 193
+      }
+    },
+    "totalAll": 194,
+    "totalPlaced": 193
+  },
+  {
+    "name": "field_description",
+    "ownerId": "8:3167",
+    "key": "7454c35fe976cec2fbacc7c75c5365e9d82204c7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 126,
+        "placed": 126
+      }
+    },
+    "totalAll": 126,
+    "totalPlaced": 126
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "1:2729",
+    "key": "252a0d9d67bbc7f37c15dc9dafe32dc9c633897e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 810,
+        "placed": 120
+      }
+    },
+    "totalAll": 810,
+    "totalPlaced": 120
+  },
+  {
+    "name": "btn",
+    "ownerId": "1:1866",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 152,
+        "placed": 118
+      }
+    },
+    "totalAll": 152,
+    "totalPlaced": 118
+  },
+  {
+    "name": "G-301",
+    "ownerId": "1:3151",
+    "key": "9d089fc61aea7b47ab8fefb113403fd3a71aa7d6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 100,
+        "placed": 100
+      }
+    },
+    "totalAll": 100,
+    "totalPlaced": 100
+  },
+  {
+    "name": "G-264",
+    "ownerId": "1:3215",
+    "key": "4f1ffba15bc68dda218c87eb2c1d935b275c380d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 94,
+        "placed": 94
+      }
+    },
+    "totalAll": 94,
+    "totalPlaced": 94
+  },
+  {
+    "name": "work_hours",
+    "ownerId": "8:3176",
+    "key": "74e166a01b5f45bf79f0950ddccb12561d0efd34",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 90,
+        "placed": 90
+      }
+    },
+    "totalAll": 90,
+    "totalPlaced": 90
+  },
+  {
+    "name": ".row",
+    "ownerId": "8:2694",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 82,
+        "placed": 82
+      }
+    },
+    "totalAll": 82,
+    "totalPlaced": 82
+  },
+  {
+    "name": "elements/dropdown-1line",
+    "ownerId": "1:3138",
+    "key": "cd73a0a15110c89dee0b3ad5ab810e5e5fec9b29",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 66,
+        "placed": 66
+      }
+    },
+    "totalAll": 66,
+    "totalPlaced": 66
+  },
+  {
+    "name": "btn",
+    "ownerId": "8:2533",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 81,
+        "placed": 64
+      }
+    },
+    "totalAll": 81,
+    "totalPlaced": 64
+  },
+  {
+    "name": "buttons/menu",
+    "ownerId": "1:3470",
+    "key": "b1e6aec4fa3826f543e03b5b9981eec3f9125439",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 54,
+        "placed": 54
+      }
+    },
+    "totalAll": 54,
+    "totalPlaced": 54
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "1:277",
+    "key": "402acbf2ffab6d195ed6385dd6ab259401aae1be",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 55,
+        "placed": 53
+      }
+    },
+    "totalAll": 55,
+    "totalPlaced": 53
+  },
+  {
+    "name": "buttons/icon-36",
+    "ownerId": "1:3454",
+    "key": "19fa0c982a73b8d60b61edbc3d4d1e7c8e7b9e38",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 38,
+        "placed": 38
+      }
+    },
+    "totalAll": 38,
+    "totalPlaced": 38
+  },
+  {
+    "name": "tags/color",
+    "ownerId": "8:2165",
+    "key": "565960f232fb252d8b6fcddc67c8f395315d5ee9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 77,
+        "placed": 33
+      }
+    },
+    "totalAll": 77,
+    "totalPlaced": 33
+  },
+  {
+    "name": "fields/field-icon",
+    "ownerId": "547:19939",
+    "key": "0ee777cdb8541f173593bd191c60fb1c7aa20c98",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 33,
+        "placed": 33
+      }
+    },
+    "totalAll": 33,
+    "totalPlaced": 33
+  },
+  {
+    "name": "Filter List/sub-selection",
+    "ownerId": "11:8940",
+    "key": "c30b242cc5bba22724c237f9a8db23c651ab8164",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 39,
+        "placed": 31
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 31
+  },
+  {
+    "name": ".row",
+    "ownerId": "1:2985",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 29,
+        "placed": 29
+      }
+    },
+    "totalAll": 29,
+    "totalPlaced": 29
+  },
+  {
+    "name": "Filter List/nested-selection",
+    "ownerId": "11:8949",
+    "key": "90f3a3700f6df898974463d07d984e2a2dd5899e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 35,
+        "placed": 28
+      }
+    },
+    "totalAll": 35,
+    "totalPlaced": 28
+  },
+  {
+    "name": "checkbox",
+    "ownerId": "1:2723",
+    "key": "c91fab9c6ee248bbb81f928d879ab5f38084faac",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 212,
+        "placed": 26
+      }
+    },
+    "totalAll": 212,
+    "totalPlaced": 26
+  },
+  {
+    "name": "Reviews header",
+    "ownerId": "8:2518",
+    "key": "630620b4224f7f103c139d674b5d804b4d93acfb",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 26
+  },
+  {
+    "name": ".row",
+    "ownerId": "11:9121",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 24
+  },
+  {
+    "name": ".row/Campaign_row",
+    "ownerId": "8:3106",
+    "key": "98c3a55da47f13d15f40ce7446507af387b25a88",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 24
+  },
+  {
+    "name": "tag_suggestion",
+    "ownerId": "8:3181",
+    "key": "666dff0f932fe04aaa6a20de9f50d29e146327f9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 24
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "1:2025",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 21,
+        "placed": 21
+      }
+    },
+    "totalAll": 21,
+    "totalPlaced": 21
+  },
+  {
+    "name": "icon",
+    "ownerId": "1:1831",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 89,
+        "placed": 20
+      }
+    },
+    "totalAll": 89,
+    "totalPlaced": 20
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "11:9063",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 44,
+        "placed": 20
+      }
+    },
+    "totalAll": 44,
+    "totalPlaced": 20
+  },
+  {
+    "name": "Cursors / Figma",
+    "ownerId": "1:325",
+    "key": "eec608d5f61299efcac722e8babe62d56089d8e6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 20,
+        "placed": 20
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 20
+  },
+  {
+    "name": ".rowmobile",
+    "ownerId": "1429:31290",
+    "key": "758b09c642c4b34cdc6aa81be8fd5e1072796644",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 19
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "1423:29816",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 19
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "8:3069",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 42,
+        "placed": 18
+      }
+    },
+    "totalAll": 42,
+    "totalPlaced": 18
+  },
+  {
+    "name": ".row/Campaign_row",
+    "ownerId": "11:10388",
+    "key": "98c3a55da47f13d15f40ce7446507af387b25a88",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 18,
+    "totalPlaced": 18
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "8:3130",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 34,
+        "placed": 16
+      }
+    },
+    "totalAll": 34,
+    "totalPlaced": 16
+  },
+  {
+    "name": "Tasks header/Campaigns table header",
+    "ownerId": "8:3011",
+    "key": "740eb3c0bd293e354735f8f7733f15c5d75b92cc",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": ".row",
+    "ownerId": "11:13113",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 13,
+        "placed": 13
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": ".row (q&a)",
+    "ownerId": "11:18424",
+    "key": "86f6cdc47b64a1697edba421b236975b7287b76d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 13,
+        "placed": 13
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": ".row (posts)",
+    "ownerId": "11:17569",
+    "key": "e3c25bf65d4a1ffc8805d84344d1527f988fa8fd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "tag_grey_small",
+    "ownerId": "11:19028",
+    "key": "a11eff634559f6b3d8fcb7110bbafde95fa779d8",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:372",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 455,
+        "placed": 11
+      }
+    },
+    "totalAll": 455,
+    "totalPlaced": 11
+  },
+  {
+    "name": "elements/paginator-numberic",
+    "ownerId": "1423:30012",
+    "key": "411bd018c53debb11b6286bca035be5b8157e079",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 11,
+    "totalPlaced": 11
+  },
+  {
+    "name": "Filter-header",
+    "ownerId": "11:8909",
+    "key": "54017aeeb1389a95b6b9784925898dcf5eff3d35",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 12,
+        "placed": 10
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 10
+  },
+  {
+    "name": ".row (invoices)",
+    "ownerId": "547:20116",
+    "key": "c8865f89acd664198624020cf63fc991855c2d19",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "547:19905",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1423:29507",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 25,
+        "placed": 8
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Tasks header",
+    "ownerId": "1423:29989",
+    "key": "204f7d3d05f3cd0ff2341b8824fbb9afaef509f7",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:1700",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 94,
+        "placed": 7
+      }
+    },
+    "totalAll": 94,
+    "totalPlaced": 7
+  },
+  {
+    "name": "input-wrapper",
+    "ownerId": "11:8914",
+    "key": "97511ab46e12fd30e8371fa7eda05265d5b2d324",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 10,
+        "placed": 7
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "1:202",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Keywords performance cloud",
+    "ownerId": "8:1960",
+    "key": "5e9fffdf574e8b69e38974796bda78f1a4ae8f47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Rating distribution over time",
+    "ownerId": "8:2190",
+    "key": "d5e98b69e508aa8dc6bed32f574f347f274a5c83",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Toast",
+    "ownerId": "547:19844",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "buttons/text-56",
+    "ownerId": "1:3131",
+    "key": "14344126bd5ab225f63015566cd6a02d81be8f02",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Action Row",
+    "ownerId": "165:14354",
+    "key": "aa6925a4fca0c6efe3ec90c668b1a86d86b6bff7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "Impression Row",
+    "ownerId": "165:14345",
+    "key": "ff69fdaefd8080fb18f82b6fb5c219f78ebfc6be",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "fields/field-gray-icon",
+    "ownerId": "547:19978",
+    "key": "2c6dff4bd62d6ef51f97ec1145e23de63d9dc00b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "1060:19631",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 10,
+        "placed": 5
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Toast",
+    "ownerId": "1:3252",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 6,
+        "placed": 5
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Tasks header",
+    "ownerId": "8:2874",
+    "key": "204f7d3d05f3cd0ff2341b8824fbb9afaef509f7",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Location info",
+    "ownerId": "1432:46552",
+    "key": "cc2809f17b1b7fc760813f8dfbfba3b61e63007b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Tasks table header",
+    "ownerId": "8:2897",
+    "key": "7d8971e048942555f71406d38a50c5355632f458",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "fields/field-gray",
+    "ownerId": "547:20012",
+    "key": "8f37a7cd2840da1b791fd284e6236b59c83ba548",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "checkbox_item",
+    "ownerId": "11:8920",
+    "key": "598c0fe4e43f11cc06e34d7bcea1f26977ed39ea",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 116,
+        "placed": 3
+      }
+    },
+    "totalAll": 116,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Auto reply rules, reviews",
+    "ownerId": "11:9289",
+    "key": "c7b49418464f0f6310f92ef583a3db789728d9ae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Locations header",
+    "ownerId": "1:2604",
+    "key": "de716ee73ae15541cc4c9f79434ce7b46e54c20b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Reputation",
+    "ownerId": "8:2975",
+    "key": "621787ef368d02fc8148ee52894e7dacfadbec10",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "buttons/text-56-circle",
+    "ownerId": "11:14289",
+    "key": "969e72bab07a0faca4f7c5d73217703f1200f409",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "1429:30253",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1420:23524",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 26,
+        "placed": 2
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 2
+  },
+  {
+    "name": "checkbox_item_list",
+    "ownerId": "11:8931",
+    "key": "6ec2de611d50aaf3cab4316b5ef3757f65bb87c2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 19,
+        "placed": 2
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Toggle",
+    "ownerId": "11:19219",
+    "key": "58eef9277de5f9bd165190e29222c9e772311b2d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "A control used to switch between two states: on or off.\n\n\nCODE STATUS\n------------\nLUA\n🟢 Foundation v1.0",
+    "pages": {
+      "Onboarding flow": {
+        "all": 3,
+        "placed": 2
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Campaigns header",
+    "ownerId": "11:10373",
+    "key": "a39df658fc13c7a2e4bdc045b96c90851ac1262c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Discoverability",
+    "ownerId": "11:9261",
+    "key": "cd6a50cdad62dde20c79ac01057a3d4ab9fa1086",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Filter Panel",
+    "ownerId": "11:13051",
+    "key": "1706f2fd7e61384e939972b56f8be96ae5bc57ae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Invoices",
+    "ownerId": "547:20075",
+    "key": "6bfa89170985459bd115720b318a24a054294090",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Rating Variance",
+    "ownerId": "165:13423",
+    "key": "410bc8a57bec77fa8ad05c03d0cdb932d7201ac6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Reviews table header",
+    "ownerId": "11:8973",
+    "key": "133371a44ab03ef94a0b62b6cf74d69ba94a61aa",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Tasks columns mobile",
+    "ownerId": "1429:31247",
+    "key": "b6b8345817854665c429c089fe1966b627e728de",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "547:20046",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "graph/table selector",
+    "ownerId": "165:13421",
+    "key": "27ef7f56f950315f073d745e5c5d0bbff4d22bb1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "op_header",
+    "ownerId": "1:2163",
+    "key": "036b60ec37fbbcb6c9e4724f5848f13fbe978649",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "op_header",
+    "ownerId": "1060:19609",
+    "key": "6d64d3f5aa92bb6e2c6f6e8d7ffb566ec0815fb9",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "tag_grey_small_suggestion",
+    "ownerId": "11:19037",
+    "key": "19f2e9aaace8521fc87e7897c958a72462112c04",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Component 1",
+    "ownerId": "1432:46392",
+    "key": "11a0b0ccf25938a1f30efa2826de2b017f36b148",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 1
+  },
+  {
+    "name": "elements/dropdown-1line",
+    "ownerId": "1432:46398",
+    "key": "ac9daf8f06c5556572e5871ed8082acc7b87daef",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Bulk Edit Top Modal",
+    "ownerId": "1432:46412",
+    "key": "f3296948c3f8623fe97aa5e49de38bc3216ec396",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Channel performance statistics",
+    "ownerId": "165:13747",
+    "key": "98084ce82cab687e28b8427107fca4f1216f20d8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Component 1",
+    "ownerId": "547:19973",
+    "key": "11a0b0ccf25938a1f30efa2826de2b017f36b148",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Discoverability",
+    "ownerId": "11:17597",
+    "key": "d86ad432d74eddcc92d36b941db313044146fec8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Footer",
+    "ownerId": "1:2435",
+    "key": "54bf37c34e82ccece8c83284bd12cc061986422e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Graph",
+    "ownerId": "165:11935",
+    "key": "c65092415dc32d5471d000798dfc2b89745c1cfc",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Invoices table header",
+    "ownerId": "547:20086",
+    "key": "8f01cdfd12e5ae5dd5a08627037ee13f42f89803",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Keywords performance cloud",
+    "ownerId": "165:14097",
+    "key": "ef64922a5d8c7ef429ec321051bf1431453356f0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Posts",
+    "ownerId": "11:17494",
+    "key": "6c4d8558f6f15996305a364486e338940eeb84f9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Posts table header",
+    "ownerId": "11:17525",
+    "key": "58f37aff54b460e95609c1bc4c9529af5b0d4be0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Q&A table header",
+    "ownerId": "11:18390",
+    "key": "eea53fcde6253bb5d34928c08b450bf687d41751",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Questions and Answer header",
+    "ownerId": "11:18379",
+    "key": "d844af99108faa0c42c19ffc4acf596ed372ada1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Reviews Rating Breakdown",
+    "ownerId": "165:13827",
+    "key": "d9febbe12cdc68bf86a55a1ffd13fd6c71bf63fc",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Reviews Rating Breakdown",
+    "ownerId": "165:13962",
+    "key": "863501cec764d7794b9595364c30c74780cf584b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Tasks columns",
+    "ownerId": "11:13073",
+    "key": "1622a16923f0ad2e9a2ed3444cee7f755fb2dbb1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "btn",
+    "ownerId": "203:20182",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "button",
+    "ownerId": "173:17644",
+    "key": "37a39604d4d664fda156a8d56d3fce8dd3c59222",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "buttons/text-56",
+    "ownerId": "1:2592",
+    "key": "3eec860a3a0f29a4a43cb9dd3bd7136620ccb3d4",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "check-circle",
+    "ownerId": "11:19046",
+    "key": "977651896fee83d7e4c49883c24d54c656a609c7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "competitor_tile",
+    "ownerId": "1060:19691",
+    "key": "da9c72cb7b24c8de561de146dc477a9e1157157a",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "input_field",
+    "ownerId": "173:17632",
+    "key": "e4a32cdeffec724d6bd832846e73aa06739e8968",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "input_field",
+    "ownerId": "1420:24017",
+    "key": "d43d69f5e218cafe766bec2bbc5aa90df9cb355c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "tags/editlocation",
+    "ownerId": "165:11926",
+    "key": "10522c492f144384b8e8b6e2017e2b0d20a22395",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "1420:23833",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:2615",
+    "key": "7329ecb36d89f9f67af83f0531cba8d6679bc53e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 81,
+        "placed": 0
+      }
+    },
+    "totalAll": 81,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/platforms",
+    "ownerId": "1:2957",
+    "key": "24387dd4e6ab275e78b24a03eb432de1357a5b2b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 66,
+        "placed": 0
+      }
+    },
+    "totalAll": 66,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:3313",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 43,
+        "placed": 0
+      }
+    },
+    "totalAll": 43,
+    "totalPlaced": 0
+  },
+  {
+    "name": "logo",
+    "ownerId": "1:368",
+    "key": "7484a3e16197b06bffc50931884b7234b87b9ff6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 39,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Nav Btn",
+    "ownerId": "1:110",
+    "key": "0a478f99ee3d6c2e8f31995de353c2be71855252",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 20,
+        "placed": 0
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "1423:29648",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 17,
+        "placed": 0
+      }
+    },
+    "totalAll": 17,
+    "totalPlaced": 0
+  },
+  {
+    "name": "radio_btn",
+    "ownerId": "11:14283",
+    "key": "f86a6c815f4fa8b4c46cb9e799a51b65dd3b3e67",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 12,
+        "placed": 0
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Close Tab Btn",
+    "ownerId": "1:45",
+    "key": "4a11376891769574218e2eeb7bbee398681fbece",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favicon",
+    "ownerId": "1:40",
+    "key": "37993611a63b37a3338eac0aa89f6ba37986dea5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Tab",
+    "ownerId": "1:58",
+    "key": "39539e33570ecc415a7fa3cb5dda906e0cb605fb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "favicon1",
+    "ownerId": "1:34",
+    "key": "77787afe88b6414936e74ae4d1bd799c24856729",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": ".Tab",
+    "ownerId": "165:13375",
+    "key": "944c9b3ade746a0e2398868ecd7bccf0e196eef3",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "The Tab component is a segment within the SegmentedControl. Each Tab represents a distinct section or category that the",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Account",
+    "ownerId": "1:192",
+    "key": "4360ec5da45b32120bf386fdd0ffaa4fce412442",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "1:104",
+    "key": "f5d651cca2fc6824ac67df2f1674c09b5a2b596e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Divider",
+    "ownerId": "1:200",
+    "key": "37d5e08b20648954774a1d30770d802a958ee9ad",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favorite Btn",
+    "ownerId": "1:165",
+    "key": "6165dda306b95168a2ff2193b8d1aa0ca82bcb5a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Forward",
+    "ownerId": "1:119",
+    "key": "da0aead8dbc726a83a6f196240d27806b96d53a7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mac Controls",
+    "ownerId": "1:22",
+    "key": "305b08e1e726e1dc886dc495ab5aca84ce852752",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "New Tab Btn",
+    "ownerId": "1:81",
+    "key": "2310c6dbb55df49c852ae3e5b130794e1719e388",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Reload",
+    "ownerId": "1:123",
+    "key": "4c287958169a6b3de12ebfdfbc7679f808a8be47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search Tabs Btn",
+    "ownerId": "1:11",
+    "key": "c1be55d8e184f8cfe247187389e6a69e6c3c4be0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar",
+    "ownerId": "1:175",
+    "key": "dd2816a9c9032add7dfaf1c84823885feb83e550",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar Btn",
+    "ownerId": "1:135",
+    "key": "8e2ed4c2766274fe58d0ca3df4a79f3a3de2c22b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "SelectionCursor",
+    "ownerId": "165:12363",
+    "key": "b8c014049a6692cab775d6ca5ffb58372b1237ab",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "A mechanism for reusing cursor objects for gamepad support.",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Settings",
+    "ownerId": "1:194",
+    "key": "261df4a5d7d79995770a20a3b08a79ea94293820",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "StateLayer",
+    "ownerId": "165:12403",
+    "key": "0df9ef817038a811ffeb21d91d058af411031924",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "StateLayer is a component that provides universal interactivity and related UI effects for other components.",
+    "pages": {
+      "Onboarding flow": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Configuration",
+    "ownerId": "11:19149",
+    "key": "8baf4522bfbd005a4d121c26b4ff589e1b1295cb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "DefaultCursor",
+    "ownerId": "11:19111",
+    "key": "0778a00eb1bde31b3e11338a9f31c1088a65a9b5",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Interactable",
+    "ownerId": "11:19156",
+    "key": "88fe0b3e0437b204ac1cf66c2e8c869451fc1e87",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Knob",
+    "ownerId": "11:19172",
+    "key": "d268b94a191b5ed796e19dd1012a3a0384dad554",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Knob is a subcomponent used for Toggles, Sliders, and Radar.",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "SegmentedControl",
+    "ownerId": "165:13399",
+    "key": "38e473b5c9d7d933dd152f383f9c8d5403e23ec6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Allows a user to switch between different options or views.\n\n\nCODE STATUS\n------------\nLUA\n🟢 UIBLOX\n🔺 Foundation",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "StateLayerMode/Default",
+    "ownerId": "11:19138",
+    "key": "84852071aad45453f7f2bf0df721d1612312fb1e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/color",
+    "ownerId": "173:17572",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "1:2427",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "203:20175",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:2313",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Onboarding flow": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  }
+]

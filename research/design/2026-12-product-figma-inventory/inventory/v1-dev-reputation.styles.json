@@ -1,0 +1,2408 @@
+{
+  "paintStyles": [
+    {
+      "name": "Red",
+      "id": "S:1cb3c163a0d5e3f71d66f91a7b040d58c80d14b9,",
+      "key": "1cb3c163a0d5e3f71d66f91a7b040d58c80d14b9",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#ff4a4a",
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Ocean blue",
+      "id": "S:c22c7ab9927616707ed020f20064b3dda0997023,",
+      "key": "c22c7ab9927616707ed020f20064b3dda0997023",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#598aff",
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Aero blue",
+      "id": "S:df5e8b9cb96b2644de52faa5a4e65222267d3252,",
+      "key": "df5e8b9cb96b2644de52faa5a4e65222267d3252",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#00bdea",
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Black",
+      "id": "S:3db40228816dc659013678f745b5e7f18de6004c,",
+      "key": "3db40228816dc659013678f745b5e7f18de6004c",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Dark gray",
+      "id": "S:68bed8f272e9ca943b4bdaf7acad9df1d3ef82a4,",
+      "key": "68bed8f272e9ca943b4bdaf7acad9df1d3ef82a4",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.6000000238418579,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Gray",
+      "id": "S:55a218d033b95eaa109cf642dd1746aaaee0f49f,",
+      "key": "55a218d033b95eaa109cf642dd1746aaaee0f49f",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.4000000059604645,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Light gray",
+      "id": "S:feaab3abe9b43b253daa05bd016826f7f2d2b34b,",
+      "key": "feaab3abe9b43b253daa05bd016826f7f2d2b34b",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.23999999463558197,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Very light gray",
+      "id": "S:ab0ebf5897b0eeea7043a8f9ef2c6ea6fba54f93,",
+      "key": "ab0ebf5897b0eeea7043a8f9ef2c6ea6fba54f93",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.10000000149011612,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Platinum gray",
+      "id": "S:93b6be024ac3528318862f8042c08584be44b099,",
+      "key": "93b6be024ac3528318862f8042c08584be44b099",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.05999999865889549,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "Faint gray",
+      "id": "S:66fbe26e0a5c460d623d07ff7652541f0631d53d,",
+      "key": "66fbe26e0a5c460d623d07ff7652541f0631d53d",
+      "paints": [
+        {
+          "type": "SOLID",
+          "hex": "#000000",
+          "opacity": 0.029999999329447746,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "textStyles": [
+    {
+      "name": "H1",
+      "id": "S:d1688685bf0422939256c94336ee7603b8adb3c7,",
+      "key": "d1688685bf0422939256c94336ee7603b8adb3c7",
+      "family": "Helvetica Neue",
+      "style": "Light",
+      "size": 56,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 66
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "H2",
+      "id": "S:4ef684efa22dcc00590c0632f1c50bb19b2db7f7,",
+      "key": "4ef684efa22dcc00590c0632f1c50bb19b2db7f7",
+      "family": "Helvetica Neue",
+      "style": "Light",
+      "size": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 56
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "H3",
+      "id": "S:6a04897cdaf2eda855f9af89ad69a1129a70be2f,",
+      "key": "6a04897cdaf2eda855f9af89ad69a1129a70be2f",
+      "family": "Helvetica Neue",
+      "style": "Light",
+      "size": 40,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 48
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "H4",
+      "id": "S:8751669aa736bdb77be2f6a6a251e700add1b9d0,",
+      "key": "8751669aa736bdb77be2f6a6a251e700add1b9d0",
+      "family": "Helvetica Neue",
+      "style": "Light",
+      "size": 32,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "H5",
+      "id": "S:dc5acef041e7f9442650543af24dba16566486fb,",
+      "key": "dc5acef041e7f9442650543af24dba16566486fb",
+      "family": "Helvetica Neue",
+      "style": "Light",
+      "size": 26,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "H6",
+      "id": "S:9732e30d27c6d0efefa2ebdb6459ccbcb1d1f27c,",
+      "key": "9732e30d27c6d0efefa2ebdb6459ccbcb1d1f27c",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "Body M Capslock",
+      "id": "S:a378f23320210bbeae773ea4d35993c9acf5fd76,",
+      "key": "a378f23320210bbeae773ea4d35993c9acf5fd76",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Body M Small Caps",
+      "id": "S:415ff0c1cb75dc4cc5f346a2c53486327287239e,",
+      "key": "415ff0c1cb75dc4cc5f346a2c53486327287239e",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 20
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "Body S Capslock",
+      "id": "S:393afdabf020cf524eb595d6366c236fd6ac1f98,",
+      "key": "393afdabf020cf524eb595d6366c236fd6ac1f98",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Body S Small Caps",
+      "id": "S:d73bbeed41f43a63c78950a031c08f76367295aa,",
+      "key": "d73bbeed41f43a63c78950a031c08f76367295aa",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "Body S Small Caps",
+      "id": "S:58a3862b3b9430732451366c37bd53d3b565217d,",
+      "key": "58a3862b3b9430732451366c37bd53d3b565217d",
+      "family": "Helvetica Neue",
+      "style": "Bold",
+      "size": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 16
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "name": "Body XS Capslock",
+      "id": "S:1d5238454ee8f24073de173e2dab637d916097c7,",
+      "key": "1d5238454ee8f24073de173e2dab637d916097c7",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 10,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Body XS Small Caps",
+      "id": "S:89a48cfb5ed2739c9971ff9f7bd28718703fd320,",
+      "key": "89a48cfb5ed2739c9971ff9f7bd28718703fd320",
+      "family": "Helvetica Neue",
+      "style": "Regular",
+      "size": 10,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 14
+      },
+      "letterSpacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    }
+  ],
+  "variables": [
+    {
+      "name": "Tokens",
+      "id": "VariableCollectionId:4913:14339",
+      "key": "26947041c9413b8e0e8addb64d2d9cf4be729886",
+      "modes": [
+        {
+          "name": "Light",
+          "modeId": "170:4"
+        },
+        {
+          "name": "Dark",
+          "modeId": "174:6"
+        }
+      ],
+      "variableCount": 1,
+      "vars": [
+        {
+          "name": "radius/radius-full",
+          "id": "VariableID:4913:14340",
+          "key": "695b9b163e14f52488968bb14d0f7e4de2b3a852",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "ALL_SCOPES"
+          ],
+          "valuesByMode": {
+            "170:4": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:dc2ef8b3602e09960e089055b2f8ffb05a974268/174:1109",
+              "resolved": {
+                "name": "radius/radius-lg",
+                "collection": "Primitives",
+                "remote": true
+              }
+            },
+            "174:6": {
+              "type": "VARIABLE_ALIAS",
+              "id": "VariableID:dc2ef8b3602e09960e089055b2f8ffb05a974268/174:1109",
+              "resolved": {
+                "name": "radius/radius-lg",
+                "collection": "Primitives",
+                "remote": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unboundColours": {
+    "Navigation": [
+      {
+        "hex": "#ffffff",
+        "fills": 73,
+        "fillsOutsideInstances": 58
+      },
+      {
+        "hex": "#dadada",
+        "fills": 70,
+        "fillsOutsideInstances": 70
+      },
+      {
+        "hex": "#007aff",
+        "fills": 50,
+        "fillsOutsideInstances": 50
+      },
+      {
+        "hex": "#000000",
+        "fills": 41,
+        "fillsOutsideInstances": 41
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 40,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 20,
+        "fillsOutsideInstances": 20
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 15,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 10,
+        "fillsOutsideInstances": 10
+      },
+      {
+        "hex": "#1497e0",
+        "fills": 9,
+        "fillsOutsideInstances": 9
+      }
+    ],
+    "Authentication": [
+      {
+        "hex": "#ffffff",
+        "fills": 537,
+        "fillsOutsideInstances": 254
+      },
+      {
+        "hex": "#dadada",
+        "fills": 224,
+        "fillsOutsideInstances": 224
+      },
+      {
+        "hex": "#000000",
+        "fills": 187,
+        "fillsOutsideInstances": 187
+      },
+      {
+        "hex": "#007aff",
+        "fills": 160,
+        "fillsOutsideInstances": 160
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 128,
+        "fillsOutsideInstances": 128
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 64,
+        "fillsOutsideInstances": 64
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 52,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#c8102e",
+        "fills": 52,
+        "fillsOutsideInstances": 52
+      },
+      {
+        "hex": "#f5f5f5",
+        "fills": 46,
+        "fillsOutsideInstances": 46
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 34,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 32,
+        "fillsOutsideInstances": 32
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 32,
+        "fillsOutsideInstances": 32
+      },
+      {
+        "hex": "#ec6a5e",
+        "fills": 30,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#f5be4f",
+        "fills": 30,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#62c554",
+        "fills": 30,
+        "fillsOutsideInstances": 0
+      }
+    ],
+    "My account + subscription": [
+      {
+        "hex": "#000000",
+        "fills": 207,
+        "fillsOutsideInstances": 76
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 197,
+        "fillsOutsideInstances": 96
+      },
+      {
+        "hex": "#737373",
+        "fills": 182,
+        "fillsOutsideInstances": 182
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 155,
+        "fillsOutsideInstances": 133
+      },
+      {
+        "hex": "#18a300",
+        "fills": 48,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 46,
+        "fillsOutsideInstances": 10
+      },
+      {
+        "hex": "#dadada",
+        "fills": 35,
+        "fillsOutsideInstances": 35
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 31,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#61c454",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#9e9e9e",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#4c4c4c",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      },
+      {
+        "hex": "#797979",
+        "fills": 26,
+        "fillsOutsideInstances": 26
+      }
+    ],
+    "Settings - Primary and Company admin": [
+      {
+        "hex": "#000000",
+        "fills": 2345,
+        "fillsOutsideInstances": 770
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 1511,
+        "fillsOutsideInstances": 660
+      },
+      {
+        "hex": "#737373",
+        "fills": 588,
+        "fillsOutsideInstances": 588
+      },
+      {
+        "hex": "#dadada",
+        "fills": 588,
+        "fillsOutsideInstances": 588
+      },
+      {
+        "hex": "#007aff",
+        "fills": 420,
+        "fillsOutsideInstances": 420
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 336,
+        "fillsOutsideInstances": 336
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 310,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ea4335",
+        "fills": 310,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#34a853",
+        "fills": 310,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#4285f4",
+        "fills": 310,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 174,
+        "fillsOutsideInstances": 66
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 168,
+        "fillsOutsideInstances": 168
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 134,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 84,
+        "fillsOutsideInstances": 84
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 84,
+        "fillsOutsideInstances": 84
+      }
+    ],
+    "Home page (AKA Insights)": [
+      {
+        "hex": "#737373",
+        "fills": 56,
+        "fillsOutsideInstances": 56
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 52,
+        "fillsOutsideInstances": 39
+      },
+      {
+        "hex": "#000000",
+        "fills": 41,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 36,
+        "fillsOutsideInstances": 36
+      },
+      {
+        "hex": "#dadada",
+        "fills": 21,
+        "fillsOutsideInstances": 21
+      },
+      {
+        "hex": "#007aff",
+        "fills": 15,
+        "fillsOutsideInstances": 15
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 12,
+        "fillsOutsideInstances": 12
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 11,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#61c454",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#9e9e9e",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#4c4c4c",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#797979",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      }
+    ],
+    "Discoverability": [
+      {
+        "hex": "#ffffff",
+        "fills": 535,
+        "fillsOutsideInstances": 289
+      },
+      {
+        "hex": "#000000",
+        "fills": 408,
+        "fillsOutsideInstances": 126
+      },
+      {
+        "hex": "#d3d3e1",
+        "fills": 264,
+        "fillsOutsideInstances": 264
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 206,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#0c3b7c",
+        "fills": 72,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#737373",
+        "fills": 49,
+        "fillsOutsideInstances": 49
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 38,
+        "fillsOutsideInstances": 12
+      },
+      {
+        "hex": "#00bafc",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ea4335",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#34a853",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#4285f4",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 36,
+        "fillsOutsideInstances": 12
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 23,
+        "fillsOutsideInstances": 23
+      },
+      {
+        "hex": "#949494",
+        "fills": 12,
+        "fillsOutsideInstances": 12
+      }
+    ],
+    "Reputation overview": [
+      {
+        "hex": "#ffffff",
+        "fills": 76,
+        "fillsOutsideInstances": 39
+      },
+      {
+        "hex": "#000000",
+        "fills": 65,
+        "fillsOutsideInstances": 34
+      },
+      {
+        "hex": "#ff784b",
+        "fills": 42,
+        "fillsOutsideInstances": 21
+      },
+      {
+        "hex": "#92c622",
+        "fills": 42,
+        "fillsOutsideInstances": 21
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 24,
+        "fillsOutsideInstances": 12
+      },
+      {
+        "hex": "#0c3b7c",
+        "fills": 24,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 21,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 12,
+        "fillsOutsideInstances": 12
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 12,
+        "fillsOutsideInstances": 6
+      },
+      {
+        "hex": "#00bafc",
+        "fills": 12,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#dadada",
+        "fills": 7,
+        "fillsOutsideInstances": 7
+      },
+      {
+        "hex": "#007aff",
+        "fills": 5,
+        "fillsOutsideInstances": 5
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 4,
+        "fillsOutsideInstances": 4
+      },
+      {
+        "hex": "#949494",
+        "fills": 3,
+        "fillsOutsideInstances": 3
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 3,
+        "fillsOutsideInstances": 0
+      }
+    ],
+    "Emotion AI": [
+      {
+        "hex": "#ff4a4a",
+        "fills": 411,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 276,
+        "fillsOutsideInstances": 6
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 246,
+        "fillsOutsideInstances": 132
+      },
+      {
+        "hex": "#000000",
+        "fills": 237,
+        "fillsOutsideInstances": 125
+      },
+      {
+        "hex": "#d3d3e1",
+        "fills": 99,
+        "fillsOutsideInstances": 99
+      },
+      {
+        "hex": "#ff784b",
+        "fills": 90,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#92c622",
+        "fills": 90,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#737373",
+        "fills": 77,
+        "fillsOutsideInstances": 77
+      },
+      {
+        "hex": "#dadada",
+        "fills": 77,
+        "fillsOutsideInstances": 77
+      },
+      {
+        "hex": "#007aff",
+        "fills": 55,
+        "fillsOutsideInstances": 55
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 44,
+        "fillsOutsideInstances": 44
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 22,
+        "fillsOutsideInstances": 22
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 16,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 11,
+        "fillsOutsideInstances": 11
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 11,
+        "fillsOutsideInstances": 11
+      }
+    ],
+    "Reputation - Tasks": [
+      {
+        "hex": "#ffffff",
+        "fills": 654,
+        "fillsOutsideInstances": 259
+      },
+      {
+        "hex": "#000000",
+        "fills": 556,
+        "fillsOutsideInstances": 334
+      },
+      {
+        "hex": "#737373",
+        "fills": 203,
+        "fillsOutsideInstances": 203
+      },
+      {
+        "hex": "#dadada",
+        "fills": 203,
+        "fillsOutsideInstances": 203
+      },
+      {
+        "hex": "#007aff",
+        "fills": 145,
+        "fillsOutsideInstances": 145
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 116,
+        "fillsOutsideInstances": 116
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 58,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 58,
+        "fillsOutsideInstances": 58
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 46,
+        "fillsOutsideInstances": 16
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 41,
+        "fillsOutsideInstances": 41
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      },
+      {
+        "hex": "#61c454",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      },
+      {
+        "hex": "#9e9e9e",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      }
+    ],
+    "Reports": [
+      {
+        "hex": "#ffffff",
+        "fills": 566,
+        "fillsOutsideInstances": 291
+      },
+      {
+        "hex": "#000000",
+        "fills": 268,
+        "fillsOutsideInstances": 223
+      },
+      {
+        "hex": "#737373",
+        "fills": 245,
+        "fillsOutsideInstances": 245
+      },
+      {
+        "hex": "#dadada",
+        "fills": 245,
+        "fillsOutsideInstances": 245
+      },
+      {
+        "hex": "#007aff",
+        "fills": 175,
+        "fillsOutsideInstances": 175
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 140,
+        "fillsOutsideInstances": 140
+      },
+      {
+        "hex": "#0c3b7c",
+        "fills": 132,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 70,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 70,
+        "fillsOutsideInstances": 70
+      },
+      {
+        "hex": "#00bafc",
+        "fills": 66,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 42,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 35,
+        "fillsOutsideInstances": 35
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 35,
+        "fillsOutsideInstances": 35
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 35,
+        "fillsOutsideInstances": 35
+      },
+      {
+        "hex": "#61c454",
+        "fills": 35,
+        "fillsOutsideInstances": 35
+      }
+    ],
+    "PDF Reports": [
+      {
+        "hex": "#d3d3e1",
+        "fills": 396,
+        "fillsOutsideInstances": 396
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 325,
+        "fillsOutsideInstances": 153
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 267,
+        "fillsOutsideInstances": 167
+      },
+      {
+        "hex": "#000000",
+        "fills": 224,
+        "fillsOutsideInstances": 46
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 121,
+        "fillsOutsideInstances": 57
+      },
+      {
+        "hex": "#92c622",
+        "fills": 64,
+        "fillsOutsideInstances": 22
+      },
+      {
+        "hex": "#ff784b",
+        "fills": 64,
+        "fillsOutsideInstances": 22
+      },
+      {
+        "hex": "#00bdea",
+        "fills": 60,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#7480f8",
+        "fills": 60,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#ffad4a",
+        "fills": 60,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 56,
+        "fillsOutsideInstances": 56
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 32,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ea4335",
+        "fills": 32,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#34a853",
+        "fills": 32,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#4285f4",
+        "fills": 32,
+        "fillsOutsideInstances": 0
+      }
+    ],
+    "Reputation - Campaigns": [
+      {
+        "hex": "#000000",
+        "fills": 2166,
+        "fillsOutsideInstances": 534
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 890,
+        "fillsOutsideInstances": 468
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 428,
+        "fillsOutsideInstances": 239
+      },
+      {
+        "hex": "#dadada",
+        "fills": 406,
+        "fillsOutsideInstances": 406
+      },
+      {
+        "hex": "#737373",
+        "fills": 378,
+        "fillsOutsideInstances": 378
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 370,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ea4335",
+        "fills": 370,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#34a853",
+        "fills": 370,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#4285f4",
+        "fills": 370,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 370,
+        "fillsOutsideInstances": 215
+      },
+      {
+        "hex": "#007aff",
+        "fills": 290,
+        "fillsOutsideInstances": 290
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 232,
+        "fillsOutsideInstances": 232
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 116,
+        "fillsOutsideInstances": 116
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 107,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 58,
+        "fillsOutsideInstances": 58
+      }
+    ],
+    "Reviews": [
+      {
+        "hex": "#ffffff",
+        "fills": 2528,
+        "fillsOutsideInstances": 1162
+      },
+      {
+        "hex": "#000000",
+        "fills": 1342,
+        "fillsOutsideInstances": 949
+      },
+      {
+        "hex": "#0c3b7c",
+        "fills": 1284,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#00bafc",
+        "fills": 642,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#dadada",
+        "fills": 567,
+        "fillsOutsideInstances": 567
+      },
+      {
+        "hex": "#737373",
+        "fills": 532,
+        "fillsOutsideInstances": 532
+      },
+      {
+        "hex": "#007aff",
+        "fills": 405,
+        "fillsOutsideInstances": 405
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 324,
+        "fillsOutsideInstances": 324
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 162,
+        "fillsOutsideInstances": 162
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 136,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 104,
+        "fillsOutsideInstances": 44
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 82,
+        "fillsOutsideInstances": 82
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 81,
+        "fillsOutsideInstances": 81
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 80,
+        "fillsOutsideInstances": 80
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 76,
+        "fillsOutsideInstances": 76
+      }
+    ],
+    "Posts": [
+      {
+        "hex": "#ffffff",
+        "fills": 616,
+        "fillsOutsideInstances": 411
+      },
+      {
+        "hex": "#000000",
+        "fills": 393,
+        "fillsOutsideInstances": 312
+      },
+      {
+        "hex": "#dadada",
+        "fills": 238,
+        "fillsOutsideInstances": 238
+      },
+      {
+        "hex": "#737373",
+        "fills": 224,
+        "fillsOutsideInstances": 224
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 173,
+        "fillsOutsideInstances": 173
+      },
+      {
+        "hex": "#007aff",
+        "fills": 170,
+        "fillsOutsideInstances": 170
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 136,
+        "fillsOutsideInstances": 136
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 68,
+        "fillsOutsideInstances": 68
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 59,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 48,
+        "fillsOutsideInstances": 14
+      },
+      {
+        "hex": "#15171c",
+        "fills": 46,
+        "fillsOutsideInstances": 46
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 34,
+        "fillsOutsideInstances": 34
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 34,
+        "fillsOutsideInstances": 34
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 32,
+        "fillsOutsideInstances": 32
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 32,
+        "fillsOutsideInstances": 32
+      }
+    ],
+    "Google stats": [
+      {
+        "hex": "#d3d3e1",
+        "fills": 924,
+        "fillsOutsideInstances": 924
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 296,
+        "fillsOutsideInstances": 193
+      },
+      {
+        "hex": "#000000",
+        "fills": 178,
+        "fillsOutsideInstances": 175
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 75,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#737373",
+        "fills": 63,
+        "fillsOutsideInstances": 63
+      },
+      {
+        "hex": "#dadada",
+        "fills": 56,
+        "fillsOutsideInstances": 56
+      },
+      {
+        "hex": "#007aff",
+        "fills": 40,
+        "fillsOutsideInstances": 40
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 32,
+        "fillsOutsideInstances": 32
+      },
+      {
+        "hex": "#598aff",
+        "fills": 28,
+        "fillsOutsideInstances": 28
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 16,
+        "fillsOutsideInstances": 16
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 12,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 9,
+        "fillsOutsideInstances": 9
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 9,
+        "fillsOutsideInstances": 9
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 9,
+        "fillsOutsideInstances": 9
+      },
+      {
+        "hex": "#61c454",
+        "fills": 9,
+        "fillsOutsideInstances": 9
+      }
+    ],
+    "Q&A": [
+      {
+        "hex": "#ffffff",
+        "fills": 404,
+        "fillsOutsideInstances": 146
+      },
+      {
+        "hex": "#000000",
+        "fills": 264,
+        "fillsOutsideInstances": 177
+      },
+      {
+        "hex": "#0c3b7c",
+        "fills": 190,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#00bafc",
+        "fills": 95,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#737373",
+        "fills": 77,
+        "fillsOutsideInstances": 77
+      },
+      {
+        "hex": "#dadada",
+        "fills": 77,
+        "fillsOutsideInstances": 77
+      },
+      {
+        "hex": "#007aff",
+        "fills": 55,
+        "fillsOutsideInstances": 55
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 44,
+        "fillsOutsideInstances": 44
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 36,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 29,
+        "fillsOutsideInstances": 29
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 22,
+        "fillsOutsideInstances": 22
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 20,
+        "fillsOutsideInstances": 10
+      },
+      {
+        "hex": "#fbbc05",
+        "fills": 14,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#ea4335",
+        "fills": 14,
+        "fillsOutsideInstances": 0
+      },
+      {
+        "hex": "#34a853",
+        "fills": 14,
+        "fillsOutsideInstances": 0
+      }
+    ],
+    "Extras": [
+      {
+        "hex": "#ffffff",
+        "fills": 14,
+        "fillsOutsideInstances": 11
+      },
+      {
+        "hex": "#737373",
+        "fills": 14,
+        "fillsOutsideInstances": 14
+      },
+      {
+        "hex": "#000000",
+        "fills": 8,
+        "fillsOutsideInstances": 8
+      },
+      {
+        "hex": "#dadada",
+        "fills": 7,
+        "fillsOutsideInstances": 7
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 5,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#007aff",
+        "fills": 5,
+        "fillsOutsideInstances": 5
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 4,
+        "fillsOutsideInstances": 4
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#ee6a5f",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#f5bd4f",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#61c454",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#9e9e9e",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#4c4c4c",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#797979",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 2,
+        "fillsOutsideInstances": 2
+      }
+    ]
+  },
+  "unstyledText": {
+    "Navigation": {
+      "textNodes": 197,
+      "mixedStyle": 0,
+      "unstyled": 34,
+      "unstyledOutsideInstances": 34,
+      "topCombos": [
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 10
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 10
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 5
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 50",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 30",
+          "count": 2
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 100",
+          "count": 2
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 200",
+          "count": 1
+        }
+      ]
+    },
+    "Authentication": {
+      "textNodes": 805,
+      "mixedStyle": 0,
+      "unstyled": 209,
+      "unstyledOutsideInstances": 102,
+      "topCombos": [
+        {
+          "combo": "SF Pro / Medium / 12",
+          "count": 60
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 32
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 32
+        },
+        {
+          "combo": "SF Pro / Medium / 14",
+          "count": 30
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 17
+        },
+        {
+          "combo": "Helvetica Neue / Medium / 40",
+          "count": 16
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 14
+        },
+        {
+          "combo": "Helvetica Neue / Medium / 100",
+          "count": 7
+        },
+        {
+          "combo": "Helvetica Neue / Medium / 80",
+          "count": 1
+        }
+      ]
+    },
+    "My account + subscription": {
+      "textNodes": 2170,
+      "mixedStyle": 1,
+      "unstyled": 378,
+      "unstyledOutsideInstances": 264,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 71
+        },
+        {
+          "combo": "Helvetica Neue / Light / mixed",
+          "count": 53
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 35
+        },
+        {
+          "combo": "Helvetica Neue / Light / 56",
+          "count": 27
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 26
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 24
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 23
+        },
+        {
+          "combo": "Helvetica Neue / Light / 40",
+          "count": 22
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 16",
+          "count": 12
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 11
+        }
+      ]
+    },
+    "Settings - Primary and Company admin": {
+      "textNodes": 10511,
+      "mixedStyle": 5,
+      "unstyled": 738,
+      "unstyledOutsideInstances": 667,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 217
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 84
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 84
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 84
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 78
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 69
+        },
+        {
+          "combo": "Helvetica Neue / Light / 150",
+          "count": 28
+        },
+        {
+          "combo": "Helvetica Neue / Light / 40",
+          "count": 19
+        },
+        {
+          "combo": "Helvetica Neue / Light / 20",
+          "count": 18
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 15
+        }
+      ]
+    },
+    "Home page (AKA Insights)": {
+      "textNodes": 744,
+      "mixedStyle": 6,
+      "unstyled": 71,
+      "unstyledOutsideInstances": 70,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 36
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 8
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 7
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 6
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 3
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 3
+        },
+        {
+          "combo": "Helvetica Neue / Light / mixed",
+          "count": 2
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 1
+        }
+      ]
+    },
+    "Discoverability": {
+      "textNodes": 2024,
+      "mixedStyle": 44,
+      "unstyled": 193,
+      "unstyledOutsideInstances": 113,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 84
+        },
+        {
+          "combo": "Helvetica Neue / Light / 56",
+          "count": 45
+        },
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 20
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 7
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 7
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 56",
+          "count": 6
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 6
+        },
+        {
+          "combo": "Helvetica / Regular / 56",
+          "count": 5
+        },
+        {
+          "combo": "Helvetica / Bold / 12",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 3
+        }
+      ]
+    },
+    "Reputation overview": {
+      "textNodes": 629,
+      "mixedStyle": 21,
+      "unstyled": 81,
+      "unstyledOutsideInstances": 17,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 64
+        },
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 12
+        },
+        {
+          "combo": "Helvetica / Regular / 56",
+          "count": 3
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 1
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 1
+        }
+      ]
+    },
+    "Emotion AI": {
+      "textNodes": 3166,
+      "mixedStyle": 569,
+      "unstyled": 115,
+      "unstyledOutsideInstances": 55,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 28
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 28
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 11
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 11
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 11
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 9
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 8
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 100",
+          "count": 3
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 3
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 300",
+          "count": 3
+        }
+      ]
+    },
+    "Reputation - Tasks": {
+      "textNodes": 5558,
+      "mixedStyle": 0,
+      "unstyled": 2572,
+      "unstyledOutsideInstances": 166,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 2389
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 30
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 29
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 29
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 29
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 29
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 23
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 12
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 3000",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 200",
+          "count": 1
+        }
+      ]
+    },
+    "Reports": {
+      "textNodes": 3469,
+      "mixedStyle": 0,
+      "unstyled": 668,
+      "unstyledOutsideInstances": 347,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 473
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 35
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 35
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 35
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 34
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 24
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 21
+        },
+        {
+          "combo": "Helvetica Neue / Light / 150",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica / Bold / 12",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Light / 300",
+          "count": 1
+        }
+      ]
+    },
+    "PDF Reports": {
+      "textNodes": 2309,
+      "mixedStyle": 242,
+      "unstyled": 71,
+      "unstyledOutsideInstances": 51,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 48
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 8
+        },
+        {
+          "combo": "Helvetica Neue / Light / 56",
+          "count": 8
+        },
+        {
+          "combo": "Helvetica Neue / Light / 150",
+          "count": 6
+        },
+        {
+          "combo": "Helvetica Neue / Light / 300",
+          "count": 1
+        }
+      ]
+    },
+    "Reputation - Campaigns": {
+      "textNodes": 7279,
+      "mixedStyle": 0,
+      "unstyled": 598,
+      "unstyledOutsideInstances": 546,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 142
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 58
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 58
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 54
+        },
+        {
+          "combo": "Helvetica Neue / Light / 24",
+          "count": 46
+        },
+        {
+          "combo": "Helvetica Neue / Light / 16",
+          "count": 36
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 36
+        },
+        {
+          "combo": "Helvetica Neue / Light / 20",
+          "count": 32
+        },
+        {
+          "combo": "Helvetica Neue / Light / 14",
+          "count": 31
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 29
+        }
+      ]
+    },
+    "Reviews": {
+      "textNodes": 12862,
+      "mixedStyle": 6,
+      "unstyled": 3536,
+      "unstyledOutsideInstances": 1944,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 3070
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 81
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 81
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 76
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 52
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 42
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 34
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 56",
+          "count": 33
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 27
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 26
+        }
+      ]
+    },
+    "Posts": {
+      "textNodes": 4048,
+      "mixedStyle": 0,
+      "unstyled": 275,
+      "unstyledOutsideInstances": 258,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 46
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 43
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 34
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 34
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 32
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 24
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 24
+        },
+        {
+          "combo": "Helvetica Neue / Light / 200",
+          "count": 14
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 8
+        },
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 8
+        }
+      ]
+    },
+    "Google stats": {
+      "textNodes": 1963,
+      "mixedStyle": 0,
+      "unstyled": 173,
+      "unstyledOutsideInstances": 156,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 118
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 14
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 9
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 9
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 8
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 8
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 6
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 100",
+          "count": 1
+        }
+      ]
+    },
+    "Q&A": {
+      "textNodes": 2012,
+      "mixedStyle": 6,
+      "unstyled": 599,
+      "unstyledOutsideInstances": 162,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 520
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 20
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 11
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 11
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 11
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 9
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 13",
+          "count": 6
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 200",
+          "count": 6
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 5
+        }
+      ]
+    },
+    "Extras": {
+      "textNodes": 18,
+      "mixedStyle": 0,
+      "unstyled": 8,
+      "unstyledOutsideInstances": 8,
+      "topCombos": [
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 2
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 2
+        },
+        {
+          "combo": "Helvetica Neue / Light / 50",
+          "count": 1
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 1
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 200",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

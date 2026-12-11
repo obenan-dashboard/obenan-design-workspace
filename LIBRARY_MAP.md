@@ -17,6 +17,7 @@ and authority; use this map for retrieval.
 | Frontend implementation source | [`knowledge/implementation/README.md`](knowledge/implementation/README.md) | Agent workflow and dated links to the private Common UI components, tokens, exports, examples, and tests |
 | Design operating core | [`knowledge/design/README.md`](knowledge/design/README.md) | Proposed design core, applied guide, token/component contract, and pending decisions |
 | Research and evidence | [`research/README.md`](research/README.md) | Evidence index, provenance, limitations, audits, and disagreement records |
+| Product Figma inventory (Dec 2026) | [`research/design/2026-12-product-figma-inventory/README.md`](research/design/2026-12-product-figma-inventory/README.md) | Six product Figma files: pages, component inventory with overlaps, observed styles, screens, live comparison |
 | Reusable agent handoff | [`templates/AGENT_ROTATION_PROMPT.md`](templates/AGENT_ROTATION_PROMPT.md) | Full instruction for a new design or messaging agent |
 
 ## Predictable repository pattern
