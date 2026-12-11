@@ -1,0 +1,3338 @@
+[
+  {
+    "name": "icons/icons",
+    "ownerId": "15:12711",
+    "key": "768c08a6585ab1bef64473bbd9f551b862e9ddae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 176,
+        "placed": 136
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 88,
+        "placed": 88
+      },
+      "Revised flow January 2026": {
+        "all": 433,
+        "placed": 344
+      }
+    },
+    "totalAll": 697,
+    "totalPlaced": 568
+  },
+  {
+    "name": "logo_small",
+    "ownerId": "1:970",
+    "key": "67d2a57d56144e6692732f396e8fab8f13ebf8f1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 98,
+        "placed": 98
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 340,
+        "placed": 340
+      },
+      "Revised flow January 2026": {
+        "all": 124,
+        "placed": 124
+      }
+    },
+    "totalAll": 562,
+    "totalPlaced": 562
+  },
+  {
+    "name": "icon",
+    "ownerId": "5794:49619",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 256,
+        "placed": 254
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 258,
+        "placed": 254
+      }
+    },
+    "totalAll": 530,
+    "totalPlaced": 508
+  },
+  {
+    "name": "btn",
+    "ownerId": "4641:6441",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 15,
+        "placed": 15
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 474,
+        "placed": 219
+      },
+      "Revised flow January 2026": {
+        "all": 15,
+        "placed": 15
+      }
+    },
+    "totalAll": 504,
+    "totalPlaced": 249
+  },
+  {
+    "name": "icon",
+    "ownerId": "2592:26257",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 50,
+        "placed": 24
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 575,
+        "placed": 130
+      },
+      "Revised flow January 2026": {
+        "all": 50,
+        "placed": 24
+      }
+    },
+    "totalAll": 675,
+    "totalPlaced": 178
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "1:379",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 17,
+        "placed": 17
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 137,
+        "placed": 137
+      },
+      "Revised flow January 2026": {
+        "all": 19,
+        "placed": 17
+      }
+    },
+    "totalAll": 173,
+    "totalPlaced": 171
+  },
+  {
+    "name": ".Tab",
+    "ownerId": "6860:79142",
+    "key": "944c9b3ade746a0e2398868ecd7bccf0e196eef3",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "The Tab component is a segment within the SegmentedControl. Each Tab represents a distinct section or category that the",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 10,
+        "placed": 10
+      },
+      "Revised flow January 2026": {
+        "all": 146,
+        "placed": 130
+      }
+    },
+    "totalAll": 156,
+    "totalPlaced": 140
+  },
+  {
+    "name": "checkbox",
+    "ownerId": "6771:22513",
+    "key": "c91fab9c6ee248bbb81f928d879ab5f38084faac",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 79,
+        "placed": 70
+      },
+      "Revised flow January 2026": {
+        "all": 64,
+        "placed": 55
+      }
+    },
+    "totalAll": 143,
+    "totalPlaced": 125
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "4641:6948",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 7,
+        "placed": 7
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 97,
+        "placed": 97
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 110,
+    "totalPlaced": 110
+  },
+  {
+    "name": "radio_btn",
+    "ownerId": "6772:10540",
+    "key": "f86a6c815f4fa8b4c46cb9e799a51b65dd3b3e67",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 50,
+        "placed": 44
+      },
+      "Revised flow January 2026": {
+        "all": 68,
+        "placed": 62
+      }
+    },
+    "totalAll": 118,
+    "totalPlaced": 106
+  },
+  {
+    "name": "op_header",
+    "ownerId": "4641:6600",
+    "key": "036b60ec37fbbcb6c9e4724f5848f13fbe978649",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 148,
+        "placed": 97
+      }
+    },
+    "totalAll": 148,
+    "totalPlaced": 97
+  },
+  {
+    "name": "field_description",
+    "ownerId": "6772:5142",
+    "key": "7454c35fe976cec2fbacc7c75c5365e9d82204c7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 16,
+        "placed": 16
+      },
+      "Revised flow January 2026": {
+        "all": 81,
+        "placed": 81
+      }
+    },
+    "totalAll": 97,
+    "totalPlaced": 97
+  },
+  {
+    "name": "G-264",
+    "ownerId": "2890:61621",
+    "key": "4f1ffba15bc68dda218c87eb2c1d935b275c380d",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 36,
+        "placed": 36
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 11,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 36,
+        "placed": 36
+      }
+    },
+    "totalAll": 83,
+    "totalPlaced": 72
+  },
+  {
+    "name": "G-301",
+    "ownerId": "2890:63528",
+    "key": "9d089fc61aea7b47ab8fefb113403fd3a71aa7d6",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 36,
+        "placed": 36
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 36,
+        "placed": 36
+      }
+    },
+    "totalAll": 80,
+    "totalPlaced": 72
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "5794:49478",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 148,
+        "placed": 12
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 187,
+        "placed": 47
+      }
+    },
+    "totalAll": 351,
+    "totalPlaced": 59
+  },
+  {
+    "name": "Add selection desktop",
+    "ownerId": "7076:31156",
+    "key": "59a9259691d12f1c727fb01b5663da1a24276ec5",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 19,
+        "placed": 19
+      },
+      "Revised flow January 2026": {
+        "all": 40,
+        "placed": 40
+      }
+    },
+    "totalAll": 59,
+    "totalPlaced": 59
+  },
+  {
+    "name": "Cursors / Figma",
+    "ownerId": "1:927",
+    "key": "eec608d5f61299efcac722e8babe62d56089d8e6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 24,
+        "placed": 24
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 27,
+        "placed": 27
+      }
+    },
+    "totalAll": 55,
+    "totalPlaced": 55
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "2592:26132",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 48,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 733,
+        "placed": 54
+      },
+      "Revised flow January 2026": {
+        "all": 52,
+        "placed": 0
+      }
+    },
+    "totalAll": 833,
+    "totalPlaced": 54
+  },
+  {
+    "name": "Input",
+    "ownerId": "2597:92021",
+    "key": "c785dc60ef1eb2203624087f71077371636176e9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 24,
+        "placed": 24
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 3,
+        "placed": 3
+      },
+      "Revised flow January 2026": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 51,
+    "totalPlaced": 51
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "1:632",
+    "key": "402acbf2ffab6d195ed6385dd6ab259401aae1be",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 24,
+        "placed": 24
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 36,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 86,
+    "totalPlaced": 50
+  },
+  {
+    "name": "competitor_tile",
+    "ownerId": "6101:15157",
+    "key": "4123e1889a2c59a7fc4d71684cf776042c6998bf",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 36,
+        "placed": 36
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 48,
+    "totalPlaced": 48
+  },
+  {
+    "name": "analysis-header",
+    "ownerId": "7079:43686",
+    "key": "d1d727a4b93e6f936f5512ab37d8c2fc33370f84",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 24,
+        "placed": 24
+      },
+      "Revised flow January 2026": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 43,
+    "totalPlaced": 43
+  },
+  {
+    "name": "buttons/icon-36",
+    "ownerId": "7012:63808",
+    "key": "19fa0c982a73b8d60b61edbc3d4d1e7c8e7b9e38",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 18,
+        "placed": 18
+      },
+      "Revised flow January 2026": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 36,
+    "totalPlaced": 36
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "4647:7374",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 30,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 210,
+        "placed": 30
+      },
+      "Revised flow January 2026": {
+        "all": 30,
+        "placed": 0
+      }
+    },
+    "totalAll": 270,
+    "totalPlaced": 30
+  },
+  {
+    "name": "Footer",
+    "ownerId": "1:670",
+    "key": "54bf37c34e82ccece8c83284bd12cc061986422e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 30,
+        "placed": 30
+      }
+    },
+    "totalAll": 30,
+    "totalPlaced": 30
+  },
+  {
+    "name": "analysis-header",
+    "ownerId": "7079:44352",
+    "key": "673426b1b24fa4a4f6dd99fc91290e39f22c44f0",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 16,
+        "placed": 16
+      },
+      "Revised flow January 2026": {
+        "all": 13,
+        "placed": 13
+      }
+    },
+    "totalAll": 29,
+    "totalPlaced": 29
+  },
+  {
+    "name": "Locations header",
+    "ownerId": "6772:7322",
+    "key": "de716ee73ae15541cc4c9f79434ce7b46e54c20b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 15,
+        "placed": 15
+      },
+      "Revised flow January 2026": {
+        "all": 13,
+        "placed": 13
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "Status Bar",
+    "ownerId": "7073:20368",
+    "key": "37c424108e1803f4f0f1853b415eb746adb5d5cd",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 14,
+        "placed": 14
+      },
+      "Revised flow January 2026": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "buttons/menu",
+    "ownerId": "6771:21114",
+    "key": "b1e6aec4fa3826f543e03b5b9981eec3f9125439",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 10,
+        "placed": 10
+      },
+      "Revised flow January 2026": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 28
+  },
+  {
+    "name": "logo",
+    "ownerId": "1879:1697",
+    "key": "7484a3e16197b06bffc50931884b7234b87b9ff6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 18,
+        "placed": 2
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 90,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 40,
+        "placed": 25
+      }
+    },
+    "totalAll": 148,
+    "totalPlaced": 27
+  },
+  {
+    "name": "Stepper",
+    "ownerId": "7076:31190",
+    "key": "59e08a9d582281f39e45e316435eeef14dd178af",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 22,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 44,
+        "placed": 27
+      }
+    },
+    "totalAll": 66,
+    "totalPlaced": 27
+  },
+  {
+    "name": "op_header",
+    "ownerId": "4647:7077",
+    "key": "6d64d3f5aa92bb6e2c6f6e8d7ffb566ec0815fb9",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 24,
+        "placed": 24
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 27,
+    "totalPlaced": 27
+  },
+  {
+    "name": "Add selection desktop",
+    "ownerId": "7079:49174",
+    "key": "a9196a6f286c5ad9f3fd86a92ded0630eda126f6",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 15,
+        "placed": 15
+      },
+      "Revised flow January 2026": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 26
+  },
+  {
+    "name": "Desktop Score page template",
+    "ownerId": "403:21589",
+    "key": "bddf6ac980d374f1c052d6f1a51d04b86560c417",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 26,
+        "placed": 26
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 26
+  },
+  {
+    "name": ".card_1",
+    "ownerId": "2890:63345",
+    "key": "6ebe4221ab205970789ec4f46a98137e80848aea",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 25
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 25
+  },
+  {
+    "name": "Mobile Score screen template",
+    "ownerId": "454:29898",
+    "key": "2b9bc0d1b13bdd5211376fd042a8730c851dfc0d",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 25
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 25
+  },
+  {
+    "name": "tag_big",
+    "ownerId": "6771:22573",
+    "key": "0511496c7278d01a6ed0f206a1cde424424ff374",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 8,
+        "placed": 8
+      },
+      "Revised flow January 2026": {
+        "all": 17,
+        "placed": 17
+      }
+    },
+    "totalAll": 25,
+    "totalPlaced": 25
+  },
+  {
+    "name": "card",
+    "ownerId": "2586:28732",
+    "key": "bd9cde99ff03d3893a0af55e4991c67e96e574a3",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 24,
+        "placed": 24
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 24
+  },
+  {
+    "name": "Customer Logos",
+    "ownerId": "2306:3271",
+    "key": "e988ddf8c561806ade8bf6d35b116d5f7db2dca4",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 23,
+        "placed": 23
+      }
+    },
+    "totalAll": 23,
+    "totalPlaced": 23
+  },
+  {
+    "name": "StateLayer",
+    "ownerId": "6860:78160",
+    "key": "0df9ef817038a811ffeb21d91d058af411031924",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "StateLayer is a component that provides universal interactivity and related UI effects for other components.",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 60,
+        "placed": 10
+      },
+      "Revised flow January 2026": {
+        "all": 196,
+        "placed": 10
+      }
+    },
+    "totalAll": 256,
+    "totalPlaced": 20
+  },
+  {
+    "name": "buttons/text-56",
+    "ownerId": "6772:7761",
+    "key": "14344126bd5ab225f63015566cd6a02d81be8f02",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 48,
+        "placed": 10
+      },
+      "Revised flow January 2026": {
+        "all": 90,
+        "placed": 10
+      }
+    },
+    "totalAll": 138,
+    "totalPlaced": 20
+  },
+  {
+    "name": "btn",
+    "ownerId": "6774:46036",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 31,
+        "placed": 10
+      },
+      "Revised flow January 2026": {
+        "all": 31,
+        "placed": 10
+      }
+    },
+    "totalAll": 62,
+    "totalPlaced": 20
+  },
+  {
+    "name": "elements/dropdown-1line",
+    "ownerId": "15:12835",
+    "key": "cd73a0a15110c89dee0b3ad5ab810e5e5fec9b29",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 9,
+        "placed": 9
+      },
+      "Revised flow January 2026": {
+        "all": 11,
+        "placed": 11
+      }
+    },
+    "totalAll": 20,
+    "totalPlaced": 20
+  },
+  {
+    "name": "Frame 2117130665",
+    "ownerId": "8406:144553",
+    "key": "fc555cd39ee890560196a77a3b671d79ba49f6e6",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 19
+  },
+  {
+    "name": "Testimonials",
+    "ownerId": "2586:28979",
+    "key": "85988c0204b1e1fe77d340ef48214071ee17adb7",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 19,
+        "placed": 19
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 19
+  },
+  {
+    "name": "Cursors / Pointer",
+    "ownerId": "7065:19161",
+    "key": "e8c39bdca8e0684c1438fc09267993ac257ee994",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 9,
+        "placed": 9
+      },
+      "Revised flow January 2026": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "Features",
+    "ownerId": "2586:28435",
+    "key": "deb1e203eec75c11c6a66feb90dc0764441cbf42",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 16
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 16
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "359:6372",
+    "key": "768c08a6585ab1bef64473bbd9f551b862e9ddae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 14,
+        "placed": 14
+      }
+    },
+    "totalAll": 14,
+    "totalPlaced": 14
+  },
+  {
+    "name": "elements/paginator-numberic",
+    "ownerId": "6771:22582",
+    "key": "411bd018c53debb11b6286bca035be5b8157e079",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 7,
+        "placed": 7
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 13,
+    "totalPlaced": 13
+  },
+  {
+    "name": "check-box-round-24px 1",
+    "ownerId": "7360:39695",
+    "key": "9f5d086d8919b7d88b19e5e7aed9b78965227bd8",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 96,
+        "placed": 12
+      },
+      "Revised flow January 2026": {
+        "all": 96,
+        "placed": 0
+      }
+    },
+    "totalAll": 192,
+    "totalPlaced": 12
+  },
+  {
+    "name": ".row",
+    "ownerId": "6853:10586",
+    "key": "3242af928cd387a54b400475763ff0bcdb895344",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "SMB plans",
+    "ownerId": "8264:16066",
+    "key": "5e9c8fc64074df1198745b842d337e1c5afbeb52",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "faq",
+    "ownerId": "2597:81824",
+    "key": "bef0e3621119cde3e6a2312094d238335d288983",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 12,
+        "placed": 12
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "6951:55527",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "6774:46197",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 6
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 12
+  },
+  {
+    "name": "Bottom Nav",
+    "ownerId": "4641:37046",
+    "key": "11e2291157f5101f2fe38e7259606d2d0875b385",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "Toast",
+    "ownerId": "4641:37596",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "Bottom Nav",
+    "ownerId": "12:10222",
+    "key": "31e2416f1b3cd34daba8a25f48adec44c6e7b29a",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "Footer Mobile",
+    "ownerId": "643:18455",
+    "key": "df725784624972e91e3d1d8e888b9e8c77b8540d",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 9,
+        "placed": 9
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 9
+  },
+  {
+    "name": "payment_option",
+    "ownerId": "6860:78002",
+    "key": "64fcf15e4aa6ac472db365ccef722d930f1bece1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 8,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 4
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Confetti 1",
+    "ownerId": "6948:39617",
+    "key": "09dbb681f7e6d1c698b4bbbec63e16a6ba36330e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "8262:44606",
+    "key": "d5e7e37b580f051e7e5a8ed7468607043879917a",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "SegmentedControl",
+    "ownerId": "8406:141553",
+    "key": "38e473b5c9d7d933dd152f383f9c8d5403e23ec6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Allows a user to switch between different options or views.\n\n\nCODE STATUS\n------------\nLUA\n🟢 UIBLOX\n🔺 Foundation",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 8
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "button",
+    "ownerId": "1:1435",
+    "key": "37a39604d4d664fda156a8d56d3fce8dd3c59222",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "fields/field",
+    "ownerId": "6772:5108",
+    "key": "d0a0f25d4b3d577dc3117709fcd2485db6918d73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "fields/field-icon",
+    "ownerId": "8234:77895",
+    "key": "0ee777cdb8541f173593bd191c60fb1c7aa20c98",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "input_field",
+    "ownerId": "6909:50913",
+    "key": "e4a32cdeffec724d6bd832846e73aa06739e8968",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 4
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "6269:39674",
+    "key": "a5266ff89962e66f28babfeb231189f5abc1092f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 3,
+        "placed": 3
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 3,
+        "placed": 3
+      },
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 8
+  },
+  {
+    "name": "Alphanumberic",
+    "ownerId": "3336:26698",
+    "key": "37675e518ebb85eb2382d84f17a7c450b73b4095",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "7523:76889",
+    "key": "42a2a9cb964da23ee8c6750cc755c3b6fc13b78e",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 3,
+        "placed": 3
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "controls/checkbox",
+    "ownerId": "8406:141535",
+    "key": "be3141eddc00f5075a1a2d659665afdea0565b5f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 6
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 6
+  },
+  {
+    "name": "faq mobile",
+    "ownerId": "3484:32599",
+    "key": "b4d3f79281f9e0f5f7131b8c9ff13fd81be33a39",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "input_field",
+    "ownerId": "6940:45813",
+    "key": "d43d69f5e218cafe766bec2bbc5aa90df9cb355c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "6774:45888",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 31,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 31,
+        "placed": 2
+      }
+    },
+    "totalAll": 62,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Stepper",
+    "ownerId": "7079:43834",
+    "key": "60120b4545d5e2d7922d9dbf85f8f548d1764076",
+    "type": "COMPONENT_SET",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 18,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 15,
+        "placed": 2
+      }
+    },
+    "totalAll": 33,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Frame 2117130602",
+    "ownerId": "8264:14716",
+    "key": "f3b80b72a5deb0e568cc5ef70f92c7569d6229c6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 5,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 5,
+        "placed": 2
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Component 1",
+    "ownerId": "8569:12917",
+    "key": "11a0b0ccf25938a1f30efa2826de2b017f36b148",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Location Cell",
+    "ownerId": "8405:23093",
+    "key": "3a7d9bebf41ca36d3698a2217566fe93dcf3f351",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "controls/checkbox",
+    "ownerId": "6951:55624",
+    "key": "56f5a096d123026d07c3d2cc7bee8f612361776e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "6951:55561",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 2,
+        "placed": 2
+      },
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "btn",
+    "ownerId": "7014:65941",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "btn",
+    "ownerId": "8180:72339",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "elements/dropdown-2lines",
+    "ownerId": "8522:13146",
+    "key": "ea53c4954571013fd27d7701c7eb7be02fcd11d1",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "6669:46707",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 17,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 14,
+        "placed": 1
+      }
+    },
+    "totalAll": 31,
+    "totalPlaced": 2
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "6269:38982",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 1
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 3,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 3,
+        "placed": 1
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 2
+  },
+  {
+    "name": "icon",
+    "ownerId": "6895:57388",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 3,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Enterprise plan",
+    "ownerId": "7682:9870",
+    "key": "7c0282f73977e5f660d552ffe297de726b039585",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Filter Panel",
+    "ownerId": "6857:13914",
+    "key": "1706f2fd7e61384e939972b56f8be96ae5bc57ae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Loader",
+    "ownerId": "4763:12272",
+    "key": "4b95b9f25c2eb3352b7f842ca6b0d1fe670b21f0",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Navigation",
+    "ownerId": "8405:23384",
+    "key": "a2c7d9cc0072c8a2fb38a672c54591b296b79dac",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Navigation Header",
+    "ownerId": "15:21966",
+    "key": "036b60ec37fbbcb6c9e4724f5848f13fbe978649",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Payment Options Wrapper",
+    "ownerId": "6951:55644",
+    "key": "73e25b90c0424c9c8937f2e5cfa4c918b0061d6c",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Toast",
+    "ownerId": "8570:13092",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "buttons/text-56",
+    "ownerId": "6853:11731",
+    "key": "3eec860a3a0f29a4a43cb9dd3bd7136620ccb3d4",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "7941:10098",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "5815:9411",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "ws_nav",
+    "ownerId": "7682:9975",
+    "key": "7c905282e1d62a5938bd4337b9e6cdd4c0e47481",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Toast",
+    "ownerId": "6895:57395",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "faq expanded",
+    "ownerId": "3484:32649",
+    "key": "ba04d5cf6c5ee8b45535e0f7cbe45c2ee889a1bb",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "only top reviews",
+    "ownerId": "8522:13236",
+    "key": "a6bd7ac2ad2ee4271a60e4d966d22ec07442bc54",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "SelectionCursor",
+    "ownerId": "6860:78120",
+    "key": "b8c014049a6692cab775d6ca5ffb58372b1237ab",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "A mechanism for reusing cursor objects for gamepad support.",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 60,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 196,
+        "placed": 0
+      }
+    },
+    "totalAll": 256,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Keys",
+    "ownerId": "3336:26664",
+    "key": "11803232f0de61f7f66204a88207598c6e7f30f9",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 224,
+        "placed": 0
+      }
+    },
+    "totalAll": 224,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Nav Btn",
+    "ownerId": "1:540",
+    "key": "0a478f99ee3d6c2e8f31995de353c2be71855252",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 30,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 125,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 40,
+        "placed": 0
+      }
+    },
+    "totalAll": 195,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Inside (full)",
+    "ownerId": "828:120244",
+    "key": "f337f1343e47801a3059c250ee669862e4c1a377",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 96,
+        "placed": 0
+      }
+    },
+    "totalAll": 96,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "6771:22406",
+    "key": "7329ecb36d89f9f67af83f0531cba8d6679bc53e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 51,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 44,
+        "placed": 0
+      }
+    },
+    "totalAll": 95,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Close Tab Btn",
+    "ownerId": "1:497",
+    "key": "4a11376891769574218e2eeb7bbee398681fbece",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 12,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 50,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 78,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favicon",
+    "ownerId": "1:510",
+    "key": "37993611a63b37a3338eac0aa89f6ba37986dea5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 12,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 50,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 78,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Tab",
+    "ownerId": "1:476",
+    "key": "39539e33570ecc415a7fa3cb5dda906e0cb605fb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 12,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 50,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 78,
+    "totalPlaced": 0
+  },
+  {
+    "name": "favicon1",
+    "ownerId": "1:512",
+    "key": "77787afe88b6414936e74ae4d1bd799c24856729",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 12,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 50,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 78,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Inside (12)",
+    "ownerId": "828:120148",
+    "key": "83a47e2bd788f6b69204fd63819efc7337b81291",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 64,
+        "placed": 0
+      }
+    },
+    "totalAll": 64,
+    "totalPlaced": 0
+  },
+  {
+    "name": "SegmentedControl",
+    "ownerId": "7682:8391",
+    "key": "11dfdfabd9c3471318c0d3682ac58e7e923b3c8b",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "Replace the subcomponent to change state. Be sure to hide the Divider if it is tangent to the Selector.",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 20,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 20,
+        "placed": 0
+      }
+    },
+    "totalAll": 40,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Account",
+    "ownerId": "1:616",
+    "key": "4360ec5da45b32120bf386fdd0ffaa4fce412442",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "1:549",
+    "key": "f5d651cca2fc6824ac67df2f1674c09b5a2b596e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Divider",
+    "ownerId": "1:623",
+    "key": "37d5e08b20648954774a1d30770d802a958ee9ad",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favorite Btn",
+    "ownerId": "1:607",
+    "key": "6165dda306b95168a2ff2193b8d1aa0ca82bcb5a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Forward",
+    "ownerId": "1:553",
+    "key": "da0aead8dbc726a83a6f196240d27806b96d53a7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mac Controls",
+    "ownerId": "1:464",
+    "key": "305b08e1e726e1dc886dc495ab5aca84ce852752",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "New Tab Btn",
+    "ownerId": "1:518",
+    "key": "2310c6dbb55df49c852ae3e5b130794e1719e388",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Reload",
+    "ownerId": "1:557",
+    "key": "4c287958169a6b3de12ebfdfbc7679f808a8be47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search Tabs Btn",
+    "ownerId": "1:454",
+    "key": "c1be55d8e184f8cfe247187389e6a69e6c3c4be0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar",
+    "ownerId": "1:563",
+    "key": "dd2816a9c9032add7dfaf1c84823885feb83e550",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar Btn",
+    "ownerId": "1:580",
+    "key": "8e2ed4c2766274fe58d0ca3df4a79f3a3de2c22b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Settings",
+    "ownerId": "1:618",
+    "key": "261df4a5d7d79995770a20a3b08a79ea94293820",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 25,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 39,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "1:78",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 32,
+        "placed": 0
+      }
+    },
+    "totalAll": 32,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Icons",
+    "ownerId": "3336:26650",
+    "key": "4f0be72fa62d1d098ecec1a9eaf9301812f2d39a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 28,
+        "placed": 0
+      }
+    },
+    "totalAll": 28,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mobile buttons",
+    "ownerId": "7079:49160",
+    "key": "f895188c4cd93ec5a6e8d1cb35c834acb489a090",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 15,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 11,
+        "placed": 0
+      }
+    },
+    "totalAll": 26,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Decor line",
+    "ownerId": "828:120113",
+    "key": "45198651f4e1d05155934f56dc00e2720d4d9d5f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 24,
+        "placed": 0
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Shadow",
+    "ownerId": "828:120239",
+    "key": "dada322f01de604bf7a884398bbb0dc3967a146a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 24,
+        "placed": 0
+      }
+    },
+    "totalAll": 24,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "1:193",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 23,
+        "placed": 0
+      }
+    },
+    "totalAll": 23,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "828:120234",
+    "key": "e4a750c37e5af578ea89ee813da2b82afdcf3bb2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Transparent bg",
+    "ownerId": "828:120107",
+    "key": "08db275de0a842e9af3f7bbfcd4b98b5d6cd4f78",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 0
+  },
+  {
+    "name": "button background",
+    "ownerId": "828:120138",
+    "key": "cede816ea9cf216b53cb2b29a45aa91191430087",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 16,
+        "placed": 0
+      }
+    },
+    "totalAll": 16,
+    "totalPlaced": 0
+  },
+  {
+    "name": "checkbox_item",
+    "ownerId": "6771:22519",
+    "key": "598c0fe4e43f11cc06e34d7bcea1f26977ed39ea",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "6774:46029",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/brands",
+    "ownerId": "6951:55450",
+    "key": "fd076a2ef28dbdc534ac4e1509fe6ac0ecaca3c2",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 6,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "22:25771",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 9,
+        "placed": 0
+      }
+    },
+    "totalAll": 9,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Features/AI Application",
+    "ownerId": "2586:28317",
+    "key": "e431a2899c1e589b420f202a70cde3a384b605d4",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Filter List/sub-selection",
+    "ownerId": "6771:22539",
+    "key": "c30b242cc5bba22724c237f9a8db23c651ab8164",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Frame 2117130600",
+    "ownerId": "8262:44517",
+    "key": "42a2a9cb964da23ee8c6750cc755c3b6fc13b78e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 4,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 4,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "General / Text",
+    "ownerId": "828:120249",
+    "key": "1b9d916d4509c0ace18457f6a15c26e2018f5c84",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Inside",
+    "ownerId": "828:120134",
+    "key": "8518c826d18330ef71b8c89406bd82640c122821",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Inside (full - flat)",
+    "ownerId": "828:120295",
+    "key": "b706dc76e7c4406ad76a841d1dd6128425b2e015",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search commands",
+    "ownerId": "2586:28397",
+    "key": "b995090a066dc1e0da3b3824a50c2c09a68ff884",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Wrap",
+    "ownerId": "828:120118",
+    "key": "22e578e1f41e3cdbd1b4dbbd9e56cef4170bc561",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Wrap (32)",
+    "ownerId": "828:120290",
+    "key": "0c52a1b0c5e0b403fc798109b870bd8f7a15cac5",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 8,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "6269:39506",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 3,
+        "placed": 0
+      },
+      "Dev Ready - Jan 2025": {
+        "all": 3,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 8,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Home Indicator",
+    "ownerId": "3336:26694",
+    "key": "cb1272a7f12aca9e2fda8da6e18314f5bdaef32e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 7,
+        "placed": 0
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Suggestions",
+    "ownerId": "3336:26622",
+    "key": "f6f6859c5c2620b08866451daaedea651573e140",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 7,
+        "placed": 0
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 0
+  },
+  {
+    "name": ".animation",
+    "ownerId": "4763:12281",
+    "key": "170a8c2091ff72b0808b09cf993a221335bf110f",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 0
+  },
+  {
+    "name": "G-232",
+    "ownerId": "2890:63424",
+    "key": "af49226a848b649937e5965458e7a25feafd38a2",
+    "type": "COMPONENT",
+    "remote": false,
+    "library": "local",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 6,
+        "placed": 0
+      }
+    },
+    "totalAll": 6,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/color",
+    "ownerId": "6860:78007",
+    "key": "3c997c8760d319c460703b72881255c8e2c3a2ed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 2,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 0
+  },
+  {
+    "name": ".fillHoverInteraction",
+    "ownerId": "4763:12265",
+    "key": "1f1f098015bddb8164b7af30bbb3bf6eb52fd01d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": ".loaderColorAnimation",
+    "ownerId": "4763:12252",
+    "key": "65daaf776c1d027368c87be33585653906c96b73",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": ".strokeHoverInteraction",
+    "ownerId": "4763:12224",
+    "key": "f3f6ffa3019f9f0c8f27de9a70f2667cc428adb8",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Background",
+    "ownerId": "4763:12201",
+    "key": "9dd58be6e95af115a99aaa622fb1a95e6eef0e1a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Border",
+    "ownerId": "4763:12215",
+    "key": "788eeb772fad643cc4b51da2e5059f7b9af6ef8e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Filter-header",
+    "ownerId": "6771:22394",
+    "key": "54017aeeb1389a95b6b9784925898dcf5eff3d35",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Global",
+    "ownerId": "8405:23231",
+    "key": "a3a42f2c8340f91e706bd34dfa8f02cd1bb8b880",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Loader",
+    "ownerId": "4763:12406",
+    "key": "64e544a4d39cdb16761db08e50effef91a69bce9",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "TooltipBasic",
+    "ownerId": "4763:12212",
+    "key": "0de0191112e9dc25f358a1005004d627141c31e6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "btn",
+    "ownerId": "15:20759",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Dev Ready - Jan 2025": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "checkbox_item_list",
+    "ownerId": "6771:22530",
+    "key": "6ec2de611d50aaf3cab4316b5ef3757f65bb87c2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "input-wrapper",
+    "ownerId": "6771:22400",
+    "key": "97511ab46e12fd30e8371fa7eda05265d5b2d324",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "V1 - HOME, NAV, ACCOUNTS, SETTINGS, GENERATE REPORT",
+    "description": "",
+    "pages": {
+      "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+        "all": 1,
+        "placed": 0
+      },
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Toast",
+    "ownerId": "8522:13175",
+    "key": "b802c6551883c683cf9fd525eb3011b77af1886d",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Revised flow January 2026": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  }
+]

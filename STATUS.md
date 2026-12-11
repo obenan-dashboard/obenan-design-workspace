@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-09-25
+Last updated: 2026-12-11
 
 ## Workspace state
 
@@ -126,6 +126,20 @@ those by itself.
     `916701da3` then `1e5f93241` after an external fetch (identical counts).
   - Everything in `knowledge/design/proposed/` is non-canonical until Seven
     approves it.
+
+- Product Figma inventory, executed by Claude Code on 2026-12-11 on Seven's
+  request to bring the six product Figma files into this workspace.
+  - Run folder: `research/design/2026-12-product-figma-inventory/` (README,
+    Figma sources, component inventory, observed tokens, live comparison,
+    one inventory per file, frame screenshots).
+  - Figma was read only, through the authenticated connector. The live
+    dashboard was read only, landing views only, in Seven's signed-in
+    session. Nothing was edited in Figma or in the product.
+  - Every overlap role and every token value is OBSERVED or PROPOSED. Nothing
+    in the run is a canonical component, a token, or a design decision until
+    Seven or the design owner records it in `DECISIONS_LOG.md`.
+  - Disposition: READY_FOR_DESIGN_OWNER_REVIEW. Open questions are listed in
+    the run README.
 
 ## Known decision gates
 

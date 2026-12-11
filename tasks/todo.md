@@ -201,3 +201,28 @@ The untruncated GitHub tree lists all 350 Gleb material files. The asset
 folder, logo-animation folder, and sample logo-loop page returned HTTP 200;
 the sample Git LFS video URL returned HTTP 200 with its full 16,821,162-byte
 content length. The historical release ZIP remains unchanged.
+
+---
+
+# Product Figma inventory (2026-12-11)
+
+## Plan
+
+- [x] Create the dated evidence run `research/design/2026-12-product-figma-inventory/` with a README stating contents, status, provenance, inferences, and where updates belong.
+- [x] Record the six source files, exact page names and node IDs, green markers, and subscribed team libraries in `FIGMA_SOURCES.md`.
+- [x] Inventory every green page of the main V1 file and the other five files: frames, library components used, instance counts, remote component keys.
+- [x] Capture key screens at 1440 px on the long edge into `screens/`.
+- [x] Compare the live dashboard at `agent.obenan.ai` with the Figma screens, read-only, in `LIVE_COMPARISON.md`.
+- [x] Merge the per-file inventories into one deduplicated `COMPONENT_INVENTORY.md` and record styles and variables in `OBSERVED_TOKENS.md`.
+- [x] Register the run in `research/README.md`, `LIBRARY_MAP.md`, `knowledge/TASK_ROUTER.md`, and `evidence-freshness.json`.
+- [x] Run `node scripts/verify-workspace.mjs` and `node --test tests/*.test.mjs`; open one pull request from `agent/figma-design-system-20261211` and merge it after green CI, on the founder's instruction of 2026-12-11 to ship this run to `main`.
+
+## Review
+
+- The run holds 84 files: five rollup and source documents, 17 per-file inventory exports (the Brand file has styles only, no components), and 62 screens across the six files.
+- `COMPONENT_INVENTORY.md` merges 257 remote component keys into 31 overlap groups: 14 proposed canonical, 15 proposed duplicate, 35 needing review and 193 unique. Every grouping is PROPOSED until the design owner rules on it.
+- Five component names (`icons/icons`, `icons/brands`, `icons/colors`, `tag_big`, `elements/dropdown-1line`) appear in all four product files under keys that differ from the published Design Kit. These are the first consolidation candidates.
+- `OBSERVED_TOKENS.md` records the Brand file's library styles as OBSERVED values. They do not replace the brand book or the token file; precedence is unchanged.
+- `LIVE_COMPARISON.md` compares the Figma screens with the live dashboard, read only, and lists open questions such as Location Intelligence in the live navigation.
+- Open for the design owner: which onboarding flow is current, which library the unattributed component keys come from, the values of the onboarding file's variables, and whether the separate libraries consolidate into the Design Kit.
+- Gates: `node scripts/verify-workspace.mjs` passes with the three August freshness warnings that predate this run; `node --test tests/*.test.mjs` passes 21 of 21.

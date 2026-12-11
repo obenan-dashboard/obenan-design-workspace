@@ -1,0 +1,318 @@
+{
+  "paintStyles": [],
+  "textStyles": [],
+  "effectStyles": [],
+  "variables": [],
+  "unboundColours": {
+    "Final Emails": [
+      {
+        "hex": "#ffffff",
+        "fills": 148,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 103,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 34,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#242424",
+        "fills": 3,
+        "fillsOutsideInstances": null
+      }
+    ],
+    "Emails": [
+      {
+        "hex": "#ffffff",
+        "fills": 284,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 210,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 69,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#1f1f1f",
+        "fills": 20,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f8f8f8",
+        "fills": 14,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 14,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#242424",
+        "fills": 11,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#e3e3e3",
+        "fills": 10,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#818181",
+        "fills": 10,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#dadada",
+        "fills": 7,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#007aff",
+        "fills": 5,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#b9e6ff",
+        "fills": 5,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      }
+    ],
+    "Transactional email": [
+      {
+        "hex": "#000000",
+        "fills": 30,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ffffff",
+        "fills": 27,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#dadada",
+        "fills": 7,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 6,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#007aff",
+        "fills": 5,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#04bd76",
+        "fills": 5,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#1f1f1f",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#44d58f",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 3,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#e19433",
+        "fills": 3,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f8f8f8",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#e3e3e3",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#818181",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#06caff",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      }
+    ]
+  },
+  "unstyledText": {
+    "Final Emails": {
+      "textNodes": 562,
+      "mixedStyle": 0,
+      "unstyled": 180,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 68
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 28",
+          "count": 51
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 22",
+          "count": 17
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 18",
+          "count": 17
+        },
+        {
+          "combo": "Helvetica Neue / Light / 200",
+          "count": 15
+        },
+        {
+          "combo": "Helvetica Neue / Light / 400",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 60",
+          "count": 4
+        },
+        {
+          "combo": "mixed / 400",
+          "count": 2
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 28",
+          "count": 2
+        }
+      ]
+    },
+    "Emails": {
+      "textNodes": 1147,
+      "mixedStyle": 0,
+      "unstyled": 328,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 28",
+          "count": 85
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 77
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 22",
+          "count": 33
+        },
+        {
+          "combo": "Inter / Regular / 16",
+          "count": 24
+        },
+        {
+          "combo": "mixed / 28",
+          "count": 20
+        },
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 19
+        },
+        {
+          "combo": "Helvetica Neue / Light / 200",
+          "count": 19
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 18",
+          "count": 15
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 60",
+          "count": 11
+        },
+        {
+          "combo": "Helvetica Neue / Light / 400",
+          "count": 6
+        }
+      ]
+    },
+    "Transactional email": {
+      "textNodes": 96,
+      "mixedStyle": 4,
+      "unstyled": 23,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Light / 24",
+          "count": 10
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 28",
+          "count": 5
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 3
+        },
+        {
+          "combo": "Helvetica Neue / Regular / mixed",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 24",
+          "count": 1
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 18",
+          "count": 1
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 1
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

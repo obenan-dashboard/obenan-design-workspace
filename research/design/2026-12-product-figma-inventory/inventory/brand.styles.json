@@ -1,0 +1,467 @@
+{
+  "paintStyles": [],
+  "textStyles": [],
+  "effectStyles": [],
+  "variables": [
+    {
+      "name": "Collection 1",
+      "id": "VariableCollectionId:66:2",
+      "key": null,
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": null
+        }
+      ],
+      "variableCount": 0,
+      "vars": []
+    }
+  ],
+  "unboundColours": {
+    "Brand": [
+      {
+        "hex": "#ffffff",
+        "fills": 66,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 27,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 13,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#67696d",
+        "fills": 12,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#e7e7e7",
+        "fills": 11,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#727783",
+        "fills": 4,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#0f0f14",
+        "fills": 3,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#598aff",
+        "fills": 3,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#9becff",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ffc885",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#d9d9d9",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ffdaad",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#9289f9",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#abaebc",
+        "fills": 2,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#7f858f",
+        "fills": 1,
+        "fillsOutsideInstances": null
+      }
+    ]
+  },
+  "unstyledText": {
+    "Brand": {
+      "textNodes": 478,
+      "mixedStyle": 0,
+      "unstyled": 53,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Light / 20",
+          "count": 10
+        },
+        {
+          "combo": "Helvetica Neue / Light / 120",
+          "count": 5
+        },
+        {
+          "combo": "Helvetica Neue / Light / 22",
+          "count": 5
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 26",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 104",
+          "count": 4
+        },
+        {
+          "combo": "Helvetica Neue / Light / 80",
+          "count": 2
+        },
+        {
+          "combo": "Helvetica / Bold / 125.076171875",
+          "count": 2
+        },
+        {
+          "combo": "SF Compact / Regular / 9.560798645019531",
+          "count": 2
+        },
+        {
+          "combo": "SF Compact / Regular / 14.7089204788208",
+          "count": 2
+        },
+        {
+          "combo": "SF Compact / Regular / 9.558247566223145",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "usedRemoteStyles": {
+    "nodesScanned": 1543,
+    "text": [
+      {
+        "name": "16 regular",
+        "key": "4a35c65ad021562c9475a96e8c30c2ae5c6e0ea6",
+        "count": 220,
+        "family": "Helvetica Neue",
+        "style": "Regular",
+        "size": 16
+      },
+      {
+        "name": "12 CAP",
+        "key": "e725d6ba6f744561cd8520d6520bdc506fdd5819",
+        "count": 156,
+        "family": "Helvetica Neue",
+        "style": "Regular",
+        "size": 12
+      },
+      {
+        "name": "20 regular",
+        "key": "12fe67eb9d3667c112a22086b88f5c0a112b7632",
+        "count": 38,
+        "family": "Helvetica Neue",
+        "style": "Regular",
+        "size": 20
+      },
+      {
+        "name": "32 light",
+        "key": "1c6a96d3b34ba52525313b718b032010e797d687",
+        "count": 4,
+        "family": "Helvetica Neue",
+        "style": "Light",
+        "size": 32
+      },
+      {
+        "name": "Small CAPS",
+        "key": "c69d5e4f1406f3e9271da042e651564bbc639a1f",
+        "count": 4,
+        "family": "Inter",
+        "style": "Medium",
+        "size": 12
+      },
+      {
+        "name": "26 light",
+        "key": "7360ffa5dc3df733f791bc5fde84a10a6d5c6007",
+        "count": 1,
+        "family": "Helvetica Neue",
+        "style": "Light",
+        "size": 26
+      },
+      {
+        "name": "40 light",
+        "key": "4fe35ac2895e3b0f8ff5dd0aa842cd46a7c66a3c",
+        "count": 1,
+        "family": "Helvetica Neue",
+        "style": "Light",
+        "size": 40
+      },
+      {
+        "name": "56 light",
+        "key": "cb2da641fdd1be53cf990d8392ac09e698ac57d4",
+        "count": 1,
+        "family": "Helvetica Neue",
+        "style": "Light",
+        "size": 56
+      }
+    ],
+    "fill": [
+      {
+        "name": "B - 40",
+        "key": "0827f20355c7bce6048d7a5a53f34cd35fa4768c",
+        "count": 195,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 100",
+        "key": "af9671428dc146119633b709fed41d303fea8fe4",
+        "count": 147,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "W - 40",
+        "key": "67224c5ec4ca861da22fc6ebf8d243df6b27e404",
+        "count": 59,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "W - 60",
+        "key": "6fe0e44c6e3d66bf784b34492b76c468b18977ee",
+        "count": 38,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "W - 100",
+        "key": "02f0fc1f151e1b21ccbab95fc2df8d697a775fde",
+        "count": 32,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Black",
+        "key": "540dd217d782941484625efda85804ab3a7e2409",
+        "count": 14,
+        "hex": "#0f0f14",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "White",
+        "key": "42d7f0ea96118d8beeb7d4a6e767c429f3ac0990",
+        "count": 11,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Violet",
+        "key": "ec03d1aafbef982bb60e2745b562854e188f285d",
+        "count": 5,
+        "hex": "#9289f9",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Yellow Light",
+        "key": "c851e2c3d9545bc17533fbf139d630a7c0a2f376",
+        "count": 5,
+        "hex": "#ffdaad",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Pink Light",
+        "key": "3ebc1303da880282f35a77ee394784aee63ed02f",
+        "count": 4,
+        "hex": "#ffc1d9",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Red",
+        "key": "ef125a348fab1cc1faea5e6ba47fe16f4a00fe16",
+        "count": 4,
+        "hex": "#ff4a4a",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Green",
+        "key": "5d9d6a949d6fa01c06cd118b2268cd7877c6e4a6",
+        "count": 4,
+        "hex": "#1bc47d",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 60",
+        "key": "a470080c394dd23f2752e8b8cacca03fec1526bf",
+        "count": 4,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "White",
+        "key": "2e4d29a91c2a59dbe50b4937052cc5e6d5769d14",
+        "count": 4,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Blue Light",
+        "key": "e6232a66d117244a8c62e60467ab40a7801e1eda",
+        "count": 3,
+        "hex": "#c4d5ff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Green Light",
+        "key": "27ddbe119f8bf25126b3e52216ad3cdf1ea9b658",
+        "count": 3,
+        "hex": "#8cf9cb",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "W",
+        "key": "1638bb94ed18d5891e5a0542c9e2944706019f90",
+        "count": 3,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B",
+        "key": "c3e1f2e5b48247d3bdf7378a3e8dfc0d83fed8c4",
+        "count": 3,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "BL",
+        "key": "65eb5be3b01615676b814de1c40ad8842b246df2",
+        "count": 2,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 10",
+        "key": "434267f3308f65b42a08a707bd9215d7213d0d61",
+        "count": 2,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 6",
+        "key": "805ca4da08d44f2c606503ff1afdc6e189171a6c",
+        "count": 2,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Grad 2",
+        "key": "d1c86e380a117f7633cbf289d1dcf0d483afc22e",
+        "count": 2,
+        "hex": null,
+        "paintType": "GRADIENT_LINEAR"
+      },
+      {
+        "name": "Linear",
+        "key": "936f000be8ed1639f62481169758602a4236941c",
+        "count": 1,
+        "hex": null,
+        "paintType": "GRADIENT_LINEAR"
+      },
+      {
+        "name": "W",
+        "key": "35a0fb5db91c72e0ff9ff1c57ea772eaaa67c069",
+        "count": 1,
+        "hex": "#ffffff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 24",
+        "key": "d5b930d439db4d89a6acdcfe0d426eeb6d458f53",
+        "count": 1,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 3",
+        "key": "5ba3ba4d6e713a03aaa006477b0c5a7b9cc934e0",
+        "count": 1,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Violet Light",
+        "key": "7d00b4bc4c3a1529ec5bb5a9003e5f8c798e96c3",
+        "count": 1,
+        "hex": "#dad6ff",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Pink",
+        "key": "412a7b51ee0be1a4025beb434a6aa1721bafb2bf",
+        "count": 1,
+        "hex": "#fe5b9a",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Red Light",
+        "key": "2cd4f2c358df6a8bd3cfb87719fde5597d92f5c4",
+        "count": 1,
+        "hex": "#ffb1b1",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Yellow",
+        "key": "14a4e32b9df961d53066a6b6984173499a8ec90f",
+        "count": 1,
+        "hex": "#ffad4a",
+        "paintType": "SOLID"
+      }
+    ],
+    "stroke": [
+      {
+        "name": "Red",
+        "key": "ef125a348fab1cc1faea5e6ba47fe16f4a00fe16",
+        "count": 6,
+        "hex": "#ff4a4a",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 6",
+        "key": "805ca4da08d44f2c606503ff1afdc6e189171a6c",
+        "count": 2,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "B - 10",
+        "key": "434267f3308f65b42a08a707bd9215d7213d0d61",
+        "count": 2,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      },
+      {
+        "name": "Linear",
+        "key": "936f000be8ed1639f62481169758602a4236941c",
+        "count": 1,
+        "hex": null,
+        "paintType": "GRADIENT_LINEAR"
+      },
+      {
+        "name": "B - 60",
+        "key": "a470080c394dd23f2752e8b8cacca03fec1526bf",
+        "count": 1,
+        "hex": "#000000",
+        "paintType": "SOLID"
+      }
+    ]
+  }
+}

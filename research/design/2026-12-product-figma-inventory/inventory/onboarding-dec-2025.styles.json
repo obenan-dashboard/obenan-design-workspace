@@ -1,0 +1,1144 @@
+{
+  "paintStyles": [],
+  "textStyles": [],
+  "effectStyles": [],
+  "variables": [
+    {
+      "name": "3. Mode",
+      "id": "VariableCollectionId:6548:3886",
+      "key": null,
+      "modes": [
+        {
+          "name": "Light",
+          "modeId": null
+        },
+        {
+          "name": "Dark",
+          "modeId": null
+        }
+      ],
+      "variableCount": 30,
+      "vars": [
+        {
+          "name": "base/muted",
+          "id": "VariableID:6548:3887",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/destructive-foreground",
+          "id": "VariableID:6548:3888",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/secondary",
+          "id": "VariableID:6548:3892",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/border",
+          "id": "VariableID:6548:3899",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/destructive",
+          "id": "VariableID:6548:3905",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/destructive dark:destructive\\90",
+          "id": "VariableID:6548:3907",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/background",
+          "id": "VariableID:6548:3911",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/primary-foreground",
+          "id": "VariableID:6548:3916",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/accent dark:input\\50",
+          "id": "VariableID:6548:3920",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/input dark:input\\80",
+          "id": "VariableID:6548:3921",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/blue-500 dark:blue-600",
+          "id": "VariableID:6548:3927",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/input",
+          "id": "VariableID:6548:3928",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/muted-foreground",
+          "id": "VariableID:6548:3930",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/primary",
+          "id": "VariableID:6548:3934",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "alpha/80",
+          "id": "VariableID:6548:3935",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/ring-offset",
+          "id": "VariableID:6548:3942",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/accent-foreground",
+          "id": "VariableID:6548:3945",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/popover-foreground",
+          "id": "VariableID:6548:3948",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "alpha/90",
+          "id": "VariableID:6548:3949",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/destructive\\20 dark:destructive\\40",
+          "id": "VariableID:6548:3950",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/foreground",
+          "id": "VariableID:6548:3954",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "alpha/20",
+          "id": "VariableID:6548:3958",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/accent",
+          "id": "VariableID:6548:3959",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/destructive dark:destructive\\60",
+          "id": "VariableID:6548:3960",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/popover",
+          "id": "VariableID:6548:3961",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/background dark:input\\30",
+          "id": "VariableID:6548:3965",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/secondary-foreground",
+          "id": "VariableID:6548:3967",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "alpha/50",
+          "id": "VariableID:6548:3970",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "custom/outline",
+          "id": "VariableID:6548:3972",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "base/ring",
+          "id": "VariableID:6548:3975",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        }
+      ]
+    },
+    {
+      "name": "1. TailwindCSS",
+      "id": "VariableCollectionId:6548:3889",
+      "key": null,
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": null
+        }
+      ],
+      "variableCount": 34,
+      "vars": [
+        {
+          "name": "spacing/2-5",
+          "id": "VariableID:6548:3890",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-12",
+          "id": "VariableID:6548:3891",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-4",
+          "id": "VariableID:6548:3893",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/0-5",
+          "id": "VariableID:6548:3896",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "tailwind colors/base/transparent",
+          "id": "VariableID:6548:3897",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-3",
+          "id": "VariableID:6548:3900",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-6",
+          "id": "VariableID:6548:3902",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-2",
+          "id": "VariableID:6548:3904",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "tailwind colors/base/white",
+          "id": "VariableID:6548:3906",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/1",
+          "id": "VariableID:6548:3910",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-radius/rounded-full",
+          "id": "VariableID:6548:3913",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-5",
+          "id": "VariableID:6548:3915",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-9",
+          "id": "VariableID:6548:3917",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-width/border-2",
+          "id": "VariableID:6548:3918",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-9",
+          "id": "VariableID:6548:3925",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "opacity/opacity-50",
+          "id": "VariableID:6548:3929",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/8",
+          "id": "VariableID:6548:3931",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-4",
+          "id": "VariableID:6548:3933",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-10",
+          "id": "VariableID:6548:3936",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/1-5",
+          "id": "VariableID:6548:3938",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-8",
+          "id": "VariableID:6548:3939",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-radius/rounded-lg",
+          "id": "VariableID:6548:3940",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/4",
+          "id": "VariableID:6548:3943",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-radius/rounded-md",
+          "id": "VariableID:6548:3944",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-10",
+          "id": "VariableID:6548:3946",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/3",
+          "id": "VariableID:6548:3955",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-px",
+          "id": "VariableID:6548:3956",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "spacing/2",
+          "id": "VariableID:6548:3962",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-5",
+          "id": "VariableID:6548:3964",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-width/border",
+          "id": "VariableID:6548:3966",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "height/h-8",
+          "id": "VariableID:6548:3968",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "opacity/opacity-60",
+          "id": "VariableID:6548:3971",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "width/w-2",
+          "id": "VariableID:6548:3973",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "border-radius/rounded-sm",
+          "id": "VariableID:6548:3976",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        }
+      ]
+    },
+    {
+      "name": "2. Theme",
+      "id": "VariableCollectionId:6548:3894",
+      "key": null,
+      "modes": [
+        {
+          "name": "Default",
+          "modeId": null
+        }
+      ],
+      "variableCount": 25,
+      "vars": [
+        {
+          "name": "shadow/xs/spread-radius",
+          "id": "VariableID:6548:3895",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/xs/offset-y",
+          "id": "VariableID:6548:3898",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/xs/offset-x",
+          "id": "VariableID:6548:3901",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/xs/color",
+          "id": "VariableID:6548:3903",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/1/offset-y",
+          "id": "VariableID:6548:3908",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/2/offset-x",
+          "id": "VariableID:6548:3909",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/1/spread-radius",
+          "id": "VariableID:6548:3912",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/2/offset-x",
+          "id": "VariableID:6548:3914",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/2/blur-radius",
+          "id": "VariableID:6548:3919",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/1/color",
+          "id": "VariableID:6548:3922",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/2/offset-y",
+          "id": "VariableID:6548:3923",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/1/offset-x",
+          "id": "VariableID:6548:3924",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/xs/blur-radius",
+          "id": "VariableID:6548:3926",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/1/spread-radius",
+          "id": "VariableID:6548:3932",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/2/spread-radius",
+          "id": "VariableID:6548:3937",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/2/blur-radius",
+          "id": "VariableID:6548:3941",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/1/offset-y",
+          "id": "VariableID:6548:3947",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/1/blur-radius",
+          "id": "VariableID:6548:3951",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/lg/2/color",
+          "id": "VariableID:6548:3952",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/2/color",
+          "id": "VariableID:6548:3953",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/2/spread-radius",
+          "id": "VariableID:6548:3957",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/2/offset-y",
+          "id": "VariableID:6548:3963",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/1/offset-x",
+          "id": "VariableID:6548:3969",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/1/color",
+          "id": "VariableID:6548:3974",
+          "key": null,
+          "resolvedType": "COLOR",
+          "scopes": null,
+          "valuesByMode": null
+        },
+        {
+          "name": "shadow/md/1/blur-radius",
+          "id": "VariableID:6548:3977",
+          "key": null,
+          "resolvedType": "FLOAT",
+          "scopes": null,
+          "valuesByMode": null
+        }
+      ]
+    }
+  ],
+  "unboundColours": {
+    "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": [
+      {
+        "hex": "#ffffff",
+        "fills": 749,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 705,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#dadada",
+        "fills": 441,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#007aff",
+        "fills": 315,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 252,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#737373",
+        "fills": 175,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 126,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 119,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 109,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 109,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#18a300",
+        "fills": 96,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 63,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 50,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 36,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#4470dc",
+        "fills": 35,
+        "fillsOutsideInstances": null
+      }
+    ],
+    "Dev Ready - Jan 2025": [
+      {
+        "hex": "#ffffff",
+        "fills": 1586,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#dadada",
+        "fills": 938,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 700,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#007aff",
+        "fills": 665,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 532,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 448,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 266,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 133,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#a7c2fa",
+        "fills": 68,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#1497e0",
+        "fills": 51,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ffad4a",
+        "fills": 36,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#4f73d9",
+        "fills": 34,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ec6a5e",
+        "fills": 25,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f5be4f",
+        "fills": 25,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#62c554",
+        "fills": 25,
+        "fillsOutsideInstances": null
+      }
+    ],
+    "Revised flow January 2026": [
+      {
+        "hex": "#ffffff",
+        "fills": 1120,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#000000",
+        "fills": 896,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#dadada",
+        "fills": 546,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#007aff",
+        "fills": 390,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#737373",
+        "fills": 329,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#fffefb",
+        "fills": 312,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f7f7f7",
+        "fills": 178,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff00ff",
+        "fills": 167,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#6e6761",
+        "fills": 156,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#ff4a4a",
+        "fills": 109,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#f0f0f0",
+        "fills": 102,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#18a300",
+        "fills": 96,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#b8b2b4",
+        "fills": 78,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#1bc47d",
+        "fills": 56,
+        "fillsOutsideInstances": null
+      },
+      {
+        "hex": "#bfbfbf",
+        "fills": 47,
+        "fillsOutsideInstances": null
+      }
+    ]
+  },
+  "unstyledText": {
+    "Website --> Omnipulse --> Onboarding unification flow (Dec 2025)": {
+      "textNodes": 3651,
+      "mixedStyle": 19,
+      "unstyled": 692,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 90
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 80
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 63
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 63
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 14",
+          "count": 42
+        },
+        {
+          "combo": "Helvetica Neue / Light / mixed",
+          "count": 32
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 25
+        },
+        {
+          "combo": "mixed / 11",
+          "count": 24
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 16",
+          "count": 24
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 23
+        }
+      ]
+    },
+    "Dev Ready - Jan 2025": {
+      "textNodes": 5383,
+      "mixedStyle": 33,
+      "unstyled": 857,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "mixed / 23",
+          "count": 189
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 134
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 133
+        },
+        {
+          "combo": "Helvetica Neue / Light / 50",
+          "count": 100
+        },
+        {
+          "combo": "JetBrains Mono / Medium / 8",
+          "count": 56
+        },
+        {
+          "combo": "SF Pro / Medium / 12",
+          "count": 50
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 10",
+          "count": 41
+        },
+        {
+          "combo": "Helvetica Neue / Light / 30",
+          "count": 26
+        },
+        {
+          "combo": "SF Pro / Medium / 14",
+          "count": 25
+        },
+        {
+          "combo": "SF Pro Text / Regular / 17",
+          "count": 21
+        }
+      ]
+    },
+    "Revised flow January 2026": {
+      "textNodes": 5435,
+      "mixedStyle": 28,
+      "unstyled": 1169,
+      "unstyledOutsideInstances": null,
+      "topCombos": [
+        {
+          "combo": "Helvetica Neue / Regular / 12",
+          "count": 235
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 16",
+          "count": 97
+        },
+        {
+          "combo": "Helvetica Neue / Light / 100",
+          "count": 90
+        },
+        {
+          "combo": "mixed / 15",
+          "count": 78
+        },
+        {
+          "combo": "SF Pro Display / Regular / 18",
+          "count": 78
+        },
+        {
+          "combo": "Helvetica Neue / Regular / 14",
+          "count": 72
+        },
+        {
+          "combo": "Helvetica Neue / Bold / 14",
+          "count": 50
+        },
+        {
+          "combo": "mixed / 17",
+          "count": 47
+        },
+        {
+          "combo": "SF Pro Text / Regular / 13",
+          "count": 39
+        },
+        {
+          "combo": "Helvetica Neue / Light / mixed",
+          "count": 32
+        }
+      ]
+    }
+  }
+}

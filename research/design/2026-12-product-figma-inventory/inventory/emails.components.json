@@ -1,0 +1,915 @@
+[
+  {
+    "name": "icons/brands",
+    "ownerId": "4001:923",
+    "key": "402acbf2ffab6d195ed6385dd6ab259401aae1be",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Final Emails": {
+        "all": 34,
+        "placed": 34
+      },
+      "Emails": {
+        "all": 54,
+        "placed": 54
+      },
+      "Transactional email": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 92,
+    "totalPlaced": 92
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4573:1060",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 50,
+        "placed": 50
+      }
+    },
+    "totalAll": 50,
+    "totalPlaced": 50
+  },
+  {
+    "name": "icon",
+    "ownerId": "4003:1078",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 36,
+        "placed": 36
+      }
+    },
+    "totalAll": 36,
+    "totalPlaced": 36
+  },
+  {
+    "name": "logo_small",
+    "ownerId": "4001:1987",
+    "key": "67d2a57d56144e6692732f396e8fab8f13ebf8f1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Final Emails": {
+        "all": 4,
+        "placed": 4
+      },
+      "Emails": {
+        "all": 18,
+        "placed": 18
+      }
+    },
+    "totalAll": 22,
+    "totalPlaced": 22
+  },
+  {
+    "name": "Solid / star",
+    "ownerId": "4569:143",
+    "key": "4d0f0af550f3b8551d4ccb418df9c8d989304edd",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4573:1203",
+    "key": "768c08a6585ab1bef64473bbd9f551b862e9ddae",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 10,
+        "placed": 10
+      }
+    },
+    "totalAll": 10,
+    "totalPlaced": 10
+  },
+  {
+    "name": "G-264",
+    "ownerId": "4004:736",
+    "key": "4f1ffba15bc68dda218c87eb2c1d935b275c380d",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 7,
+        "placed": 7
+      }
+    },
+    "totalAll": 7,
+    "totalPlaced": 7
+  },
+  {
+    "name": "icons/colors",
+    "ownerId": "4080:1161",
+    "key": "252a0d9d67bbc7f37c15dc9dafe32dc9c633897e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 5,
+        "placed": 5
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 5
+  },
+  {
+    "name": "Badge",
+    "ownerId": "4569:185",
+    "key": "641720e44d6bc3898fd979d552f419e9e355b9bc",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "Divider",
+    "ownerId": "4566:1298",
+    "key": "2cc45c1590f48edcdea57d0f711db39e28aa2aa2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 4,
+        "placed": 4
+      }
+    },
+    "totalAll": 4,
+    "totalPlaced": 4
+  },
+  {
+    "name": "card",
+    "ownerId": "4002:371",
+    "key": "bd9cde99ff03d3893a0af55e4991c67e96e574a3",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 3,
+        "placed": 3
+      }
+    },
+    "totalAll": 3,
+    "totalPlaced": 3
+  },
+  {
+    "name": "Buttons",
+    "ownerId": "4566:1341",
+    "key": "5df8bb17e88d586ced1bb74a906688189602daf0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Chrome Navbar - Mac/Windows",
+    "ownerId": "4001:829",
+    "key": "6aa1c6791f1a68e852173b8c70da8fa9fd4feaed",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "File and Folder / clipboard",
+    "ownerId": "4566:1301",
+    "key": "5f5f71ed7f1c21a56b2731da6ef44b159bd4ce12",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Footer",
+    "ownerId": "4566:1584",
+    "key": "4db735f8aa63f161f0f9e9a7f131acd0f9fb42f2",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "G-301",
+    "ownerId": "4064:3275",
+    "key": "9d089fc61aea7b47ab8fefb113403fd3a71aa7d6",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Google",
+    "ownerId": "4569:118",
+    "key": "8c9a8f626827a7d94feaa69bcdbd2504947124ad",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Location and Map / location",
+    "ownerId": "4569:146",
+    "key": "40751007ca49e8a22ff5200cbf6e6c9ae285cd53",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "Logo-Cropped",
+    "ownerId": "4566:1207",
+    "key": "d651d404bb31f0e8391c11c3b1398f52ed0103e8",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "op_header",
+    "ownerId": "4001:486",
+    "key": "036b60ec37fbbcb6c9e4724f5848f13fbe978649",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 2
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 2
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4003:937",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 19,
+        "placed": 1
+      }
+    },
+    "totalAll": 19,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Footer",
+    "ownerId": "4001:1083",
+    "key": "54bf37c34e82ccece8c83284bd12cc061986422e",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4507:1026",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 1
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 1
+  },
+  {
+    "name": "Button Icon",
+    "ownerId": "4566:1561",
+    "key": "41051e51fa8d04373a74df443369e873570e91f6",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 12,
+        "placed": 0
+      }
+    },
+    "totalAll": 12,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Nav Btn",
+    "ownerId": "4001:800",
+    "key": "0a478f99ee3d6c2e8f31995de353c2be71855252",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 5,
+        "placed": 0
+      }
+    },
+    "totalAll": 5,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Base Button",
+    "ownerId": "4566:1313",
+    "key": "7ea1d58b9517fa252f98faf936bce4e7e86ab019",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Brands / facebook",
+    "ownerId": "4566:1572",
+    "key": "7fac0a5a24afaa9f7724fcc4683cb568bb693fd1",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Brands / instagram",
+    "ownerId": "4566:1578",
+    "key": "927bd5e34064fd8d3682dbc8774dc68704788ac4",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Brands / linkedin",
+    "ownerId": "4566:1582",
+    "key": "914d4fdb6ac4478a11c2e34ec693355410f6a302",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Brands / tumblr",
+    "ownerId": "4566:1580",
+    "key": "dbe52bad92d29700f31157fd13100eca9f75be25",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Brands / twitter",
+    "ownerId": "4566:1574",
+    "key": "60cf64dee5217b943efe2c2e6b6633c208b54636",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Close Tab Btn",
+    "ownerId": "4001:735",
+    "key": "4a11376891769574218e2eeb7bbee398681fbece",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favicon",
+    "ownerId": "4001:730",
+    "key": "37993611a63b37a3338eac0aa89f6ba37986dea5",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Tab",
+    "ownerId": "4001:748",
+    "key": "39539e33570ecc415a7fa3cb5dda906e0cb605fb",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "User Interface / Internet",
+    "ownerId": "4566:1559",
+    "key": "7267eb2445d4fdaaa11e3485f64995a80a21391c",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Transactional email": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "favicon1",
+    "ownerId": "4001:724",
+    "key": "77787afe88b6414936e74ae4d1bd799c24856729",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "4001:282",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4001:156",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 2,
+        "placed": 0
+      }
+    },
+    "totalAll": 2,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Account",
+    "ownerId": "4001:819",
+    "key": "4360ec5da45b32120bf386fdd0ffaa4fce412442",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Back",
+    "ownerId": "4001:794",
+    "key": "f5d651cca2fc6824ac67df2f1674c09b5a2b596e",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Divider",
+    "ownerId": "4001:827",
+    "key": "37d5e08b20648954774a1d30770d802a958ee9ad",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Favorite Btn",
+    "ownerId": "4001:667",
+    "key": "6165dda306b95168a2ff2193b8d1aa0ca82bcb5a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Forward",
+    "ownerId": "4001:809",
+    "key": "da0aead8dbc726a83a6f196240d27806b96d53a7",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Mac Controls",
+    "ownerId": "4001:712",
+    "key": "305b08e1e726e1dc886dc495ab5aca84ce852752",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "New Tab Btn",
+    "ownerId": "4001:771",
+    "key": "2310c6dbb55df49c852ae3e5b130794e1719e388",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Reload",
+    "ownerId": "4001:813",
+    "key": "4c287958169a6b3de12ebfdfbc7679f808a8be47",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Search Tabs Btn",
+    "ownerId": "4001:701",
+    "key": "c1be55d8e184f8cfe247187389e6a69e6c3c4be0",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar",
+    "ownerId": "4001:677",
+    "key": "dd2816a9c9032add7dfaf1c84823885feb83e550",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Searchbar Btn",
+    "ownerId": "4001:636",
+    "key": "8e2ed4c2766274fe58d0ca3df4a79f3a3de2c22b",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "Settings",
+    "ownerId": "4001:821",
+    "key": "261df4a5d7d79995770a20a3b08a79ea94293820",
+    "type": "COMPONENT",
+    "remote": true,
+    "library": "unattributed",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "btn",
+    "ownerId": "4001:320",
+    "key": "e6c0ccc8dc0cd3a5caceaa08190c2023c09b3d7a",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icon",
+    "ownerId": "4001:1075",
+    "key": "25cfe893415807af994f0451a3efccf10f1ce653",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  },
+  {
+    "name": "icons/icons",
+    "ownerId": "4001:961",
+    "key": "077d9ae86ab8262e0a403ccb2becd3e77fb12645",
+    "type": "COMPONENT_SET",
+    "remote": true,
+    "library": "Obenan Design Kit",
+    "description": "",
+    "pages": {
+      "Emails": {
+        "all": 1,
+        "placed": 0
+      }
+    },
+    "totalAll": 1,
+    "totalPlaced": 0
+  }
+]
