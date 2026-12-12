@@ -11,8 +11,11 @@
 - Source revision: `Figma files ExtibQ2Swr89k1Wh13gKM7, uhgpvEa6S1GHJDVdZLIPC5, H3KZZ7qkFhFQLcCxBGtw1j, 377qtnKhMwwDn41NxGz8mA, zXNtlYotBEYKpqCJG1isn1, 0PRWwSXWoOaL2GKFxrx5U6 as read on 2026-12-11`
 - Re-verify on or before: `2027-03-11`
 
-These are the paint styles, text styles, effect styles, and variables exactly as each Figma file defines
-them, plus the raw values used without a style. Under the token contract a value that exists only in a
+These are the captured styles and variables, plus raw values used without a
+style. **Coverage limit:** 89 of 90 variables have no captured mode values
+([Onboarding](inventory/onboarding-dec-2025.md#file-level-styles-and-variables)).
+The remaining variable is an alias. Missing captures do not establish that
+the source values are empty. Under the token contract a value that exists only in a
 Figma flow file is a candidate, never a token. Product tokens are decided through the open decisions
 listed at the end of this file.
 

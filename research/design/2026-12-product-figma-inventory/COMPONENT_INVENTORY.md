@@ -41,6 +41,10 @@ approves a new one. A role becomes a decision only when it is recorded in the de
 
 ## Libraries
 
+The [offline count](../../../scripts/summarize-design-inventory.mjs) matches
+keys across files: 55,209 placements initially labelled unattributed less
+312 with a local definition leaves 54,897. This does not imply duplication.
+
 | Library | Distinct components | Placed instances |
 |---|---|---|
 | Obenan Design Kit | 15 | 6789 |

@@ -6,6 +6,12 @@ Owner: Seven
 
 Run state: `OBSERVED_EVIDENCE / NOT_DESIGN_APPROVAL`
 
+**December 12 follow-up:** [Small details, big system](SMALL_DETAILS_BIG_SYSTEM.md)
+compares the observations with pinned code. Use the
+[evaluation prompt](CODEX_DESIGN_CONSISTENCY_EVALUATION_PROMPT.md) for the next
+audit and `node scripts/summarize-design-inventory.mjs` to reproduce the
+baseline. The original run did not inventory the Design Kit itself.
+
 Disposition: `READY_FOR_DESIGN_OWNER_REVIEW` (every product screen, flow,
 library component and style in the six product Figma files is now searchable
 in this repository; nothing here is an approved token or component). Routing
@@ -36,7 +42,9 @@ the live dashboard at `agent.obenan.ai`.
 Seven authorised bringing the six files into this repository on 2026-12-11
 and confirmed that public exposure of internal product screens and of customer
 names visible in those screens is acceptable. The live comparison used Seven's
-own signed-in session, read-only.
+own signed-in session. No save control was used, but the absence of an
+automatic write cannot be established. The prior scope is not permission
+to repeat the visit or publish new customer material.
 
 It answers five questions:
 
@@ -115,7 +123,8 @@ of each section, without clicking anything that saves, sends or generates.
 
 Covered: all pages of the six files in [FIGMA_SOURCES.md](FIGMA_SOURCES.md);
 every instance on those pages and its source component key; every local style
-and variable; 62 screen captures chosen to show each flow's main states; the
+and variable inventory (89 of 90 variable values were not captured);
+62 screen captures chosen to show each flow's main states; the
 live dashboard landing view of each section in the left navigation at desktop
 width.
 
@@ -198,8 +207,9 @@ decision request that owns it.
 
 - Figma files changed: 0. No edit, publish, comment, version or notification
   call was made.
-- Live dashboard: read-only in Seven's existing session. No save, submit,
-  generate, create, delete or sign-out action; no credential entered.
+- Live dashboard: no manual save, submit, generate, create, delete or
+  sign-out action; no credential entered. [Page loads can write](LIVE_COMPARISON.md#method-and-limits).
+  Future audits must use isolated synthetic fixtures or verified demo data.
 - Logos: none drawn, retyped, recoloured or generated. Logos appear only
   inside unmodified screen captures.
 - Design workspace: only the files in this folder were created, and only the

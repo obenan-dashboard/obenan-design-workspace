@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 ## Workspace state
 
@@ -132,14 +132,20 @@ those by itself.
   - Run folder: `research/design/2026-12-product-figma-inventory/` (README,
     Figma sources, component inventory, observed tokens, live comparison,
     one inventory per file, frame screenshots).
-  - Figma was read only, through the authenticated connector. The live
-    dashboard was read only, landing views only, in Seven's signed-in
-    session. Nothing was edited in Figma or in the product.
+  - Figma was read only. The dashboard comparison used landing views and
+    no save controls. An automatic write on page load cannot be ruled out.
+    Future audits require isolated demo data, not a real customer session.
   - Every overlap role and every token value is OBSERVED or PROPOSED. Nothing
     in the run is a canonical component, a token, or a design decision until
     Seven or the design owner records it in `DECISIONS_LOG.md`.
   - Disposition: READY_FOR_DESIGN_OWNER_REVIEW. Open questions are listed in
     the run README.
+
+- 2026-12-12: [Small details, big system](research/design/2026-12-product-figma-inventory/SMALL_DETAILS_BIG_SYSTEM.md)
+  checks the December observations against pinned Common UI and dashboard
+  code. ObiGEO is a candidate reference. The [evaluation prompt](research/design/2026-12-product-figma-inventory/CODEX_DESIGN_CONSISTENCY_EVALUATION_PROMPT.md)
+  requires direct Design Kit inspection and reproducible state comparisons.
+  These remain follow-up work; no design decisions or validations were made.
 
 ## Known decision gates
 
