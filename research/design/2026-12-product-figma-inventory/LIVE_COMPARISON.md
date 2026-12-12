@@ -17,9 +17,11 @@ component proposals belong in the decision queue in
 
 ## Method and limits
 
-- Read in the founder's own signed-in browser session, account group with 12
-  restaurant locations. Read only: no form, save, generate, create, request
-  or chat control was used.
+- The original visit used a signed-in session. No form, save, generate,
+  create, request or chat control was used. **Correction, 2026-12-12:**
+  [loading Insights or Indexability can itself save listing completeness](../../../knowledge/product/UI_UX_KNOWLEDGE_DOC.md#101-the-one-exception-pages-that-write).
+  An automatic write during that visit is neither confirmed nor ruled out.
+  Do not repeat the visit. Use isolated synthetic data or verified demo mode.
 - For each section landing page, every visible DOM element was tallied by its
   computed `color`, `background-color`, `border-radius`, `font-size`,
   `font-weight` and `font-family`. Counts show how often a value is rendered on
@@ -29,14 +31,15 @@ component proposals belong in the decision queue in
 - Figma values come from the read-only connector inventory in
   [inventory/](inventory/) and the August 2026 audit
   [FIGMA_CODE_PARITY_AUDIT.md](../2026-08-unified-design-discipline/FIGMA_CODE_PARITY_AUDIT.md).
-- Production source code was not read in this run.
+- Production source code was not read in the original run. See the separate
+  [December 12 code comparison](SMALL_DETAILS_BIG_SYSTEM.md#what-already-exists).
 
 ## Shared shell
 
 | Observation | Value seen live |
 |---|---|
 | Font family | `HelveticaNeue` on every page. 5 `ui-sans-serif` fallbacks on Discoverability only |
-| Styling | Tailwind utility classes only |
+| Styling | Tailwind utilities observed; computed styles alone cannot identify component ownership |
 | `:root` brand variables | `--brand-primary: #0066FF` (defined, not rendered on any page read); `--brand-header-bg: rgba(255,255,255,.8)`; `--brand-header-bg-blur: rgba(255,255,255,.6)`; `--brand-header-accent: linear-gradient(to right, #E9C100, #FB1B33, #6062D4, #00A4E3)`; `--brand-header-text: #000000` |
 | Active nav item | class `text-header-accent`, the four-colour gradient clipped to text |
 | Inactive nav item | class `text-header-inactive`, black 16 px / 400 |
@@ -82,7 +85,7 @@ Section notes:
   `#FE5B9A`. Weight 700 on 3 elements.
 - Reputation: rating scale fills `#FF4A4A`, `#FF784B`, `#FFAD4A`, `#92C622`,
   `#1BC47D`. Radius 28 px on 2 elements.
-- ObiGEO: its own neutral set (`#0F0F14`, `#1F1F24`, `#3D3D45`, `#6E6E78`,
+- ObiGEO: observed neutrals (`#0F0F14`, `#1F1F24`, `#3D3D45`, `#6E6E78`,
   `#6B6B76`, `#F2F2F4`, `#E3E3E6`, `#5A6B80`), green `#0C8A55`, amber
   `#B96E00`, 3 px radius on 9 elements and a chat bubble radius
   `16px 16px 16px 4px`. Weights 500 and 600 appear. H2 at 18 / 600 for the
@@ -96,15 +99,17 @@ Section notes:
 
 | Value | Where live | Figma or audit reference |
 |---|---|---|
-| `#4470DC` | Home links, ObiGEO links | Figma `text/text-link`; code theme `blue.buttonBg` (a button token used as a link) |
-| `#3B82F6` | Indexability, Discoverability, Reputation links and buttons | Tailwind `blue-500`; no Figma token |
+| `#4470DC` | Home links, ObiGEO links | Matches Figma `text/text-link` and code theme `blue.buttonBg`; binding unverified |
+| `#3B82F6` | Indexability, Discoverability, Reputation links and buttons | Matches Tailwind `blue-500`; no matching paint style found in the V1 file |
 | `#2F6FDE` | Indexability, Discoverability, Reputation | none |
 | `#2563EB` | Indexability, Discoverability | Tailwind `blue-600` |
 | `#5788FC`, `#598AFF` | Discoverability fills | `#598AFF` is Figma "Ocean blue" and code `indigo.DEFAULT` |
-| `#0066FF` | `:root --brand-primary` only | code whitelabel `primaryColor` |
+| `#0066FF` | Defined only in `:root --brand-primary`; not seen rendered in this sample | code whitelabel `primaryColor` |
 
-Five blues render and a sixth is defined. The audit counted four competing
-blues in August 2026; the live count has grown.
+Five observed rows contain six distinct hex values: four section values
+and two Discoverability fills. The last row is a separate definition.
+Do not compare this tally directly to August's code audit or assume every
+blue serves the same role. Recount with `node scripts/summarize-design-inventory.mjs`.
 
 ### Near-blacks and body text
 
@@ -158,8 +163,8 @@ compared Figma with source code. This run compares Figma with what renders.
 
 | Audit finding (August 2026) | Live on 2026-12-11 |
 |---|---|
-| `text-link #4470dc` equals code `blue.buttonBg`, a semantic mismatch | Still true on Home and ObiGEO. Three sections now use Tailwind `#3B82F6` instead |
-| Four competing blues | Five rendered, one more defined |
+| `text-link #4470dc` equals code `blue.buttonBg`, a potential semantic mismatch | Home and ObiGEO show the first value. Three sections also show `#3B82F6`. A rendered hex does not identify its source. |
+| Four competing blues | Six rendered values including two fills, one defined only; different scope |
 | Six near-blacks in code, three in Figma | Nine near-black or black-alpha text values rendered |
 | `text-default #757575` against brand B-60 `#666666` | Both render: `#757575` on Home, `#666666` on ObiGEO |
 | `radius-full` 16 px against NextUI large 14 px | Live is led by 24 px and pill; 14 px renders on 6 Indexability elements |
@@ -174,14 +179,14 @@ compared Figma with source code. This run compares Figma with what renders.
 | Header blur | DR-D06, blur and elevation | `--brand-header-bg-blur` is the only blur value seen |
 | Heading scale | none open | Needs a new decision record |
 | Navigation pattern | none open | Needs a new decision record |
-| ObiGEO palette | none open | Decide whether ObiGEO adopts the shared tokens or keeps its own set |
+| ObiGEO and older sections | DR-D05 | Compare the same roles against Common UI; ObiGEO is a candidate reference |
 
 ## Open questions
 
 1. Which link blue is canon: Figma `#4470DC` or the `#3B82F6` used on three
    sections?
 2. Which H1 scale is canon: 56, 48, 40 or 30 px?
-3. Does ObiGEO keep its own neutral palette or move onto the shared tokens?
+3. Which sections use shared tokens, and which only match their values or override them?
 4. Is the top nav on Home or the hamburger on inner pages the target pattern?
 5. Are ObiGEO and Location Intelligence designed in a Figma file outside this
    run's six files?

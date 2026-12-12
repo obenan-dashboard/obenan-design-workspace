@@ -1,7 +1,7 @@
 # Repository-native unified knowledge
 
 **Category:** Architecture
-**Last Updated:** 2026-09-25
+**Last Updated:** 2026-12-12
 
 ## Related Files
 
@@ -81,10 +81,20 @@ same accessibility, test-first, code-owner, and release checks. Role assignment
 is authority to perform or validate the next bounded work; it is not proof that
 the work is complete and is not an independent review.
 
+### 2026-12-12 — Trace a difference before calling it drift
+
+Compare the consumer's resolved version and actual usage with the matching
+shared exports and Figma Kit. A different-looking screen may already be using
+the shared primitive. Count keys and values, not names or rows; separate missing
+captures from missing definitions. Never assume a page view is read-only:
+verify isolation before loading a demo and stay offline if it cannot be proven.
+See [the December correction](../../research/design/2026-12-product-figma-inventory/SMALL_DETAILS_BIG_SYSTEM.md).
+
 ## Change Log
 
 | Date | Change |
 | --- | --- |
+| 2026-12-12 | Added matched implementation evidence and safe audit requirements |
 | 2026-09-25 | Added the smallest-scope approval and combined-role boundary |
 | 2026-09-25 | Added executable-gate, portable-source-alias, freshness, section-routing, and decision-queue findings |
 | 2026-09-25 | Added the private-implementation bridge pattern and credential boundary |

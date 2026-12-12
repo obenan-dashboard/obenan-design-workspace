@@ -75,8 +75,8 @@ verified.
 ## Family D: product Figma inventory (December 2026)
 
 Run: `design/2026-12-product-figma-inventory/`. Executor: one Claude Code
-session and one subagent; read-only in Figma through the connector and in the
-founder's signed-in dashboard session. Run state `OBSERVED_EVIDENCE /
+session and one subagent; read-only in Figma through the connector. Dashboard
+views used no save controls, but page loads may themselves write. Run state `OBSERVED_EVIDENCE /
 NOT_DESIGN_APPROVAL`: everything here is what the files and the live dashboard
 showed on 2026-12-11. Nothing in it is a token, a component contract or a
 design decision; Figma flow files rank 7 in the source precedence of
@@ -90,7 +90,8 @@ design decision; Figma flow files rank 7 in the source precedence of
 | Screens | [design/2026-12-product-figma-inventory/screens/](design/2026-12-product-figma-inventory/screens/) | What the developer-ready frames look like | PNG captures, long edge 1440 px | 2026-12-11 | Visual reference beside an inventory row | Captures, not specs; no interaction states | evidence | Live comparison; design reviews |
 | Component inventory | [design/2026-12-product-figma-inventory/COMPONENT_INVENTORY.md](design/2026-12-product-figma-inventory/COMPONENT_INVENTORY.md) | Which components exist and which overlap or duplicate | Library components across the read files, grouped by name and key | 2026-12-11 | Reuse check before a new component; deduplication proposals | Roles are proposals; Common UI mapping `PARTIAL` | evidence | TCC section 5; DR-D12 |
 | Observed tokens | [design/2026-12-product-figma-inventory/OBSERVED_TOKENS.md](design/2026-12-product-figma-inventory/OBSERVED_TOKENS.md) | Which paint, text and variable values the files define or use unbound | Paint styles, text styles, variables, unbound colours and fonts in the read files | 2026-12-11 | Candidates for DR-D05, DR-D06, DR-D08 | Candidates only, per TCC section 1 | evidence | DR-D05, DR-D06, DR-D08; TCC section 3 |
-| Live comparison | [design/2026-12-product-figma-inventory/LIVE_COMPARISON.md](design/2026-12-product-figma-inventory/LIVE_COMPARISON.md) | Where the live dashboard differs from the Figma files | Section landing pages at agent.obenan.ai, one account group, read-only | 2026-12-11 | Drift evidence for the token decisions | Landing pages only; no drawers, modals, mobile or dark mode | evidence | DR-D05, DR-D06, DR-D08; DRIFT register |
+| Live comparison | [design/2026-12-product-figma-inventory/LIVE_COMPARISON.md](design/2026-12-product-figma-inventory/LIVE_COMPARISON.md) | Where the live dashboard differs from the Figma files | Section landing pages, one account group; automatic writes unknown | 2026-12-11 | Drift evidence for the token decisions | Landing pages only; no drawers, modals, mobile or dark mode | evidence | DR-D05, DR-D06, DR-D08; DRIFT register |
+| Small details, big system | [Corrected brief](design/2026-12-product-figma-inventory/SMALL_DETAILS_BIG_SYSTEM.md) | What does the shared library already explain? | Pinned implementation and December inventory | 2026-12-12 | [Next evaluation](design/2026-12-product-figma-inventory/CODEX_DESIGN_CONSISTENCY_EVALUATION_PROMPT.md) | No new Kit inventory or runtime validation | evidence | DR-D02, DR-D05, DR-D06, DR-D08 |
 
 ## Declared gaps and material not yet audited
 

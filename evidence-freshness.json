@@ -55,6 +55,12 @@
       "reverifyAfter": "2027-03-11"
     },
     {
+      "path": "research/design/2026-12-product-figma-inventory/SMALL_DETAILS_BIG_SYSTEM.md",
+      "observedThrough": "2026-12-12",
+      "sourceRevision": "December inventory 7763619; dashboard 0e0080a5082b64a956e399aac444b22cfd07aabd; Common UI 172cdf606d2eddba0330c407ce020960eba30e1f",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
       "path": "research/design/2026-12-product-figma-inventory/inventory/v1-dev-reputation.md",
       "observedThrough": "2026-12-11",
       "sourceRevision": "Figma file ExtibQ2Swr89k1Wh13gKM7 as read on 2026-12-11",
