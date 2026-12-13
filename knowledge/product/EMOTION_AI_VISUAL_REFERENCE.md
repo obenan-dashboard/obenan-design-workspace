@@ -9,6 +9,8 @@ the PNGs and worked example for review if the exercise is blind.
 **Reviewing the proposal?** Start with the [PM review and Figma index](../../reference/dashboard/emotion-ai/README.md).
 It includes the standalone HTML, before/after, both populated screens and
 all eleven desktop widgets. The material study below is a smaller exercise.
+For measured exceptions, follow the [Dev Mode guide](../../reference/dashboard/emotion-ai/dev-mode/README.md)
+and [icon catalogue](../../reference/dashboard/emotion-ai/dev-mode/icons.md).
 
 ## Start with the correct state
 
@@ -56,8 +58,8 @@ do not paste this CSS over the application.
 
 | Part | Reference | Adaptation |
 |---|---|---|
-| Section | Helvetica Neue Light 32/38; 3% black on white, 30 px radius, 12 px surround and gap. | [Phone variance source](../../reference/dashboard/emotion-ai/figma-phone-variance.png) uses 26 px Light. Let long headings wrap. |
-| Content | White well, 20 px radius, layered shadow. Tables use 20 px padding and plots 32 px. | Keep an aligned inset; stack secondary details before shrinking labels. |
+| Section | Helvetica Neue Light 32/38; 3% black on white, 28 px radius for trend and keywords, 30 px for desktop tables; 12 px surround and gap. | [Phone variance source](../../reference/dashboard/emotion-ai/figma-phone-variance.png) uses 26 px Light and 28 px corners. Let long headings wrap. |
+| Content | White well, 20 px radius, layered shadow. Tables use 20 px padding; the desktop trend uses 32 px vertically and 33 px horizontally. | Keep an aligned inset; stack secondary details before shrinking labels. |
 | Location | Name 16/20, address 14/18, headers 12/16. | Hairlines between rows, numerals aligned, darker secondary ink for contrast. |
 | Change | 28 px pill, 8 px sides, 4 px gap, 16 px arrows on 8% tint. | Include sign or direction in text. No arrow without a comparable period. |
 | Sentiment | Positive #1BC47D, negative #FF4A4A, neutral #FFAD4A, in that order. 22 px bars, 40 px radius, inset light and tinted lift. White legend pills, 8 px dots. | Preserve proportions, omit zero segments, put counts outside small marks. Pair every colour with text. |
@@ -124,7 +126,7 @@ customer content, or use the PNG as a rendered control.
 ## Evidence freshness
 
 - Observed through: `2026-12-13`
-- Source revision: `Figma ExtibQ2Swr89k1Wh13gKM7 22098:57652 and 22098:57661`
+- Source revision: `Figma ExtibQ2Swr89k1Wh13gKM7 page 14485:76033, desktop 22098:57580 and phone 22098:58767`
 - Re-verify on or before: `2027-03-13`
 
 Dashboard shell and scale cross-check: whole-brain `2331b0bf`,

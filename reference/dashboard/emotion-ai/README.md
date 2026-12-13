@@ -40,6 +40,10 @@ incorrectly triggered the arrow. The default comparison above is unchanged.
 
 ## Original Figma designs
 
+**Building or checking a design?** The [Dev Mode guide](dev-mode/README.md)
+links each state to the exact layer, icon files and component evidence.
+It also explains where the prototype intentionally differs.
+
 The source frames establish the visual treatment. **The new comparison is
 a product proposal, not a field specification from Figma.** The PNGs below
 are direct V1 exports; open them here without a Figma login. The Figma links
