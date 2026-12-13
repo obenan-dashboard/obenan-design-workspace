@@ -1,0 +1,50 @@
+/* V1 Emotion AI, not universal tokens. Matched chrome; darker text for reading. */
+.eai {
+  --surface: rgb(0 0 0 / 3%);
+  --lift: 0 0 1px #0000001f, 0 2px 4px #00000005, 0 4px 12px #00000005, 0 6px 16px #00000005;
+  --secondary: #626267;
+  --positive: 27 196 125;
+  --negative: 255 74 74;
+  --neutral: 255 173 74;
+  --brand: linear-gradient(90deg, #ff4d4f, #7d5fff, #4a89dc);
+  font: 400 16px/20px "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #141414;
+  font-variant-numeric: tabular-nums;
+}
+.eai * { box-sizing: border-box }
+.eai .panel {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px;
+  background: var(--surface); border: 1px solid #fff9; border-radius: 30px; padding: 12px;
+}
+.eai h2 { font: 300 32px/38px "Helvetica Neue", Helvetica, Arial, sans-serif; margin: 0; padding: 12px; }
+.eai .well { background: white; border-radius: 20px; box-shadow: var(--lift); padding: 20px; }
+.eai .plot { padding: 32px; }
+.eai .label { font-size: 12px; line-height: 16px; color: var(--secondary); }
+.eai .meta { font-size: 14px; line-height: 18px; color: var(--secondary); }
+.eai .positive { --rgb: var(--positive); --ink: #006a43; }
+.eai .negative { --rgb: var(--negative); --ink: #a62b2b; }
+.eai .neutral { --rgb: var(--neutral); --ink: #835000; }
+.eai .change {
+  display: inline-flex; align-items: center; gap: 4px; padding: 0 8px; min-height: 28px;
+  border-radius: 20px; font-size: 14px; line-height: 18px;
+  background: rgb(var(--rgb) / 8%); color: var(--ink);
+}
+.eai .change img { width: 16px; height: 16px; }
+.eai .segments { display: flex; gap: 2px; }
+.eai .segment {
+  flex: var(--count) 1 0; height: 22px; min-width: 0; border-radius: 40px;
+  background: rgb(var(--rgb));
+  box-shadow: inset 0 4px 12px #fff6, 0 10px 20px rgb(var(--rgb) / 8%),
+              0 4px 10px rgb(var(--rgb) / 24%), 0 2px 4px rgb(var(--rgb) / 16%);
+}
+.eai .legend { display: flex; gap: 6px; flex-wrap: wrap; }
+.eai .legend span {
+  display: inline-flex; align-items: center; gap: 8px; border-radius: 40px;
+  background: white; padding: 0 14px; min-height: 40px; font-size: 14px; box-shadow: var(--lift);
+}
+.eai .legend span::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgb(var(--rgb)); }
+@media (max-width: 600px) {
+  .eai h2 { font-size: 22px; line-height: 26px; padding: 4px; }
+  .eai .plot, .eai .well { padding: 16px 12px; }
+  .eai .legend span { padding: 0 9px; font-size: 12px; min-height: 36px; gap: 5px; }
+}

@@ -14,6 +14,17 @@ Frontend agents should then use
 [`knowledge/implementation/README.md`](knowledge/implementation/README.md) to
 verify the private Common UI package before creating or replacing components.
 
+For dashboard prototypes, start with the
+[dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md), then pick the
+[module and screen state](knowledge/product/DASHBOARD_MODULES.md).
+For [Emotion AI](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md), use the populated charts,
+trend icons and [offline 100-location study](reference/dashboard/emotion-ai/index.html).
+For
+[OmniPulse](knowledge/product/OMNIPULSE_VISUAL_REFERENCE.md), choose the
+specific surface before using its colours, spacing or components. The
+[ObiGEO screen guide](knowledge/product/OBIGEO_SCREEN_REFERENCE.md)
+separates the merchant dashboard from the earlier three-lens concept.
+
 This starter package includes the actual source Markdown files, original old
 logo variants, and both brand guideline PDFs. The separately delivered FULL
 archive contains the complete 382-file Gleb branding and motion library. This

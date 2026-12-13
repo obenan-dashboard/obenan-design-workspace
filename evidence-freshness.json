@@ -1,10 +1,34 @@
 {
   "files": [
     {
+      "path": "knowledge/product/DASHBOARD_MODULES.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "V1 inventory and landing views 2026-12-11; product map sales-harness 32c9003",
+      "reverifyAfter": "2026-12-18"
+    },
+    {
+      "path": "knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md",
+      "observedThrough": "2026-12-13",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7 22098:57652 and 22098:57661",
+      "reverifyAfter": "2027-03-13"
+    },
+    {
       "path": "knowledge/product/UI_UX_KNOWLEDGE_DOC.md",
       "observedThrough": "2026-09-19",
       "sourceRevision": "sales-harness 32c9003",
       "reverifyAfter": "2026-12-18"
+    },
+    {
+      "path": "knowledge/product/OMNIPULSE_VISUAL_REFERENCE.md",
+      "observedThrough": "2026-12-11",
+      "sourceRevision": "Figma file zXNtlYotBEYKpqCJG1isn1 as read on 2026-12-11",
+      "reverifyAfter": "2027-03-11"
+    },
+    {
+      "path": "knowledge/product/OBIGEO_SCREEN_REFERENCE.md",
+      "observedThrough": "2026-12-12",
+      "sourceRevision": "whole-brain 2331b0bf4b51c22d26f73e3a61bdfa4891c7641b",
+      "reverifyAfter": "2027-03-12"
     },
     {
       "path": "research/design/2026-08-unified-design-discipline/EVIDENCE_LEDGER.md",

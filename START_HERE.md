@@ -41,6 +41,10 @@ Use [`LIBRARY_MAP.md`](LIBRARY_MAP.md) for the complete retrieval map.
 | Brand story and messaging | [`knowledge/messaging/README.md`](knowledge/messaging/README.md) |
 | Brand and design documentation | [`reference/design-principles/`](reference/design-principles/) |
 | Product UI/UX mapping | [`knowledge/product/UI_UX_KNOWLEDGE_DOC.md`](knowledge/product/UI_UX_KNOWLEDGE_DOC.md) |
+| Dashboard prototype or review | [Dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md): choose the task, preserve the module structure and test the result. |
+| Dashboard screen and state | [Module index](knowledge/product/DASHBOARD_MODULES.md) · [Emotion AI materials and scale](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md) |
+| OmniPulse UI | [Visual references and fidelity checks](knowledge/product/OMNIPULSE_VISUAL_REFERENCE.md). The report cover, score page and dashboard are different surfaces. |
+| ObiGEO dashboard or artifact | [Choose the task and check the screen evidence](knowledge/product/OBIGEO_SCREEN_REFERENCE.md) before applying the three-lens concept. No whole-screen Figma match confirmed. |
 | Frontend components and implementation contracts | [`knowledge/implementation/README.md`](knowledge/implementation/README.md) |
 
 ## Task types

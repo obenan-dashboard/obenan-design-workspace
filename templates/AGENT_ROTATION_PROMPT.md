@@ -23,6 +23,11 @@ rainbow logo is included as identity reference; do not reintroduce it into a cur
 social preview, app, or campaign unless the task contains an explicit human
 design decision authorizing that use (its status is decision DR-D01).
 
+For a dashboard artifact, mockup or review, follow
+knowledge/product/DASHBOARD_PLAYBOOK.md. After rotation restore the agreed
+mode, module, scope and state. Do not fetch an implementation in an
+independent build or treat a concept as a current screen.
+
 For product/dashboard frontend or component implementation, read
 knowledge/implementation/README.md. Use this workspace for intent, product
 flows, wording and design context; use the private Common UI package for
@@ -46,3 +51,6 @@ asset, an invented customer claim, a locked-surface change without approval
 record, or a misrepresentation of essential product truth. Other gaps are
 PARTIAL with the limitation recorded.
 ```
+
+[Dashboard playbook](../knowledge/product/DASHBOARD_PLAYBOOK.md) · use the
+same handoff and evidence checks before and after a context reset.

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+  <title>Emotion AI · Dashboard material study</title>
+  <link rel="stylesheet" href="materials.css">
+  <style>
+    main { max-width: 1280px; margin: 32px auto; display: grid; gap: 24px; grid-template-columns: minmax(0,1fr); }
+    h1 { font-size: clamp(36px,6vw,56px); font-weight: 300; line-height: 1.1; text-align:center; margin: 12px; }
+    header, .tools {display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+    header {justify-content:center; background:#fafafa; border-radius:24px; padding:16px 12px}
+    input,button {border:none; border-radius:30px; background:white; box-shadow:var(--lift); font:inherit; font-size:14px; padding:12px 16px; max-width:100%; min-width:0}
+    button {cursor:pointer;color:inherit}
+    [aria-pressed=true]{color:white;background:#141414}
+    button:disabled {color:#767676;cursor:default}
+    table {width:100%;border-collapse:collapse}
+    td,th {text-align:right;padding:14px 0;border-bottom:1px solid #0001;font-weight:400}
+    :is(td,th):first-child {text-align:left}
+    .tools {margin-top:12px;}
+    .tools span {margin-right:auto;}
+    .period {display:grid; grid-template-columns:42px minmax(0,1fr) 42px; align-items:center; gap:8px; margin-bottom:18px}
+    .period strong {font-weight:400; text-align:right}
+    .period .segment{flex:none}
+    .period .volume{--rgb:254 91 154;height:9px}
+    .period {grid-template-columns:36px minmax(0,1fr) 58px; row-gap:6px}
+    .period .meta {grid-row:span 2}
+    .period strong {font-variant-numeric:tabular-nums}
+    .branch {padding:8px 0; box-shadow:none; text-decoration:underline; font-size:inherit}
+    dialog{border:0; border-radius:24px; padding:24px; width:min(94vw,580px); max-height:82dvh}
+    dialog::backdrop{background:#0005}
+    dialog summary {cursor:pointer;padding:12px 0}
+    dialog article {border-top:1px solid #0001; padding:10px 0}
+    dialog h2{padding:10px 0!important}
+    #summary {margin:0 0 24px}
+    .reading {display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin:16px 0 6px}
+    @media(max-width:600px){main{margin:12px auto}.eai td,.eai th{font-size:13px}.eai .change{padding:0 5px;font-size:12px}header button{padding:10px 12px}}
+  </style>
+</head>
+<body class="eai">
+<main>
+  <h1>Emotion AI</h1>
+  <header aria-label="Fictional portfolio">
+    <button data-size="1">1 location</button><button data-size="3">3 locations</button><button data-size="100">100 locations</button>
+  </header>
+  <section class="panel">
+    <h2>Rating and reviews by month</h2>
+    <div class="well plot">
+      <p class="meta" id="summary" aria-live="polite"></p>
+      <div id="trend"></div>
+      <span class="label">Amber: average stars (out of 5) · Pink: reviews (relative to busiest month)</span>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Location comparison</h2>
+    <div class="well">
+      <input type="search" placeholder="Find location number" aria-label="Filter this table by location" id="query">
+      <table>
+        <thead class="label"><tr><th>Location</th><th>Reviews</th><th>Rating</th><th>Jun vs May</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+      <div class="tools"><span id="status" class="meta" aria-live="polite"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>Keyword mentions</h2>
+    <div class="well plot">
+      <div class="reading">Service <span id="counts" class="meta"></span></div>
+      <div class="segments" id="sentiment" aria-hidden="true"></div>
+      <p class="label">Fictional dataset: each review mentions service once.</p>
+    </div>
+    <div class="legend"><span class="positive">Positive</span><span class="negative">Negative</span><span class="neutral">Neutral</span></div>
+  </section>
+</main>
+<dialog id="detail" aria-labelledby="name">
+  <button id="close" type="button" autofocus>Back to comparison</button>
+  <h2 id="name"></h2>
+  <div id="evidence"></div>
+</dialog>
+<script src="portfolio.js"></script>
+<script src="study.js"></script>
+</body>
+</html>

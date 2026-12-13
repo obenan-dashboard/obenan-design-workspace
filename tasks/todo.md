@@ -251,3 +251,23 @@ per row, and the complete December snapshot. The comparison uses pinned
 source and historical exports; it is not a new Figma or live-account audit.
 All 25 local tests and 12 acceptance traceability checks passed. The workspace
 gate passed with the three outstanding August evidence freshness warnings.
+
+## 2026-12-13 · Reusable dashboard materials
+
+- [x] Route all agent entry points to one playbook, module index and
+  surface-specific references. Keep captures separate from approval.
+- [x] Supply populated Emotion AI table and chart materials, icons and a
+  worked example. Test 1, 3 and 100 locations, aggregation and missing data.
+- [x] Check the private handoff offline at three widths. Publish only
+  reusable, non-customer material. Validate links, evidence and inventory.
+
+The original private fixture stopped at three sites. The missing offline
+probe and all three new material tests failed before implementation. The
+local study now runs at 375, 768 and 1440 px, including 100 sites, search
+and pagination. The separate offline handoff also checks review counts,
+monthly weighting, filter scope and focus. No live account was opened.
+
+A fresh agent found the measurements and routing without chat context.
+Its feedback prompted the added volume series, scope-aware keyword
+counts and branch reviews. The extra review reconciliation test failed
+before the drill-down was added and passes with the local fixture.

@@ -5,7 +5,19 @@ product, design, support, sales enablement, and engineering discovery. It is
 evidence, not an implementation contract, approval of design intent, or proof
 of current live behavior.
 
-## Single current-state file
+## Dashboard artifacts
+
+Use the [dashboard playbook](DASHBOARD_PLAYBOOK.md) to choose the right
+evidence, build a module and check the result before handing it off.
+Pick a state in the [module index](DASHBOARD_MODULES.md).
+See [Emotion AI](EMOTION_AI_VISUAL_REFERENCE.md) for a working scale example
+and [OmniPulse](OMNIPULSE_VISUAL_REFERENCE.md) for the distinct surfaces.
+
+For **ObiGEO**, read the [December screen note](OBIGEO_SCREEN_REFERENCE.md)
+before applying a proposed layout. The September map covers linking, not
+the later dashboard layout.
+
+## Single dated product map
 
 - [`UI_UX_KNOWLEDGE_DOC.md`](UI_UX_KNOWLEDGE_DOC.md) is the unified repository-native map. It combines the January 2026 master mapping, its v1.1 patch set, the January reconciliation report, and the September 2026 re-map.
 
