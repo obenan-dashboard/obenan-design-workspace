@@ -152,7 +152,10 @@ those by itself.
 Start with the [playbook](knowledge/product/DASHBOARD_PLAYBOOK.md) and
 [module index](knowledge/product/DASHBOARD_MODULES.md). The populated
 [Emotion AI reference](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md)
-adds materials and a local scale study. These are design and test aids,
+adds materials and a local scale study. For the revised comparison, use
+the [PM review](reference/dashboard/emotion-ai/README.md): offline HTML,
+before/after, source frames and pending product questions. The earlier
+study is not the final comparison. These are design and test aids,
 not a new approved design system or a production rollout.
 
 ## Known decision gates

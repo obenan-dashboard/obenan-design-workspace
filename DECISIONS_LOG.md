@@ -142,3 +142,14 @@ path separately from the visual comparison.
 
 Reason: A location picker cannot explain a populated report. Conversely, an
 observed dashboard is not automatic approval to reuse its design elsewhere.
+
+## Separate rating comparisons from monthly trends
+
+Date: 2026-12-13
+
+Scope: [Emotion AI review prototype](reference/dashboard/emotion-ai/README.md) only.
+Show the same dates last year, the selected period and the signed change
+side by side in Your locations. Keep the monthly chart on drill-down.
+The former small line lacked the scale and reference needed to interpret
+the difference. The comparison logic is a proposal, not an amendment to
+the Figma source, shared tokens or the production reporting contract.

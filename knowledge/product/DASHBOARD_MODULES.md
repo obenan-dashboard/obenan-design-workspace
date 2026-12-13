@@ -36,6 +36,10 @@ For a new module, choose by task: use **Reputation** for a comparison, **Campaig
 | Tasks · §6.7 | Preserve the switch from local overview to account-wide queue. Align rating, location, task, rule, assignee and status. Separate automatic rules from the work list; explain unavailable actions. | [Empty](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/reputation-tasks--tasks-empty-state.png) · [Rule restriction](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/reputation-tasks--auto-rule-exists-no-reply.png) |
 | Campaigns and surveys · §6.9 | Filter column, removable chips, status and paged rows. Separate Overview, Analytics and Survey Logs. Show type-specific steps and review before confirmation. Do not infer a Private Reviews menu from a route. | [Dashboard](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/reputation-campaigns--campaigns-dashboard.png) · [Survey setup](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/reputation-campaigns--new-campaign.png) |
 
+**Emotion AI review:** [compare the revised location rows with the original frames](../../reference/dashboard/emotion-ai/README.md).
+Use the populated report for analysis, the picker for selection and the
+offline prototype for the proposed comparison. Do not mix the three states.
+
 December showed Emotion AI under Reputation, whereas September recorded a direct route only. Keep the target navigation version explicit. Likewise, the [Q&A frame](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/qa--qa.png) and [reply concept](../../research/design/2026-12-product-figma-inventory/screens/v1-dev-reputation/qa--add-reply.png) are design evidence only; §9 does not establish an available Q&A workflow.
 
 ## Reports, assistants and account surfaces

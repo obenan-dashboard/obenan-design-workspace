@@ -271,3 +271,19 @@ A fresh agent found the measurements and routing without chat context.
 Its feedback prompted the added volume series, scope-aware keyword
 counts and branch reviews. The extra review reconciliation test failed
 before the drill-down was added and passes with the local fixture.
+
+## Emotion AI rating review · 2026-12-13
+
+- [x] Prove the existing study alone does not deliver the review package.
+- [x] Connect the offline comparison, matched rows and source frames to
+  the dashboard handoff. Separate proposed behaviour from Figma evidence.
+- [x] Check 100 sites, missing history, drill-down, phone and desktop.
+  Verify the inventory, relative links and repository gates.
+
+The first three review checks failed without the handoff. Browser checks
+at 320, 375, 768 and 1440 px covered the 100-location view. On desktop
+and phone, returning from Seetor Leipzig retained the search and its
+review count opened the 34 matching reviews. Independent checks across
+48 filter combinations reconciled all 3,618 location rows after fixing
+the 4.225 rounding case. Only the offline demo and design references
+were used. The comparison defaults remain open for product feedback.
