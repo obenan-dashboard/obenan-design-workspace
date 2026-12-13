@@ -50,6 +50,7 @@ to a live service, publication or deployment.
 | Navigation | TabBar pattern: use the screen's destinations in order, one current item. | At phone width reach the last item by keyboard and touch. Keep its full name. Metrics are not new tabs. |
 | Selection | Visible label plus selected value. Show scope below if specified. | Change location during a slow load. Never show the previous location's numbers under the new name. |
 | Evidence | Show the count and its basis, not just a percentage. Use a word as well as a status mark. | Distinguish no data, missing answer, unreadable answer and a measured zero. |
+| Comparison | State both periods, values, units and signed difference. Use the full chart for timing and the row for magnitude. | Hide colour and hover. Can you tell what changed, by how much and compared with when? Try a tie and a missing baseline. See the [Emotion AI worked review](../../reference/dashboard/emotion-ai/README.md) after a blind run. |
 | Detail | SideDrawer pattern: open from the relevant row, preserve the filters and return focus on close. | Escape, keyboard traversal, long names and narrow screens. No permitted edit means no edit affordance. |
 | Feedback | StateCard pattern: keep the page frame and replace only the affected content. | Show loading, first check pending, retryable failure and recovery separately. Never fabricate a success receipt. |
 

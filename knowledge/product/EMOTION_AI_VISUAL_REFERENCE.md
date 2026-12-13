@@ -6,22 +6,30 @@ to choose the mode first. A reproduction needs a target state and viewport.
 For an independent build use the written brief, local CSS and icons; reserve
 the PNGs and worked example for review if the exercise is blind.
 
+**Reviewing the proposal?** Start with the [PM review and Figma index](../../reference/dashboard/emotion-ai/README.md).
+It includes the standalone HTML, before/after, both populated screens and
+all eleven desktop widgets. The material study below is a smaller exercise.
+
 ## Start with the correct state
 
 - **Picking locations:** see the desktop and phone picker in the
   [module index](DASHBOARD_MODULES.md). Do not use it as the populated screen.
 - **Analyzing reviews:** start in Reputation → Emotion AI. Wide screens:
-  horizontal navigation, sticky pale tray with three white location chips,
-  remaining count and Edit, centered light 56 px title, then a 256 px
-  filter column beside the report. Use 24 px gutters and gaps. At narrow
+  horizontal navigation, light 56 px title, then a sticky pale location
+  tray with as many white chips as fit, remaining count and Edit. In the
+  [1728 px desktop source](../../reference/dashboard/emotion-ai/figma-desktop.png),
+  exclude the 54 px browser bar: the 72 px navigation precedes the title,
+  the 80 px tray precedes the report, and the 256 px filter panel starts
+  at x=40. The 1280 × 486 trend starts at x=335, y=314. At narrow
   widths summarize the scope, retain Edit and open Filters as a sheet.
   Keep period, language, sentiment and source visible or retrievable.
   Check [§6.10 and §10 of the dated product map](UI_UX_KNOWLEDGE_DOC.md)
   before assuming scope or opening any account. Source observation is
   not deployment proof. Even viewing a customer page can save changes.
 - **Investigating:** put one count-backed outlier and its review action
-  within reach, followed by period totals, trend, location comparison,
-  theme sentiment and keyword detail. Preserve the active period and
+  within reach. In the proposal the monthly chart leads, followed by
+  findings, period totals, priorities, locations and theme detail.
+  Preserve the active period and
   branch when opening a review; Back restores search, page and focus.
   This order is a revised workflow, not a claim about a shipped screen.
 - **No matches:** show which filters excluded data and offer Reset. Never
@@ -31,7 +39,7 @@ the PNGs and worked example for review if the exercise is blind.
 
 ## Local material kit
 
-Open the [working study](../../reference/dashboard/emotion-ai/index.html)
+Open the [material study](../../reference/dashboard/emotion-ai/index.html)
 from a local checkout, keeping its folder together. It is an offline
 material and scale test, not the application. No build, packages, account
 or remote images. Switch between 1, 3 and 100 locations. Search for 100,
@@ -48,7 +56,7 @@ do not paste this CSS over the application.
 
 | Part | Reference | Adaptation |
 |---|---|---|
-| Section | Helvetica Neue Light 32/38; 3% black on white, 30 px radius, 12 px surround and gap. | 22/26 heading on phone. Let long headings wrap. |
+| Section | Helvetica Neue Light 32/38; 3% black on white, 30 px radius, 12 px surround and gap. | [Phone variance source](../../reference/dashboard/emotion-ai/figma-phone-variance.png) uses 26 px Light. Let long headings wrap. |
 | Content | White well, 20 px radius, layered shadow. Tables use 20 px padding and plots 32 px. | Keep an aligned inset; stack secondary details before shrinking labels. |
 | Location | Name 16/20, address 14/18, headers 12/16. | Hairlines between rows, numerals aligned, darker secondary ink for contrast. |
 | Change | 28 px pill, 8 px sides, 4 px gap, 16 px arrows on 8% tint. | Include sign or direction in text. No arrow without a comparable period. |
@@ -74,6 +82,29 @@ Compare branches in a searchable paged list with the ability to isolate one.
 Do not draw one series per site or put a 4,000 px plot in a small viewport.
 See [portfolio.js](../../reference/dashboard/emotion-ai/portfolio.js) and
 [the checks](../../tests/emotion-materials.test.mjs).
+
+## Your locations · proposed comparison
+
+The row answers **how much did this branch change?** Keep the monthly
+shape in the full chart. Never make a reader infer magnitude or the
+comparison period from a “By month” sparkline.
+
+1. Label both date ranges in the same order as **Last year**, **Selected
+   period**, **Change**. Apply the same location, language, sentiment and
+   source filters to both. Compare the same dates one calendar year apart.
+2. Show each mean to two decimals. Change is selected minus prior in
+   **star points**, not a percentage. Subtract the displayed values:
+   4.30 → 4.44 is +0.14. A measured tie is 0.00. Below 0.15 in either
+   direction keep the sign but use quiet ink. At or above that magnitude
+   add the directional icon. This is a proposed visual threshold, not a
+   statistical claim. Without prior reviews show a dash for both prior
+   and change, with accessible reasons. Never substitute zero.
+3. Keep review count, reply rate and attention flags. Show six rows at a
+   time, only locations with current reviews. Location search narrows the
+   table, not the portfolio. Keep all three comparison labels on phones.
+4. Open a name for monthly detail or the count for the matching reviews.
+   Preserve scope, sort, search, page and focus on return. A month without
+   reviews is a gap, not a point. [Check the edge cases](../../spec/learnings/testing-emotion-ratings.md).
 
 ## Visual checks after the build
 

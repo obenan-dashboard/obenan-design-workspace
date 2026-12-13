@@ -17,8 +17,8 @@ verify the private Common UI package before creating or replacing components.
 For dashboard prototypes, start with the
 [dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md), then pick the
 [module and screen state](knowledge/product/DASHBOARD_MODULES.md).
-For [Emotion AI](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md), use the populated charts,
-trend icons and [offline 100-location study](reference/dashboard/emotion-ai/index.html).
+**[Review Emotion AI: before and after, offline prototype and Figma frames](reference/dashboard/emotion-ai/README.md)**.
+For build guidance, see the [Emotion AI visual brief](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md).
 For
 [OmniPulse](knowledge/product/OMNIPULSE_VISUAL_REFERENCE.md), choose the
 specific surface before using its colours, spacing or components. The
