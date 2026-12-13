@@ -129,3 +129,16 @@ the current production repository and its live release controls.
 
 Reason: A design reference workspace must not silently broaden technical or
 external authority.
+
+## Dashboard references are scoped to a task and state
+
+Date: 2026-12-13
+
+Decision: Route agents through the same module index and distinguish
+populated screens from pickers, concepts and implementation observations.
+Keep typography, materials and icons consistent while allowing a different
+chart to answer the question at 100 locations. Verify the table and review
+path separately from the visual comparison.
+
+Reason: A location picker cannot explain a populated report. Conversely, an
+observed dashboard is not automatic approval to reuse its design elsewhere.

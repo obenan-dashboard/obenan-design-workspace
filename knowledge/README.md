@@ -36,6 +36,10 @@ promotion steps: `../LOCK_CANDIDATE_MANIFEST.md`.
 
 ## Product UI/UX observations
 
+For artifacts and reviews, start with the
+[dashboard playbook](product/DASHBOARD_PLAYBOOK.md). It distinguishes
+independent builds from reproductions and new concepts.
+
 [`product/README.md`](product/README.md) routes to the single unified dated
 product-surface map. It is observed evidence, not proposed or approved design
 canon. The repository-native edition declares the limited customer,

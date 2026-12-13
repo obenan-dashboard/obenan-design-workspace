@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Workspace state
 
@@ -146,6 +146,14 @@ those by itself.
   code. ObiGEO is a candidate reference. The [evaluation prompt](research/design/2026-12-product-figma-inventory/CODEX_DESIGN_CONSISTENCY_EVALUATION_PROMPT.md)
   requires direct Design Kit inspection and reproducible state comparisons.
   These remain follow-up work; no design decisions or validations were made.
+
+## Dashboard handoff · 2026-12-13
+
+Start with the [playbook](knowledge/product/DASHBOARD_PLAYBOOK.md) and
+[module index](knowledge/product/DASHBOARD_MODULES.md). The populated
+[Emotion AI reference](knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md)
+adds materials and a local scale study. These are design and test aids,
+not a new approved design system or a production rollout.
 
 ## Known decision gates
 

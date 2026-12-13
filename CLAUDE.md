@@ -15,7 +15,11 @@ return the preflight in `AGENTS.md` before changing customer-visible work.
 Retrieve deep research through `research/README.md` on the triggers in
 `AGENTS.md`.
 
-For product/dashboard frontend or component work, also read
+For dashboard artifacts, mockups and reviews use the same
+[dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md) as every
+other agent. A workspace-only exercise stays offline.
+
+For product/dashboard frontend or component implementation, also read
 `knowledge/implementation/README.md` and verify the current private Common UI
 package contract before creating or replacing a component.
 

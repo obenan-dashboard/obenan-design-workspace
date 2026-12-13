@@ -18,6 +18,10 @@ Layer 1 of the routing hierarchy in `START_HERE.md`.
    `knowledge/implementation/README.md`, then verify the consuming app's
    installed Common UI version and the relevant current public export before
    introducing a local component or variant.
+6. For a dashboard artifact, mockup or review, follow the
+   [dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md) before
+   choosing a layout. In a workspace-only exercise stay offline: the
+   implementation lookup in step 5 is not part of that exercise.
 
 ## Design contract
 
