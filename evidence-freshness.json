@@ -9,7 +9,31 @@
     {
       "path": "knowledge/product/EMOTION_AI_VISUAL_REFERENCE.md",
       "observedThrough": "2026-12-13",
-      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7 22098:57652 and 22098:57661",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7 page 14485:76033, desktop 22098:57580 and phone 22098:58767",
+      "reverifyAfter": "2027-03-13"
+    },
+    {
+      "path": "reference/dashboard/emotion-ai/dev-mode/README.md",
+      "observedThrough": "2026-12-13",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7, page 14485:76033, read 2026-12-13",
+      "reverifyAfter": "2027-03-13"
+    },
+    {
+      "path": "reference/dashboard/emotion-ai/dev-mode/audit.md",
+      "observedThrough": "2026-12-13",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7, page 14485:76033, read 2026-12-13",
+      "reverifyAfter": "2027-03-13"
+    },
+    {
+      "path": "reference/dashboard/emotion-ai/dev-mode/components.md",
+      "observedThrough": "2026-12-13",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7, page 14485:76033, read 2026-12-13",
+      "reverifyAfter": "2027-03-13"
+    },
+    {
+      "path": "reference/dashboard/emotion-ai/dev-mode/icons.md",
+      "observedThrough": "2026-12-13",
+      "sourceRevision": "Figma ExtibQ2Swr89k1Wh13gKM7, page 14485:76033, read 2026-12-13",
       "reverifyAfter": "2027-03-13"
     },
     {

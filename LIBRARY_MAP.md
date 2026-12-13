@@ -15,6 +15,7 @@ and authority; use this map for retrieval.
 | Complete Gleb source library | [`reference/brand-assets/original/Gleb/`](reference/brand-assets/original/Gleb/) | Byte-preserving individual-file mirror of the original source tree |
 | Dashboard prototypes and review | [Dashboard playbook](knowledge/product/DASHBOARD_PLAYBOOK.md) | Build modes, component examples, screen checks and handoff |
 | Emotion AI rating comparison | [Product review](reference/dashboard/emotion-ai/README.md) | Offline HTML, matched before/after, desktop and phone, all 11 widget exports and the Figma frame index |
+| Emotion AI developer handoff | [Dev Mode guide](reference/dashboard/emotion-ai/dev-mode/README.md) | Measured controls and widgets, icon catalogue, component sources and differences from the proposal |
 | Product UI/UX mapping | [`knowledge/product/UI_UX_KNOWLEDGE_DOC.md`](knowledge/product/UI_UX_KNOWLEDGE_DOC.md) | One unified current-state dashboard map with declared public-repository redactions and immutable source provenance |
 | Frontend implementation source | [`knowledge/implementation/README.md`](knowledge/implementation/README.md) | Agent workflow and dated links to the private Common UI components, tokens, exports, examples, and tests |
 | Design operating core | [`knowledge/design/README.md`](knowledge/design/README.md) | Proposed design core, applied guide, token/component contract, and pending decisions |

@@ -158,6 +158,11 @@ before/after, source frames and pending product questions. The earlier
 study is not the final comparison. These are design and test aids,
 not a new approved design system or a production rollout.
 
+The [Emotion AI Dev Mode handoff](reference/dashboard/emotion-ai/dev-mode/README.md)
+adds frame, control and component measurements, icon exports and a source
+comparison. The revised year-over-year table is still a proposal. Not all
+library sources are resolved; see the inventory before reusing a component.
+
 ## Known decision gates
 
 - Any new logo use or reintroduction of legacy identity requires explicit human
