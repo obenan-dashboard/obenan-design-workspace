@@ -58,3 +58,20 @@ test('One, three and 100 sites keep the same number of month buckets and bounded
     assert.equal(months.reduce((n,m)=>n+m.count,0), sites.reduce((n,s)=>n+s.count,0));
   }
 });
+
+test('Opening a branch gives the reviews behind every month and matching service sentiments', () => {
+  const {portfolio, detail} = model();
+  const {sites, months} = portfolio(100);
+  const all = detail(sites);
+  assert.deepEqual(all.months, months);
+  assert.equal(all.keywords.reduce((n,k) => n+k,0), all.count);
+  for (const site of sites) {
+    const report = detail([site]);
+    assert.equal(report.count, site.count);
+    for (const [i,month] of site.months.entries()) {
+      assert.equal(month.reviews.length, report.months[i].count);
+      assert.equal(month.reviews.reduce((n, review) => n + review.stars, 0), month.sum);
+      assert.ok(month.reviews.every(review => review.stars >= 1 && review.stars <= 5));
+    }
+  }
+});

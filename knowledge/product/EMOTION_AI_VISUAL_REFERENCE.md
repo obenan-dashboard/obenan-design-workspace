@@ -35,7 +35,10 @@ Open the [working study](../../reference/dashboard/emotion-ai/index.html)
 from a local checkout, keeping its folder together. It is an offline
 material and scale test, not the application. No build, packages, account
 or remote images. Switch between 1, 3 and 100 locations. Search for 100,
-clear the query, page through and change the scope again.
+open Location 100 and expand a month. Check the review count, then
+press Escape. Verify that focus and the query survive, clear the query,
+page through and change the scope again. The search narrows only the
+comparison table; the scope controls change the whole report.
 
 Use [materials.css](../../reference/dashboard/emotion-ai/materials.css)
 under an `.eai` root for offline work. These are local V1 values,

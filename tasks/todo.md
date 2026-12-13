@@ -266,3 +266,8 @@ probe and all three new material tests failed before implementation. The
 local study now runs at 375, 768 and 1440 px, including 100 sites, search
 and pagination. The separate offline handoff also checks review counts,
 monthly weighting, filter scope and focus. No live account was opened.
+
+A fresh agent found the measurements and routing without chat context.
+Its feedback prompted the added volume series, scope-aware keyword
+counts and branch reviews. The extra review reconciliation test failed
+before the drill-down was added and passes with the local fixture.

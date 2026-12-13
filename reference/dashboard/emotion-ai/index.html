@@ -23,6 +23,16 @@
     .period {display:grid; grid-template-columns:42px minmax(0,1fr) 42px; align-items:center; gap:8px; margin-bottom:18px}
     .period strong {font-weight:400; text-align:right}
     .period .segment{flex:none}
+    .period .volume{--rgb:254 91 154;height:9px}
+    .period {grid-template-columns:36px minmax(0,1fr) 58px; row-gap:6px}
+    .period .meta {grid-row:span 2}
+    .period strong {font-variant-numeric:tabular-nums}
+    .branch {padding:8px 0; box-shadow:none; text-decoration:underline; font-size:inherit}
+    dialog{border:0; border-radius:24px; padding:24px; width:min(94vw,580px); max-height:82dvh}
+    dialog::backdrop{background:#0005}
+    dialog summary {cursor:pointer;padding:12px 0}
+    dialog article {border-top:1px solid #0001; padding:10px 0}
+    dialog h2{padding:10px 0!important}
     #summary {margin:0 0 24px}
     .reading {display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin:16px 0 6px}
     @media(max-width:600px){main{margin:12px auto}.eai td,.eai th{font-size:13px}.eai .change{padding:0 5px;font-size:12px}header button{padding:10px 12px}}
@@ -35,11 +45,11 @@
     <button data-size="1">1 location</button><button data-size="3">3 locations</button><button data-size="100">100 locations</button>
   </header>
   <section class="panel">
-    <h2>Average rating by month</h2>
+    <h2>Rating and reviews by month</h2>
     <div class="well plot">
       <p class="meta" id="summary" aria-live="polite"></p>
       <div id="trend"></div>
-      <span class="label">Scale: 0–5 stars · Each review counts once</span>
+      <span class="label">Amber: average stars (out of 5) · Pink: reviews (relative to busiest month)</span>
     </div>
   </section>
   <section class="panel">
@@ -56,15 +66,18 @@
   <section class="panel">
     <h2>Keyword mentions</h2>
     <div class="well plot">
-      <div class="reading">Service <span class="meta">46 positive · 28 negative · 16 neutral</span></div>
-      <div class="segments" aria-hidden="true">
-        <i class="segment positive" style="--count:46"></i><i class="segment negative" style="--count:28"></i><i class="segment neutral" style="--count:16"></i>
-      </div>
-      <p class="label">Fixed material sample · not linked to the scope above</p>
+      <div class="reading">Service <span id="counts" class="meta"></span></div>
+      <div class="segments" id="sentiment" aria-hidden="true"></div>
+      <p class="label">Fictional dataset: each review mentions service once.</p>
     </div>
     <div class="legend"><span class="positive">Positive</span><span class="negative">Negative</span><span class="neutral">Neutral</span></div>
   </section>
 </main>
+<dialog id="detail" aria-labelledby="name">
+  <button id="close" type="button" autofocus>Back to comparison</button>
+  <h2 id="name"></h2>
+  <div id="evidence"></div>
+</dialog>
 <script src="portfolio.js"></script>
 <script src="study.js"></script>
 </body>
